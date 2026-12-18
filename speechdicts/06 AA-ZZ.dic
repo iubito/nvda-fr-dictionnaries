@@ -1,3 +1,4 @@
+#06
 # Combinaisons de 2 lettres, cas différents majuscule/minuscule
 # - mots de 2 lettres
 # - maths : noms de vecteur/droite... AB, AC
@@ -14,12 +15,15 @@ ad	add	1	2
 Ag	A g	1	2
 #AI conflit: J'ai utilisé le chat de Mistral AI, sur chat.mistral.ai
 #. Ai-je un bon dictionnaire ? J'y ai beaucoup travaillé, je l'ai ! Je t'ai donné.
+#je lui ai donné, je les ai donné, je vous ai donné, je leur ai donné, 
 #j'ai	jai	0	2
 #l'ai	lai	0	2
 #m'ai	mai	0	2
 #t'ai	tai	0	2
+vous ai	vouzai	0	2
+les ai	lézai	0	2
 Ai	hai	1	2
-#(<?[ \s\'])ai\b	hai	1	1
+#(<?[ \s\'’])ai\b	hai	1	1
 \.ai\b	point hai ail	1	1
 AI	hai ail	1	2
 ai	hai	1	2
@@ -35,6 +39,7 @@ AT	Att	0	2
 AU	au	1	2
 #Au = Or
 AY	A igrec	1	2
+az	azz	0	2
 BA	B a	1	2
 \bB([A-DFGHJ-TVWXZa-dfghj-np-tvwxz])\b	b \1	1	1
 #Ba = Baryum
@@ -54,6 +59,8 @@ Ce	ce	1	2
 CY	C igrec	1	2
 \bD([A-DF-IK-TVWXZbcdfghj-np-tvwxz])\b	d \1	1	1
 #Da, particule nom portugais (Da Silva)
+da-DK	d a - d k	0	2
+de-DE	d e - d e	0	2
 DE	de	1	2
 #évite De = 500e en chiffre romain dans certaines situations
 De	de	1	2
@@ -68,8 +75,9 @@ Dy	D igrec	1	2
 \bE([A-LO-RVWZ])\b	E \1	1	1
 #E-flat (mi bémol)
 Eb	E b	1	2
+el-GR	e l - g r	0	2
 #CSS 1em, 1.5 em, let 'em go
-(<?\d+\s*)(em)\b	\1 e m	1	1
+(<?\d{1,3}\s*)(em)\b	\1 e m	1	1
 #E minor (mi mineur)
 Em	E m	1	2
 EN-GB	e n - g b	0	2
@@ -77,8 +85,11 @@ EN-US	e n - u s	0	2
 EN	en	1	2
 #Erbium
 Er	E r	1	2
+es-ES	e s - e s	0	2
+es-MX	e s - m x	0	2
 ES	es	1	2
 #Es=Einsteinium
+et-EE	e t - e e	0	2
 ET	et	1	2
 EU	eu	1	2
 #Eu=Europium
@@ -98,14 +109,16 @@ FY	f igrec	1	2
 GY	g igrec	1	2
 #Gray (unité de mesure)
 Gy	g igrec	1	2
+hu-HU	h u - h u	0	2
 \bH([A-XZbcdfghj-np-tvwxz])\b	h \1	1	1
 #Ha ha ha ! hi hi hi
 # HE (Huile Essentielle)
+he-IL	h e - i l	0	2
 #He: pronom 3e personne anglais, He is..., he is...
 He	i	1	2
 he	i	1	2
 #Hi! Hello!
-Hi	haï	1	2
+Hi	hail	1	2
 #hi hi hi!
 hi	ih	1	2
 #Ho=Holmium
@@ -121,15 +134,20 @@ III	trois	1	2
 #IN, In=Indium
 IP	i p	0	2
 #SCI à l'IR, l'IS
-l'IR	l'i r	1	2
+\bl['’']IR\b	l'i r	1	1
 #Iridium
 Ir	I r	1	2
-l'IS	l'i s	1	2
+\bl['’']IS\b	l'i s	1	1
 IS	izz	0	2
+it-IT	i t - i t	0	2
 IT	itt	0	2
 IV	quatre	1	2
+iw	iwe	0	2
 IX	neuf	1	2
+ix	ixx	0	2
 IY	i igrec	1	2
+iz	izz	0	2
+ja-JP	j a - j p	0	2
 \bJ([A-DF-XZbcdfghj-np-tvwxz])\b	j \1	1	1
 #JE, Je, je: pronom 1ère personne français
 #JO: Journal Officiel, Jeux Olympiques
@@ -162,6 +180,7 @@ MY	mhail	0	2
 NY	n igrec	1	2
 #OF, OK, ON, OR, OU, mais OS
 \bO([A-EG-JLMO-QSTVWXZgs])\b	o \1	1	1
+od	odd	0	2
 #ŒUF, Œuf, œuf, ŒSOPHAGE, Œsophage, œsophage, CŒUR, Cœur...
 \bŒ([A-ZÉÈ]+)\b	OE\1	1	1
 \bŒ([a-zéè]+)\b	Oe\1	1	1
@@ -173,6 +192,8 @@ NY	n igrec	1	2
 #OL: HTML <ol>, Olympique Lyonnais
 ol	o èl	1	2
 #Os: Osmium
+ot	ote	0	2
+ow	owe	0	2
 #Oz, oz: once, magicien d'Oz
 oz	auzz	0	2
 \bP([A-HJ-XZa-hj-xz])\b	p \1	1	1
@@ -208,7 +229,7 @@ SY	s igrec	1	2
 #Ti: Titane
 TY	t igrec	1	2
 #UI, UN, UP, US (USA), UT (do)
-\bU([A-MOQ-SU-XZ])\b	u \1	1	1
+\bU([A-MOQRU-XZ])\b	u \1	1	1
 #Oud / Ud (instrument)
 Ud	oudd	1	2
 ud	oudd	1	2
@@ -218,9 +239,17 @@ ui	u i	1	2
 uk	u k	0	2
 #HTML <ul>
 ul	u èl	1	2
+US	u s	1	2
+#les us et coutumes
+us et	uszé	1	2
+us	oess	1	2
 #ut = nom de note de musique = do
 UT	utt	0	2
+uw	uwe	0	2
+ux	uxx	0	2
 UY	u igrec	1	2
+uy	uhi	0	2
+uz	uzz	0	2
 \bV([A-HJ-TVWXZbcdfghj-np-tvwxz])\b	v \1	1	1
 #VE: Véhicule électrique
 Ve	cinquième	1	2
