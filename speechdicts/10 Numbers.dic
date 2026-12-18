@@ -1,3 +1,4 @@
+#10
 #Variantes de nombres + compteur et nombres dans un mot
 #Chiffres romains traités plus haut
 #Number variants + number as counter or in the middle of word
@@ -105,4 +106,3 @@
 # \b(?<!,)(0x)?000(\w*)(?! ?[%€$£¤¥¢₡₢₣₤₥₦₧₨₩₪₫₭₮₯₰₱₲₳₴₵₶₷₸₹])\b	\1 triple zéro \2	1	1
 # triple zéro uniquement si suivi d'un caractère immédiatement, sinon ça met le bazar dans "1 000 m²"
 \b(?<!,)(0x)?0{3}(\w+)\b	\1 triple zéro \2	1	1
-
