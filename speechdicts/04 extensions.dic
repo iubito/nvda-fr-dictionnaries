@@ -1,6 +1,8 @@
+#04
 # extensions de fichiers
-au3	a u 3	0	2
+aac	a a c	0	2
 abc	a b c	0	2
+au3	a u 3	0	2
 # verbe battre
 bat	bat	0	2
 # download.bat: espace avant "point" pour que la partie gauche du nom de fichier soit éventuellement corrigée
@@ -14,4 +16,5 @@ jpeg	j peg	0	2
 json	jissonn	0	2
 \bod([bcghlmpst])\b	odé \1	0	1
 \bot([gpst])\b	oté \1	0	1
+pyd	pydd	0	1
 \bweb([amp])\b	ouebb \1	0	1
