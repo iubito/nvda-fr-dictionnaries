@@ -1,4 +1,4 @@
-﻿^#Dictionnaire par Sylvain Machefert
+    ﻿^#Dictionnaire par Sylvain Machefert
 
 # Vos corrections personnelles ici
 
@@ -98,10 +98,13 @@ _	 	0	0
 # ça marche aussi pour des noms de logiciel comme LiveLoop, LocalSend, MakeMusic
 # inconvénient, ça peut casser des définitions faites plus loin comme WhatsApp.
 # Dans ce cas, il faut donner la prononciation de chaque mot "Whats" et "App", ou les définir ici avant les CamelBumps
+AccesSuite	accèssuite	0	2
 BeIN	bi inn	1	2
+BOFiP	bofip	0	2
 CapTVTy	captivity	0	2
 CCi	c c i	0	2
 ChatGPT	tchatt g p t	0	2
+\bcubesats?\b	cubsatt	0	1
 ffmpeg	èfèfèmpègue	0	2
 IIe	deuxième	1	2
 IIIe	troisième	1	2
@@ -132,15 +135,15 @@ oninput	onninnpoutt	0	2
 oninvalid	onninvalidd	0	2
 onkeyup	onn key oeup	0	2
 onkeydown	onn key daoun	0	2
-online	onnlaïnn	0	2
-offline	oflaïnn	0	2
+online	onnlaillnn	0	2
+offline	oflaillnn	0	2
 onload	onn laudd	0	2
 onmousedown	onn maouse daouwn	0	2
 onmouseenter	onn maouse ènntoer	0	2
 onmouseout	onn maouse aoutt	0	2
 onmouseover	on maouse ovoer	0	2
 onmousewheel	onn maouse vouhïll	0	2
-onpagehide	onn page haïdd	0	2
+onpagehide	onn page hailldd	0	2
 onpageshow	onn page show	0	2
 onreadystatechange	onn ridy stèite change	0	2
 onredo	onn redou	0	2
@@ -173,10 +176,31 @@ XIe	onzième	1	2
 XIIe	douzième	1	2
 XIIIe	treizième	1	2
 XIVe	quatorzième	1	2
-XIXe	dizneuvième	1	2
+XVe	quinzième	1	2
 XVIe	seizième	1	2
 XVIIe	dissètième	1	2
 XVIIIe	dizuitième	1	2
+XIXe	dizneuvième	1	2
+XXe	vintième	1	2
+XXIe	vintéunième	1	2
+XXIIe	vintdeuzième	1	2
+XXIIIe	vint troisième	1	2
+XXIVe	vintquatrième	1	2
+XXVe	vintcinquième	1	2
+XXVIe	vintsizième	1	2
+XXVIIe	vintsètième	1	2
+XXVIIIe	vinthuitième	1	2
+XXIXe	vintneuvième	1	2
+XXXe	trentième	1	2
+XXXIe	trentéunième	1	2
+XXXIIe	trentdeuzième	1	2
+XXXIIIe	trente troisième	1	2
+XXXIVe	trentkatrième	1	2
+XXXVe	trentcinquième	1	2
+XXXVIe	trentsizième	1	2
+XXXVIIe	trentsètième	1	2
+XXXVIIIe	trenthuitième	1	2
+XXXIXe	trentneuvième	1	2
 
 # repeat of 4 to 32 letter
 \b([A-Za-z])\1{31}(\w*)\b	32 \1 \2	1	1
@@ -247,6 +271,7 @@ XVIIIe	dizuitième	1	2
 au3	a u 3	0	2
 abc	a b c	0	2
 # verbe battre
+aac	a a c	0	2
 bat	bat	0	2
 # download.bat: espace avant "point" pour que la partie gauche du nom de fichier soit éventuellement corrigée
 \.bat\b	 point batt	0	1
@@ -260,11 +285,34 @@ json	jissonn	0	2
 \bod([bcghlmpst])\b	odé \1	0	1
 \bot([gpst])\b	oté \1	0	1
 \bweb([amp])\b	ouebb \1	0	1
+pyd	pydd	0	1
 
 
 #05
 #mots composés : add-on, can't, plug-ins, hi-hat, pre-amp, won't
 #Sans un traitement ici, ils seront découpés et mal prononcés : add on, can t, plug ins...
+# contractions anglaises
+\bI can['’']t\b	ail cantt	0	1
+\bcan['’']t\b	cantt	0	1
+\bdoesn['’']t\b	dazzoentt	0	1
+\bI don['’']t\b	ail dontt	0	1
+\bdon['’']t\b	dontt	0	1
+\bI haven['’']t\b	ail havoentt	0	1
+\bhaven['’']t\b	havoentt	0	1
+\bhasn['’']t\b	hazoentt	0	1
+\bI['’']d\b	aïdd	0	1
+\bI['’']ll\b	aïle	0	1
+\bI['’']m\b	aïmm	0	1
+\bI['’']ve\b	aïlve	0	1
+\bisn['’']t\b	izoentt	0	1
+\bthere['’']s\b	dèrzz	0	1
+\bwasn['’']t\b	wazoentt	0	1
+\bweren['’']t\b	wèroentt	0	1
+\bI won['’']t\b	ail wontt	0	1
+\bwon['’']t\b	wontt	0	1
+\bI wouldn['’']t\b	ail wouldoentt	0	1
+\bwouldn['’']t\b	wouldoentt	0	1
+
 7-zip	7 zipp	0	2
 \b(8|16|32|64)\-?bits?\b	\1 bitt	0	1
 \badd\-?on\b	addonn	0	1
@@ -272,24 +320,59 @@ json	jissonn	0	2
 Blu-Ray	blourè	0	2
 #Bourg-Argental, Bourg-en-Bresse
 \bBourg-([A-Za-z\-]+)\b	Bourk\1	1	1
-can't	cantt	0	2
+#au-dessus prononcé de base comme au-d'ssus -> au dessus
+dessus	doessu	0	2
+dessous	doessou	0	2
+e-commerce	icommerce	0	2
 e-invoicing	i-innvoïcing	0	2
 e-reporting	i-riporting	0	2
+En fait	en faitt	1	2
+est ce	est se	0	2
+# Giga-octet
+\b(\d+) Go\b	\1 G o	1	1
 hi-hat	hail-hatt	0	2
 hi-hats	hail-hatts	0	2
+I am	aïam	1	2
+I can	ail cann	1	2
+I do	ail dou	1	2
+I have	ail have	1	2
+I had	ail had	1	2
+I was	ail wazz	1	2
+I would	ail wouldd	1	2
+I will	ail wilhl	1	2
+if I	if ail	1	2
+is a	izoe	0	2
+is an	izz oenn	0	2
+is on	izz onn	0	2
 Jean-Lachalm	Jean Lachan	0	2
+is longer	izlongoer	0	2
+a longer	oe longoer	0	2
+no longer	nolongoer	0	2
+longer and	longoer anndd	0	2
+# Département du Lot, a lot of things, Lot-et-Garonne, Lot n° 5, le gros lot...
+a lot	oe lott	0	2
+lot of	lott of	0	2
+le Lot	le lott	1	2
+du Lot	du lott	1	2
+# n°X sans espace => N° X
+\bn°([A-Za-z]+)\b	numéro \1	0	1
+#un os
+\b(des|les|ses) os\b	\1 zau	0	1
 \bplug\-?ins?\b	ploeuguine	0	1
 \bpre\-?amps?\b	pré-ampp	0	1
 Romain-Lachalm	Romain-Lachalme	0	2
+\bride (cymbals?|bells?)\b	raïdd \1	0	1
+\b(cymbales?|cloches?) ride\b	\1 raïdd	0	1
 Saint-Cloud	sinclou	0	2
 St-Cloud	sinclou	0	2
 #Saint-Just-Saint-Rambert, St Just Malmont
 \b(st|saint)( |\-)just( |\-)(st|saint|malmont)\b	\1 ju \4	0	1
 \bt\-?shirt\b	tichoertt	0	1
-won't	wontt	0	2
-#au-dessus prononcé de base comme au-d'ssus -> au dessus
-dessus	de su	0	2
-dessous	de sou	0	2
+to me	toumi	0	2
+# téra-octet
+\b(\d+) To\b	\1 T o	1	1
+\bplus[ \-]values?\b	pluvalu	0	1
+\bmoins[ \-]values?\b	moinvalu	0	1
 
 #06
 # Combinaisons de 2 lettres, cas différents majuscule/minuscule
@@ -308,16 +391,17 @@ ad	add	1	2
 Ag	A g	1	2
 #AI conflit: J'ai utilisé le chat de Mistral AI, sur chat.mistral.ai
 #. Ai-je un bon dictionnaire ? J'y ai beaucoup travaillé, je l'ai ! Je t'ai donné.
-#je lui ai donné, je vous ai donné, je leur ai donné, 
+#je lui ai donné, je les ai donné, je vous ai donné, je leur ai donné, 
 #j'ai	jai	0	2
 #l'ai	lai	0	2
 #m'ai	mai	0	2
 #t'ai	tai	0	2
+vous ai	vouzai	0	2
+les ai	lézai	0	2
 Ai	hai	1	2
-#(<?[ \s\'])ai\b	hai	1	1
+#(<?[ \s\'’])ai\b	hai	1	1
 \.ai\b	point hai ail	1	1
 AI	hai ail	1	2
-vous ai	vouzai	0	2
 ai	hai	1	2
 #A minor (la mineur)
 Am	A m	1	2
@@ -331,6 +415,7 @@ AT	Att	0	2
 AU	au	1	2
 #Au = Or
 AY	A igrec	1	2
+az	azz	0	2
 BA	B a	1	2
 \bB([A-DFGHJ-TVWXZa-dfghj-np-tvwxz])\b	b \1	1	1
 #Ba = Baryum
@@ -425,16 +510,19 @@ III	trois	1	2
 #IN, In=Indium
 IP	i p	0	2
 #SCI à l'IR, l'IS
-l'IR	l'i r	1	2
+\bl['’']IR\b	l'i r	1	1
 #Iridium
 Ir	I r	1	2
-l'IS	l'i s	1	2
+\bl['’']IS\b	l'i s	1	1
 IS	izz	0	2
 it-IT	i t - i t	0	2
 IT	itt	0	2
 IV	quatre	1	2
+iw	iwe	0	2
 IX	neuf	1	2
+ix	ixx	0	2
 IY	i igrec	1	2
+iz	izz	0	2
 ja-JP	j a - j p	0	2
 \bJ([A-DF-XZbcdfghj-np-tvwxz])\b	j \1	1	1
 #JE, Je, je: pronom 1ère personne français
@@ -468,6 +556,7 @@ MY	mhail	0	2
 NY	n igrec	1	2
 #OF, OK, ON, OR, OU, mais OS
 \bO([A-EG-JLMO-QSTVWXZgs])\b	o \1	1	1
+od	odd	0	2
 #ŒUF, Œuf, œuf, ŒSOPHAGE, Œsophage, œsophage, CŒUR, Cœur...
 \bŒ([A-ZÉÈ]+)\b	OE\1	1	1
 \bŒ([a-zéè]+)\b	Oe\1	1	1
@@ -479,6 +568,8 @@ NY	n igrec	1	2
 #OL: HTML <ol>, Olympique Lyonnais
 ol	o èl	1	2
 #Os: Osmium
+ot	ote	0	2
+ow	owe	0	2
 #Oz, oz: once, magicien d'Oz
 oz	auzz	0	2
 \bP([A-HJ-XZa-hj-xz])\b	p \1	1	1
@@ -514,7 +605,7 @@ SY	s igrec	1	2
 #Ti: Titane
 TY	t igrec	1	2
 #UI, UN, UP, US (USA), UT (do)
-\bU([A-MOQ-SU-XZ])\b	u \1	1	1
+\bU([A-MOQRU-XZ])\b	u \1	1	1
 #Oud / Ud (instrument)
 Ud	oudd	1	2
 ud	oudd	1	2
@@ -524,9 +615,17 @@ ui	u i	1	2
 uk	u k	0	2
 #HTML <ul>
 ul	u èl	1	2
+US	u s	1	2
+#les us et coutumes
+us et	uszé	1	2
+us	oess	1	2
 #ut = nom de note de musique = do
 UT	utt	0	2
+uw	uwe	0	2
+ux	uxx	0	2
 UY	u igrec	1	2
+uy	uhi	0	2
+uz	uzz	0	2
 \bV([A-HJ-TVWXZbcdfghj-np-tvwxz])\b	v \1	1	1
 #VE: Véhicule électrique
 Ve	cinquième	1	2
@@ -576,118 +675,17 @@ ZY	z igrec	1	2
 \b([1-9])\/11\/(\d{2,4})\b	\1 novembre \2	1	1
 \b([1-9])\/12\/(\d{2,4})\b	\1 décembre \2	1	1
 
+
 # ajoute un blanc à la place des tabulations, lisibilité d'un CSV ou d'un dictionnaire NVDA ;)
 [\t]	 , 	1	1
 
 # fixe le Zero-wide Space que la rédaction dans gmail, et d'autres éditeur WYSIWYG ajoutent.
 # ça casse des mots, et c'est très pénible.
 		1	1
+​		1	1
 
 
 #08
-# Correction prononciation de caractères spéciaux dans d'autres langues
-# Cela donne une approximation.
-# Si j'avais mis les symboles (caractères avec diacritiques) dans symboles-fr.dic,
-# ils seraient épelés même en milieu de mot.
-# je l'ai fait pour le japonais (approximatif) car un caractère = une syllabe
-# Amélioration prononciation: une ligne pour le caractère isolé, et une ligne pour caractère au milieu d'un mot
-# Mais avant, correction de mots complets comportant un des diacrituqes.
-cümbüş	djummbuche	0	2
-
-#ñ (n tilde) español, mais ça peut casser le ñ breton
-\bñ\b	n ~	0	1
-ñ	gn	0	0
-# finales en -ón en espagnol
-\b([A-Za-z]+)jón\b	\1ronn	1	1
-\b([A-Za-z]+)ón\b	\1onn	1	1
-#ã (a tilde) portuguais, comme dans le prénom João
-\bã\b	a ~	0	1
-ã	an 	0	0
-#langues slaves
-#Č et č, comme dans Čoček, le symbole ˇ (hatchek) doit être dans le dictionnaire des symboles
-\bč\b	c ˇ	0	1
-č	tch	0	0
-#Š et š (s hatchek), comme le nom de la ville Kruševo [Krouchévo]
-\bš\b	s ˇ	0	1
-š	ch	0	0
-#Ž et ž (z hatchek), comme dans Žikino	[Jikino]
-\bž\b	z ˇ	0	1
-ž	j	0	0
-#Ć et ć (c accent aigu) serbe, souvent en fin de nom de famille, mais pas que... Bregović [Brégovitsh]
-\bć\b	c ˊ	0	1
-ć	tsh	0	0
-#tchèque
-\bě\b	e ˇ	0	1
-ě	yé	0	0
-\bň\b	n ˇ	0	1
-ň	gn	0	0
-#Dvořák	[Dvorjak]
-\bř\b	r ˇ	0	1
-ř	rj	0	0
-#Roumain: variantes avec virgule et cédille
-\b[Șș]\b	s ̦	0	1
-ș	ch	0	0
-\b[Ț]\b	t ̦	0	1
-ț	ts	0	0
-\bş\b	s ¸	0	1
-ş	ch	0	0
-\bţ\b	t ¸	0	1
-ţ	ts	0	0
-#Danois, Norvégien, Suédois
-#îles Åland, Bokmål
-\bå\b	a ̊	0	1
-å	o	0	0
-#islandais, vieil anglais: ed et thorn
-\b[Ðð]\b	edd	0	1
-ð	th	0	0
-\b[Þþ]\b	thorn	0	1
-þ	th	0	0
-#accent circonflexe "normalisé", j'ignore ce que c'est:
-â	â	0	0
-ê	ê	0	0
-î	î	0	0
-ô	ô	0	0
-û	û	0	0
-#Autres diacritiques, sans transformation, juste la prononciation de la diacritique quand la lettre est seule, dans un article wikipedia, un alphabet, ou épellation
-\bă\b	a ˘	0	1
-\bą\b	a ˛	0	1
-\bđ\b	d barré	0	1
-\bď\b	d ˇ	0	1
-\bď\b	d ˇ	0	1
-\bĕ\b	e ˘	0	1
-\bē\b	e ̄	0	1
-\bę\b	e ˛	0	1
-\bė\b	e ˙	0	1
-\bğ\b	g ˘	0	1
-\bģ\b	g ¸	0	1
-\bĭ\b	i ˘	0	1
-\bī\b	i ̄	0	1
-\bį\b	i ˛	0	1
-\bi̇\b	i ˙	0	1
-\bİ\b	i ˙	1	1
-\bı\b	i sans point	1	1
-\bĶ\b	k ¸	0	1
-\bł\b	l barré	0	1
-\bĻ\b	l ¸	0	1
-\bľ\b	l ˇ	0	1
-\bŅ\b	n ¸	0	1
-\bń\b	n ´	0	1
-\bŏ\b	o ˘	0	1
-\bő\b	o ˝	0	1
-\bŕ\b	r ´	0	1
-\bŖ\b	r ¸	0	1
-\bś\b	s ´	0	1
-\bť\b	t ˇ	0	1
-\bŤ\b	t ˇ	0	1
-\bŭ\b	u ˘	0	1
-\bű\b	u ˝	0	1
-\bū\b	u ̄	0	1
-\bų\b	u ˛	0	1
-\bÿ\b	y ¨	0	1
-\bź\b	z ´	0	1
-\bż\b	z ˙	0	1
-
-#09
 #Alpha variantes (Math bold, italic, script, capturs)
 #Math https://www.compart.com/en/unicode/block/U+1D400
 #Des outils en ligne permettent de "formatter" un texte pour meilleure présentation sur les réseaux sociaux, au détriment de l'accessibilité.
@@ -776,6 +774,118 @@ û	û	0	0
 [𝛀𝛚𝛺𝜔𝜴𝝎𝝮𝞈𝞨𝟂]	oméga 	1	1
 [𝛁𝛻𝜵𝝯𝞩]	nabla 	1	1
 [Ϝϝ𝟊𝟋]	digamma 	1	1
+
+#09
+# Correction prononciation de caractères spéciaux dans d'autres langues
+# Cela donne une approximation.
+# Si j'avais mis les symboles (caractères avec diacritiques) dans symboles-fr.dic,
+# ils seraient épelés même en milieu de mot.
+# je l'ai fait pour le japonais (approximatif) car un caractère = une syllabe
+# Amélioration prononciation: une ligne pour le caractère isolé, et une ligne pour caractère au milieu d'un mot
+# Mais avant, correction de mots complets comportant un des diacrituqes.
+cümbüş	djummbuche	0	2
+
+#ñ (n tilde) español, mais ça peut casser le ñ breton
+\bñ\b	n ~	0	1
+ñ	gn	0	0
+# finales en -án, -ín, -ón, -ún en espagnol
+\b([A-Za-z]+)ján\b	\1rann	1	1
+\b([A-Za-z]+)án\b	\1ann	1	1
+\b([A-Za-z]+)jín\b	\1rinn	1	1
+\b([A-Za-z]+)ín\b	\1inn	1	1
+\b([A-Za-z]+)jón\b	\1ronn	1	1
+\b([A-Za-z]+)ón\b	\1onn	1	1
+\b([A-Za-z]+)jún\b	\1rounn	1	1
+\b([A-Za-z]+)ún\b	\1ounn	1	1
+#ã (a tilde) portuguais, comme dans le prénom João
+\bã\b	a ~	0	1
+ã	an 	0	0
+#langues slaves
+#Č et č, comme dans Čoček, le symbole ˇ (hatchek) doit être dans le dictionnaire des symboles
+\bč\b	c ˇ	0	1
+č	tch	0	0
+#Š et š (s hatchek), comme le nom de la ville Kruševo [Krouchévo]
+\bš\b	s ˇ	0	1
+š	ch	0	0
+#Ž et ž (z hatchek), comme dans Žikino	[Jikino]
+\bž\b	z ˇ	0	1
+ž	j	0	0
+#Ć et ć (c accent aigu) serbe, souvent en fin de nom de famille, mais pas que... Bregović [Brégovitsh]
+\bć\b	c ˊ	0	1
+ć	tsh	0	0
+#tchèque
+\bě\b	e ˇ	0	1
+ě	yé	0	0
+\bň\b	n ˇ	0	1
+ň	gn	0	0
+#Dvořák	[Dvorjak]
+\bř\b	r ˇ	0	1
+ř	rj	0	0
+#Roumain: variantes avec virgule et cédille
+\b[Șș]\b	s ̦	0	1
+ș	ch	0	0
+\b[Ț]\b	t ̦	0	1
+ț	ts	0	0
+\bş\b	s ¸	0	1
+ş	ch	0	0
+\bţ\b	t ¸	0	1
+ţ	ts	0	0
+#Danois, Norvégien, Suédois
+#îles Åland, Bokmål
+\bå\b	a ̊	0	1
+å	o	0	0
+#islandais, vieil anglais: ed et thorn
+\b[Ðð]\b	edd	0	1
+ð	th	0	0
+\b[Þþ]\b	thorn	0	1
+þ	th	0	0
+#accent "normalisé"
+à	à	0	0
+â	â	0	0
+è	è	0	0
+ê	ê	0	0
+î	î	0	0
+ô	ô	0	0
+ù	ù	0	0
+û	û	0	0
+#Autres diacritiques, sans transformation, juste la prononciation de la diacritique quand la lettre est seule, dans un article wikipedia, un alphabet, ou épellation
+\bă\b	a ˘	0	1
+\bą\b	a ˛	0	1
+\bđ\b	d barré	0	1
+\bď\b	d ˇ	0	1
+\bď\b	d ˇ	0	1
+\bĕ\b	e ˘	0	1
+\bē\b	e ̄	0	1
+\bę\b	e ˛	0	1
+\bė\b	e ˙	0	1
+\bğ\b	g ˘	0	1
+\bģ\b	g ¸	0	1
+\bĭ\b	i ˘	0	1
+\bī\b	i ̄	0	1
+\bį\b	i ˛	0	1
+\bi̇\b	i ˙	0	1
+\bİ\b	i ˙	1	1
+\bı\b	i sans point	1	1
+\bĶ\b	k ¸	0	1
+\bł\b	l barré	0	1
+\bĻ\b	l ¸	0	1
+\bľ\b	l ˇ	0	1
+\bŅ\b	n ¸	0	1
+\bń\b	n ´	0	1
+\bŏ\b	o ˘	0	1
+\bő\b	o ˝	0	1
+\bŕ\b	r ´	0	1
+\bŖ\b	r ¸	0	1
+\bś\b	s ´	0	1
+\bť\b	t ˇ	0	1
+\bŤ\b	t ˇ	0	1
+\bŭ\b	u ˘	0	1
+\bű\b	u ˝	0	1
+\bū\b	u ̄	0	1
+\bų\b	u ˛	0	1
+\bÿ\b	y ¨	0	1
+\bź\b	z ´	0	1
+\bż\b	z ˙	0	1
 
 
 #10
@@ -891,164 +1001,327 @@ û	û	0	0
 
 #11
 #Terminaisons
+# a d: bad, Brad, DADGAD, Islamabad, keypad...
+HAD	h a d	1	2
+had	hadd	0	2
+VAD	v a d	1	2
+\b(BR?|CL?|D|DADG|F|FAR|G[LR]?|ISLAMAB|J|K|KEYP|L|M|MYRI|N|NOTEP|P|Q|R|RIY|S|SOU|TR?|W|X|Y|Z)AD\b	\1ADE	1	1
+\b(br?|cl?|d|dadg|f|far|g[lr]?|islamab|j|k|keyp|l|m|myri|n|notep|p|q|r|riy|s|sou|tr?|v|w|x|y|z)ad\b	\1add	0	1
+
 # a i n: Britain, chain, contain, explain, Spain
-\b(brit|br|ch|cont|dom|expl|mount|sp|tw)ain\b	\1èïnn	0	1
+\B(BRIT|BR|CH|CONT|DOM|EXPL|MOUNT|R|SP|TW)AIN\b	\1ÈÏNN	1	1
+\b(brit|br|ch|cont|dom|expl|mount|r|sp|tw)ain\b	\1èïnn	0	1
 # a i n s: et les pluriels ou 3e personne du présent: brains, contains, mountains
-\b(br|ch|cont|dom|expl|mount)ains\b	\1èïnnzz	0	1
+\b(BR|CH|CONT|DOM|EXPL|MOUNT|R)AINS\b	\1ÈÏNNZZ	1	1
+\b(br|ch|cont|dom|expl|mount|r)ains\b	\1èïnnzz	0	1
 
 # a n: Amman, belgian, can, Erwan, IBAN, Kylian, man, Oman, San Antonio, scan
-\b(amm|am|belgi|c|chapm|colsp|erw|ev|Eyth?|germ|goldm|gor|h|handp)an\b	\1ann	0	1
-\b(ib|itali|jord|ka|keysc|kyli|logm|m|morg|musici|niss|nol|om|org|oul)an\b	\1ann	0	1
+# les regexp en  majuscules font bugger à fond: IBAN devient IBANN = incompréhensible
+\b(ABOVI|AMM?|AYTH|BELGI|C|CHAPM|COLSP|D|ERW|EV|EY?TH?|G|GERM|GOLDM|GOR|H|HANDP|HASS?|HRAZD)AN\b	\1ANE	1	1
+\b(abovi|amm?|ayth|belgi|c|chapm|colsp|d|erw|ev|ey?th?|g|germ|goldm|gor|h|handp|hass?|hrazd)an\b	\1ann	0	1
+\b(IB|ITALI|JORD|KAP?|KEYSC|KYLI|LOGM|M|MORG|MUSICI|NISS|NOL|OM|ORG|OUL)AN\b	\1ANE	1	1
+\b(ib|itali|jord|kap?|keysc|kyli|logm|m|morg|musici|niss|nol|om|org|oul)an\b	\1ann	0	1
+\b(PACM|R|ROWSP|RUGBYM|S|SC|SHAM|SOF[IY]|SP|ST|TAP|UTILM)AN\b	\1ANE	1	1
 \b(pacm|r|rowsp|rugbym|s|sc|sham|sof[iy]|sp|st|tap|utilm)an\b	\1ann	0	1
 # a n s: pluriels: Italians, musicians, organs, scans
 \b(belgi|germ|handp|itali|musici|org|sc|sham|sp|tap)ans\b	\1annzz	0	1
 
-# a s: Arkansas, Christmas, Honduras, maracas, Matthias, Polias, Salacias
-\b(afd|alleyr|arkans|carac|christm|hondur|ili|loxi|marac|matt?hi|pall|poli|salaci|therit|valam)as\b	\1ass	0	1
+# a r d: backward, card, forward, hard...
+\b(BACK[WY]|C|DOWNW|FORW|H|LEFT|TOW|WIZ)ARD\b	\1ARDD	1	1
+\b(back[Wy]|c|downw|forw|h|left|tow|wiz)ard\b	\1ardd	0	1
+\bEd[uvw]ard\b	Edwardd	0	1
+# a r d s, pluriels: backwards, cards
+\b(BACK[WY]|C|DOWNW|FORW|LEFT|TOW|WIZ)ARDS\b	\1ARDZZ	1	1
+\b(back[wy]|c|downw|forw|left|tow|wiz)ards\b	\1ardzz	0	1
+
+# a r t: cart, padstart(), smart
+\b(B|C|D|K|PADST|SM|ST)ART\b	\1ARTE	1	1
+\b(b|c|d|k|padst|sm|st)art\b	\1artt	0	1
+# a r t s, les pluriels ou 3e personne présent: carts
+\b(C|D|K|ST)ARTS\b	\1ARTSE	1	1
+\b(c|d|k|st)arts\b	\1artss	0	1
+\bapparts?\b	appartt	0	1
+
+# a s: ARKANSAS, Christmas, Honduras, maracas, Matthias, Polias, Salacias
+SAS	s a s	1	2
+\b(AFD|ALLEYR|ARKANS|CARAC|CHRISTM|HONDUR|HYPOCR|I)AS\b	\1ASS	1	1
+\b(afd|alleyr|arkans|carac|christm|hondur|hypocr|i)as\b	\1ass	0	1
+\b(MARAC|MATT?HI|ORI|PALL|POLI|S|SALACI|THERIT|VALAM)AS\b	\1ASS	1	1
+\b(marac|matt?hi|ori|pall|poli|s|salaci|therit|valam)as\b	\1ass	0	1
 
 # a t: Achgabat, CAT, cat, concat, ESAT, flat...
 CAT	C A T	1	2
 ESAT	ezatt	1	2
-\b(achgab|c|cars|char|conc|d|es|f|fl|h|p|s)at\b	\1att	0	1
+\b(ACHGAB|C|CARS|CHAR|CONC|D|ES|FL?|H|MAGNIFIC|P|ST?)AT\b	\1ATE	1	1
+\b(achgab|c|cars|char|conc|d|es|fl?|h|magnific|p|st?)at\b	\1att	0	1
 # a t s, et les pluriels: cats, hats
-\b(c|fl|h)ats\b	\1atss	0	1
+\b(C|FL?|H|ST)ATS\b	\1ATSE	1	1
+\b(c|fl?|h|st)ats\b	\1atss	0	1
+
+# a y mal prononcés: bay, defay, et prononciations anglaises May
+ebay	ibè	0	2
+Fay	faï	1	2
+may	mèï	0	2
+\b([A-Z]*)(B|F|M)AY\b	\1\2È	0	1
+\b(\w*)(b|f|m)ay\b	\1\2è	0	1
+
+# a z: Alcatraz, occaz, saz, Zaz...
+\b(ABKH|AHV|ALCATR|CHIR|OCC|S|SHIR|Z)AZ\b	\1AZE	1	1
+\b(abkh|ahv|alcatr|chir|occ|s|shir|z)az\b	\1azz	0	1
+
+# e d, terminaison verbes anglais prononcés en i d: expected, protected, wanted
+\b(EXPECT|HAND|PROTECT|SORT|WANT)ED\b	\1idd	1	1
+\b(expect|hand|protect|sort|want)ed\b	\1idd	0	1
 
 # e n: Alien, Ben, gluten, Owen, SIREN, ten
-\b(ali|all|b|coh|g|gl|glut|keyg|koh|l|laur|low|mav|ow|r|rub|sir|t|tolki|warr|yar|y[eé]m)en\b	\1ènn	0	1
-# e n s: pluriels: Aliens
-\b(Ali|keyg|t)ens\b	\1ènnss	0	1
+\b(ALI|ALL|B|COH|ED|ER|G|GL|GLUT|KEYG|KOH)EN\b	\1ÈNE	1	1
+\b(ali|all|b|coh|Ed|er|g|gl|glut|keyg|koh)en\b	\1ènn	0	1
+\b(L|LAUR|LOW|MAV|OW|R|RUB|SIR|T|TOLKI|TUB|WARR|YAR|Y[EÉ]M)EN\b	\1ÈNE	1	1
+\b(l|laur|low|mav|ow|r|rub|sir|t|tolki|tub|warr|yar|y[eé]m)en\b	\1ènn	0	1
+# e n s: pluriels avec s prononcé: Aliens
+\b(ALI|KEYG|SIR|T)ENS\b	\1ÈNSE	1	1
+\b(Ali|keyg|sir|t)ens\b	\1ènnss	0	1
+# e n s, pluriel sans s prononcé: glutens, tubens
+\b(GLUT||TUB)ENS\b	\1ÈNES	1	1
+\b(glut||tub)ens\b	\1ènns	0	1
+# y'en a plein, z'en dites quoi ?
+\by['’']en a\b	y'an na	0	1
+\b(y|z)['’']en\b	\1'an	0	1
 
 # e n: bidden, bitten, forgotten
-\b(bidd|bitt|brok|flat|forbidd|forgott|froz|gott|happ|hidd|kitch|krak|op)en\b	\1oen	0	1
-\b(ridd|spok|stol|strick|swoll|trodd)en\b	\1oen	0	1
-# e n s: pluriels ou 3e personne présent : happens, opens
-\b(flat|happ|kitch|krak|op)ens\b	\1oenzz	0	1
+\b(BIDD|BITT|BROK|DRIV|FLAT|FORBIDD|FORGOTT|FROZ|GOTT|HAPP|HIDD|KITCH|KRAK|OP)EN\b	\1OEN	1	1
+\b(bidd|bitt|brok|driv|flat|forbidd|forgott|froz|gott|happ|hidd|kitch|krak|op)en\b	\1oen	0	1
+\b(RIDD|SHORT|SOFT|SPOK|STOL|STRICK|SWOLL|TRODD|TOK)EN\b	\1OEN	1	1
+\b(ridd|short|soft|spok|stol|strick|swoll|trodd|tok)en\b	\1oen	0	1
+# e n s: pluriels ou 3e personne présent : happens, opens, tokens
+\b(FLAT|HAPP|KITCH|KRAK|OP|SOFT|TOK)ENS\b	\1OENZE	1	1
+\b(flat|happ|kitch|krak|op|soft|tok)ens\b	\1oenzz	0	1
+
+# e n d: backend, blend, friend, padend(), send...
+\b(BACK|BL?|EXT|FRI|L|PAD|SP?|TAL|TR)END\b	\1ÈNDE	1	1
+\b(back|bl?|ext|fri|l|pad|sp?|tal|tr)end\b	\1èndd	0	1
+# e n d s, les pluriels ou 3e personne présent : bends, sends, trends
+\b(BACK|BL?|EXT|FRI|L|SP?|TR)ENDS\b	\1ÈNDZE	1	1
+\b(back|bl?|ext|fri|l|sp?|tr)ends\b	\1èndzz	0	1
+append	appoendd	0	2
+appends	appoendzz	0	2
 
 # e n t, mots anglais: bent, Brent, component, exponent, fluent, Tashkent
-\b(b|br|compon|curr|dec|differ|ev|expon|ext|flu|r|sp|tashk|w)ent\b	\1ènntt	0	1
+\b(B|BR|COMPON|CURR|DEC|DIFFER|EV|EXPON|EXT|FLU|R|SP|T|TASHK|W)ENT\b	\1ÈNTE	1	1
+\b(b|br|compon|curr|dec|differ|ev|expon|ext|flu|r|sp|t|tashk|w)ent\b	\1ènntt	0	1
 # e n t s, et les pluriels et 3e personnes présent: comments, events
-\b(comm|compon|ev|expon|ext|r)ents\b	\1ènntss	0	1
+\b(COMM|COMPON|EV|EXPON|EXT|R|T)ENTS\b	\1ÈNNTSE	1	1
+\b(comm|compon|ev|expon|ext|r|t)ents\b	\1ènntss	0	1
 
 # e r: alter, cyber, dulcimer, Jupiler, Lucifer, pater noster
-\b(ac|alt|ast|cyb|démét|dulcim|equest|fab|hitl|hohn|jok|jupil|khm|klezm|kléb|lib|lucif|luth|mulcib|nost|pat|selm)er\b	\1èrr	0	1
+\b(AC|ALT|AST|BLIST|CYB|DÉMÉT|DULCIM|EQUEST|FAB|HITL|HOHN|JOK|JUPIL|KHM|KLEZM|KLÉB)ER\b	\1ÈRE	1	1
+\b(ac|alt|ast|blist|cyb|démét|dulcim|equest|fab|hitl|hohn|jok|jupil|khm|klezm|kléb)er\b	\1èrr	0	1
+\b(LIB|LUCIF|LUTH|MULCIB|NOST|PAT|SELM|SPHINCT)ER\b	\1ÈRE	1	1
+\b(lib|lucif|luth|mulcib|nost|pat|selm|sphinct)er\b	\1èrr	0	1
 Mater	matèr	1	2
 # e r s, et les pluriels: dulcimers, khmers
-\b(alt|ast|cyb|dulcim|jok|khm|klezm)ers\b	\1èrr	0	1
+\b(ALT|AST|BLIST|CYB|DULCIM|JOK|KHM|KLEZM|SPHINCT)ERS\b	\1ÈRES	1	1
+\b(alt|ast|blist|cyb|dulcim|jok|khm|klezm|sphinct)ers\b	\1ères	0	1
+# singulier et pluriel prononcés pareil
+\brovers?\b	rôvoer	0	1
+Salers	salèrss	0	2
 
-# e r: mots anglais, after, another, better, bigger, Jimmy Carter... speaker
-\b(aft|anoth|bett|bigg|bold|brok|build|cart|chapt|consid|convert|count)er\b	\1oer	0	1
-\b(dial|diff|discov|ev|fast|fiddl|filt|flow|fold|follow|foot|found)er\b	\1oer	0	1
-\b(h|hack|hamm|handl|help|hold|hoov|inn|jasp|lay|lett|lock|logg|loop|low)er\b	\1oer	0	1
-\b(mark|mast|octob|old|oliv|ord|ov|par[ks]|partn|pick|play|pott|pow|prop|regist)er\b	\1oer	0	1
-\b(serv|sett|show|silv|slow|socc|speak|spinn|stick|subfold)er\b	\1oer	0	1
-\b(tick|tow|transf|travel|trigg|twitt|wat|webmast|work)er\b	\1oer	0	1
-# e r s: ... et les pluriels ou 3e personnes du présent des mêmes mots anglais
-\b(brok|build|chapt|consid|convert|count)ers\b	\1oerzz	0	1
-\b(dial|diff|discov|fiddl|filt|flow|fold|follow|foot)ers\b	\1oerzz	0	1
-\b(hack|hamm|handl|help|hold|lay|lett|lock|logg|loop)ers\b	\1oerzz	0	1
-\b(mark|mast|ord|pars|partn|pick|play|pow|regist)ers\b	\1oerzz	0	1
-\b(serv|sett|show|speak|spinn|stick|subfold)ers\b	\1oerzz	0	1
-\b(tick|tow|transf|travel|trigg|webmast|work)ers\b	\1oerzz	0	1
+# e r: Gustave Mahler, mots anglais, after, another, better, bigger, Jimmy Carter... speaker
+\b(AFT|ANOTH|BETT|BIGG|BOLD|BROK|BUILD|CART|CHAPT|CLOS|CONSID|CONVERT|COUNT)ER\b	\1OER	1	1
+\b(aft|anoth|bett|bigg|bold|brok|build|cart|chapt|clos|consid|convert|count)er\b	\1oer	0	1
+\b(DELIV|DIAL|DIFF|DISCOV|EV|FAST|FIDDL|FILT|FLOW|FOLD|FOLLOW|FOOT|FOUND)ER\b	\1OER	1	1
+\b(deliv|dial|diff|discov|ev|fast|fiddl|filt|flow|fold|follow|foot|found)er\b	\1oer	0	1
+\b(H|HACK|HAMM|HANDL|HELP|HOLD|HOO?V|INN|JASP|LAY|LETT|LOCK|LOGG|LOOP|LOW)ER\b	\1OER	1	1
+\b(h|hack|hamm|handl|help|hold|hoo?v|inn|jasp|lay|lett|lock|logg|loop|low)er\b	\1oer	0	1
+\b(MAHL|MARK|M[AI]ST|MATT|OCTOB|OLD|OLIV|ORD|OV|PAR[KS]|PARTN|PICK|PLAY|POTT|POW|PROP|REGIST)ER\b	\1OER	1	1
+\b(mahl|mark|m[ai]st|matt|octob|old|oliv|ord|ov|par[ks]|partn|pick|play|pott|pow|prop|regist)er\b	\1oer	0	1
+\b(SERV|SETT|SHOW|SILV|SLEEP|SLOW|SOCC|SPEAK|SPINN|STICK|SUBFOLD)ER\b	\1OER	1	1
+\b(serv|sett|show|silv|sleep|slow|socc|speak|spinn|stick|subfold)er\b	\1oer	0	1
+\b(TICK|TOW|TRACK|TRANSF|TRAVEL|TRIGG|TWITT|UB|WAT|WEBMAST|WORK)ER\b	\1OER	1	1
+\b(tick|tow|track|transf|travel|trigg|twitt|ub|wat|webmast|work)er\b	\1oer	0	1
+# e r s: ... et les pluriels ou 3e personnes du présent des mêmes mots anglais: brokers, covers
+\b(BROK|COV|BUILD|CHAPT|CONSID|CONVERT|COUNT)ERS\b	\1OERZE	1	1
+\b(brok|cov|build|chapt|consid|convert|count)ers\b	\1oerzz	0	1
+\b(DELIV|DIAL|DIFF|DISCOV|FIDDL|FILT|FLOW|FOLD|FOLLOW|FOOT)ERS\b	\1OERZE	1	1
+\b(deliv|dial|diff|discov|fiddl|filt|flow|fold|follow|foot)ers\b	\1oerzz	0	1
+\b(HACK|HAMM|HANDL|HELP|HOLD|HOV|LAY|LETT|LOCK|LOGG|LOOP)ERS\b	\1OERZE	1	1
+\b(hack|hamm|handl|help|hold|hov|lay|lett|lock|logg|loop)ers\b	\1oerzz	0	1
+\b(MARK|MAST|MATT|ORD|PARS|PARTN|PICK|PLAY|POW|REGIST)ERS\b	\1OERZE	1	1
+\b(mark|mast|matt|ord|pars|partn|pick|play|pow|regist)ers\b	\1oerzz	0	1
+\b(SERV|SETT|SHOW|SLEEP|SPEAK|SPINN|STICK|SUBFOLD)ERS\b	\1OERZE	1	1
+\b(serv|sett|show|sleep|speak|spinn|stick|subfold)ers\b	\1oerzz	0	1
+\b(TICK|TOW|TRACK|TRANSF|TRAVEL|TRIGG|WEBMAST|WORK)ERS\b	\1OERZE	1	1
+\b(tick|tow|track|transf|travel|trigg|webmast|work)ers\b	\1oerzz	0	1
 
 # e s: Thales, tres cubano, yes
-\b(e|f|h|j|k|n|p|r|thal|tr|v|w|x|y)es\b	\1èss	0	1
-Bes	Bess	1	2
+\b(B|F|H|J|K|N|P|R|THAL|TR|V|W|X|Y)ES\b	\1ÈSS	1	1
+\b(b|f|g|h|j|k|n|p|r|thal|tr|v|w|x|y)es\b	\1èss	0	1
 Ceres	Céress	1	2
+GES	g e s	1	2
 
 # e s, pluriel ou 3e personne présent anglais, ajoute le son "ze": goes, grooves, halves, pictures
+\b(GO|GROOV|HALV|HOL|LEAV|PICTUR)ES\b	\1ZZ	1	1
 \b(go|groov|halv|hol|leav|pictur)es\b	\1zz	0	1
 
 # e s prononcé "iss": matches, switches, velocities
+\b(MATCH|SWITCH|VELOCITI)ES\b	\1IZZ	1	1
 \b(match|switch|velociti)es\b	\1izz	0	1
 
 # è s: Alès, Jules Vallès, Hadès...
-\b(Al|Ar|Cér|Had|Philommed|Thal|Vall|Youn)ès\b	\1èss	1	1
+\b(AL|AR|TÉR|DEV|HAD|MEKN|MÉPHISTOPHÉL||PHILOMMED|SYLVAN|THAL|VALL|YOUN)ÈS\b	\1ÈSS	1	1
+\b(al|ar|tér|dev|had|mekn|méphistophél|philommed|sylvan|thal|vall|youn)ès\b	\1èss	0	1
 
-# e t: Bastet, Sekhmet (dieux égyptiens), asset, bullet, market
-\b(ass|b|bast|brack|bull|car|castan|chars|clarin|dotn|dropl|es|extran|intran|l)et\b	\1ètt	0	1
-\b(mall|mark|po|pack|padl|po|pock|quint|r|rénénout)et\b	\1ètt	0	1
+# e t: Bastet, Sekhmet (dieux égyptiens), asset, bullet, market, rocket
+\b(APPL|ASS|B|BAST|BRACK|BULL|CAR|CASTAN|CHARS|CLARIN|DOTN|DROPL|ES|EXTRAN|INTRAN|L)ET\b	\1ÈTE	1	1
+\b(appl|ass|b|bast|brack|bull|car|castan|chars|clarin|dotn|dropl|es|extran|intran|l)et\b	\1ètt	0	1
+\b(MALL|MARK|PO|PACK|PADL|PO|POCK|QUINT|R|RÉNÉNOUT|ROCK)ET\b	\1ÈTE	1	1
+\b(mall|mark|po|pack|padl|po|pock|quint|r|rénénout|rock)et\b	\1ètt	0	1
+\b(S|SAF|SEKHM|SERVL|SIR|SOCK|SUBS|SUPS|SUPERS|TAOUR|W|WEPWAW|WADJ|Y)ET\b	\1ÈTE	1	1
 \b(s|saf|sekhm|servl|sir|sock|subs|sups|supers|taour|w|wepwaw|wadj|y)et\b	\1ètt	0	1
 # e t s: les pluriels: assets, bullets, markets, sets
-\b(ass|brack|bull|castan|chars|clarin|dropl|extran|intran|l|mall|mark)ets\b	\1ètss	0	1
-\b(pack|padl|po|pock|quint|s|servl|sock|subs|sups|supers|w)ets\b	\1ètss	0	1
+\b(APPL|ASS|BRACK|BULL|CASTAN|CHARS|CLARIN|DROPL|EXTRAN|INTRAN|L|MALL|MARK)ETS\b	\1ÈTSE	1	1
+\b(appl|ass|brack|bull|castan|chars|clarin|dropl|extran|intran|l|mall|mark)ets\b	\1ètss	0	1
+\b(PACK|PADL|PO|POCK|QUINT|ROCK|S|SERVL|SOCK|SUBS|SUPS|SUPERS|W)ETS\b	\1ÈTSE	1	1
+\b(pack|padl|po|pock|quint|rock|s|servl|sock|subs|sups|supers|w)ets\b	\1ètss	0	1
 
 # e u s: Amadeus, Coeus, Morpheus, Orpheus, Zeus
 \b(co|m?orph|prot|sminth)eus\b	\1é uss	0	1
 Amadeus	Amadéouss	0	2
-Zeus	Dzeuss	1	2
+Zeus	Dzeuss	0	2
 
 # i d: Android, bid, covid, did, Farid, hid, kid, slid, solid, void
-\b(ac|andro|b|c|cov|d|far|forb|gr|h|inval|k|m|r|sl|sol|val|vo)id\b	\1ïdd	0	1
+\b(AC|ANDRO|B|C|COV|D|FAR|FORB|GR|H|INVAL|K|M|R|SIGMO|SL|SOL|VAL|VO)ID\b	\1ÏDE	1	1
+\b(ac|andro|b|c|cov|d|far|forb|gr|h|inval|k|m|r|sigmo|sl|sol|val|vo)id\b	\1ïdd	0	1
+
+# i d s: bids, grids, kids, solids, void
+\b(AC|B|FORB|GR|INVAL|K|M|SIGMO|SOL|VAL|VO)IDS\b	\1ÏDZE	1	1
+\b(ac|b|forb|gr|inval|k|m|sigmo|sol|val|vo)ids\b	\1ïdze	0	1
 
 # i n: admin, Austinn, bin, bitcoin, ISIN, login, sin(), skin, thin, win, Wisconsin
+\b(ADM|AUST|B|BITCO|CYGW|IS|J|KELV|K[EÉ]V|LOG|M|NOT|Q|S|SK|SP|T|TH|TW|W|WISCONS|WITH|Y)IN\b	\1ÏNE	1	1
 \b(adm|aust|b|bitco|cygw|is|j|kelv|k[eé]v|log|m|not|q|s|sk|sp|t|th|tw|w|wiscons|with|y)in\b	\1ïnn	0	1
 # i n s: pluriels: admins, twins
-\b(adm|sk|sp|tw)ins\b	\1ïnnzz	0	1
+\b(ADM|BITCO|SK|SP|TW)INS\b	\1ÏNNZE	1	1
+\b(adm|bitco|sk|sp|tw)ins\b	\1ïnnzz	0	1
 
 # i s: Artémis, Mathis, Osiris, Anubis, his basis, Joris, Tunis
-\b(analys|artém|artem|anub|bas|boop|cliv|ér|er|glaukop|h|is|jor)is\b	\1iss	0	1
-\b(lachés|matt?h?|nemorens|osir|stas|stellant|subpunct|thém|triumphal|tun|ul|wall)is\b	\1iss	0	1
+\b([A-Z]+AK|ANALYS|ARTÉM|ARTEM|ANUB|BAS|BOOP|CLIV|ÉR|ER|GLAUKOP|H|HUMAN|IS|JOR)IS\b	\1ISS	1	1
+\b([a-z]+ak|analys|artém|artem|anub|bas|boop|cliv|ér|er|glaukop|h|human|is|jor)is\b	\1iss	0	1
+\b(LACHÉS|LOR|MATT?H?|NEMORENS|NATIX|OSIR|STAS|STELLANT|SUBPUNCT|T[EÉ]TR|THÉM|TRIUMPHAL|TUN|UL|VORB|WALL|YANN?)IS\b	\1ISS	1	1
+\b(lachés|lor|Matt?h?|nemorens|natix|osir|stas|stellant|subpunct|t[eé]tr|thém|triumphal|tun|ul|vorb|wall|yann?)is\b	\1iss	0	1
 
-# o n: Amazon, charleston, common, Elon, fashion, icon, logon, polygon, Ron
-\b(amaz|charlest|clippert|comm|dalt|el|epsil|fashi|hexag|ic|ivarepsil)on\b	\1onn	0	1
+# i z: nikriz, Tabriz
+\b(NIKR|TABR)IZ\b	\1IZE	1	1
+\b(nikr|tabr)iz\b	\1izz	0	1
+
+# o n: Amazon, Antton (prénom basque), charleston, common, Elon, fashion, icon, logon, polygon, Ron
+\b(AMAZ|ANTT?|CANY|CHARLEST|CLIPPERT|COMM|DALT|EL|EPSIL|FASHI|HEXAG|IC|IVAREPSIL)ON\b	\1ONE	1	1
+\b(amaz|antt?|cany|charlest|clippert|comm|dalt|el|epsil|fashi|hexag|ic|ivarepsil)on\b	\1onn	0	1
+\b(LEXIC|LOG|NIX|NORT|OCT[AO]G|PENTAG|PERFM|POLYG|R|SILIC|UPSIL|V|VAREPSIL|WATS|W)ON\b	\1ONE	1	1
 \b(lexic|log|nix|nort|oct[ao]g|pentag|perfm|polyg|r|silic|upsil|v|varepsil|wats|w)on\b	\1onn	0	1
 # o n s: pluriels: commons, fashions, hexagons, icons
+\b(COMM|FASHI|HEXAG|IC|LEXIC|LOG|OCTOG|PENTAG|POLYG|SILIC)ONS\b	\1ONNZE	1	1
 \b(comm|fashi|hexag|ic|lexic|log|octog|pentag|polyg|silic)ons\b	\1onnzz	0	1
 
 # o n g: Armstrong, majong, Mékong, song
+\b(ARMSTR|D|G|M|MAJ|K|MÉK|MEK|P|Q|S|STR|T|V|W)ONG\b	\1ONGUE	1	1
 \b(armstr|d|g|m|maj|k|mék|mek|p|q|s|str|t|v|w)ong\b	\1ongg	0	1
 
 # o s: Hélios, matos, Naxos, Mykonos, Galapagos, tacos
-\b(al[oó]niss?|amorg|andr|ant[ií]par|arei|atrop|ascl[eé]pi|bacch|chi|chthoni|ch?ron|cri)[oó]s\b	\1ôss	0	1
+\b(AL[OÓ]NISS?|AMORG|ANDR|ANT[IÍ]PAR|AREI|ATH?|ATROP|ASCL[EÉ]PI|BACCH|CHI|CHTHONI|CH?RON|CRI)[OÓ]S\b	\1ÔSS	1	1
+\b(al[oó]niss?|amorg|andr|ant[ií]par|arei|ath|atrop|ascl[eé]pi|bacch|chi|chthoni|ch?ron|cri)[oó]s\b	\1ôss	0	1
+\b(D[EÉ]L|D[EÉ]IM|DELPHINI|DIONYS|É|E|ENYALI|ÉR|ER|FOLEGANDR|GAL[AÁ]PAG|GAL[EÉ]OCH|GAVD)[OÓ]S\b	\1ÔSS	1	1
 \b(d[eé]l|d[eé]im|delphini|dionys|é|e|enyali|ér|er|folegandr|gal[aá]pag|gal[eé]och|gavd)[oó]s\b	\1ôss	0	1
-\b(h[eé]li|h[eé]pha[iï]st|hypn|i|iacch|k|kalymn|karpath|k[aá]ss?|kerb[eé]r|kimol|kriophor)[oó]s\b	\1ôss	0	1
+\b(H[EÉ]LI|H[EÉ]PHA[IÏ]ST|HYPN|I|IACCH|K|KALYMN|KARPATH|K[AÁ]SS?|KERB[EÉ]R|KIMOL|KRIOPHOR|KYKL)[OÓ]S\b	\1ÔSS	1	1
+\b(h[eé]li|h[eé]pha[iï]st|hypn|i|iacch|k|kalymn|karpath|k[aá]ss?|kerb[eé]r|kimol|kriophor|kykl)[oó]s\b	\1ôss	0	1
+\b(L[EIÍ]MN|L[EÉ]R|L[EÉ]S[BV]|LEUK[OÔ]LEN|LYS|MAT|MELICHI|MIL|MYKON|NAX|NIK|N[IÍ]SS?YR)[OÓ]S\b	\1ÔSS	1	1
 \b(l[eií]mn|l[eé]r|l[eé]s[bv]|leuk[oô]len|lys|mat|melichi|mil|mykon|nax|nik|n[ií]ss?yr)[oó]s\b	\1ôss	0	1
-\b(ouran|pandem|par|parth[eé]n|p[aá]tm|pax|phaïst|phar|phob|phoib|pont|por|protogon|rh?[oó]d)[oó]s\b	\1ôss	0	1
+\b(OURAN|PANDEM|PAR|PARTH[EÉ]N|P[AÁ]TM|PAX|PHAÏST|PHAR|PHILIPP|PHOB|PHOIB|PONT|POR|PROTOGON|RH?[OÓ]D)[OÓ]S\b	\1ÔSS	1	1
+\b(ouran|pandem|par|parth[eé]n|p[aá]tm|pax|phaïst|phar|philipp|phob|phoib|pont|por|protogon|rh?[oó]d)[oó]s\b	\1ôss	0	1
+\b(SAM|S[EÉ]RIF|SIFN|S[IÍ]KIN|SKI[AÁ]TH|SK[OÓ]PEL|SKYR|SYRT?)[OÓ]S\b	\1ÔSS	1	1
 \b(sam|s[eé]rif|sifn|s[ií]kin|ski[aá]th|sk[oó]pel|skyr|syrt?)[oó]s\b	\1ôss	0	1
-\b(tac|thanat|thass?|thesmopho|thymi|t[ií]l|tin|x[eé]ni|z[aá]kynth)[oó]s\b	\1ôss	0	1
+\b(TAC|THANAT|THASS?|THESMOPH|THYMI|T[IÍ]L|TIN|X[EÉ]NI|Z[AÁ]KYNTH|ZI[CK])[OÓ]S\b	\1ÔSS	1	1
+\b(tac|thanat|thass?|thesmoph|thymi|t[ií]l|tin|x[eé]ni|z[aá]kynth|zi[ck])[oó]s\b	\1ôss	0	1
 
 # o s (o ouvert): acos(), bios, cos(), Laos
+\b(AC|BI|LAND|LA)OS\b	\1OSS	1	1
 \b(ac|bi|land|la)os\b	\1oss	0	1
 
+# u b: dub, hub, nub, rub, scrub, stub
+\b(C|DR?|FL|G?R|H|N|S[CH]R|S[LNT]|T)UB\b	\1OEUB	1	1
+\b(c|dr?|fl|g?r|h|n|s[ch]r|s[lnt]|t)ub\b	\1oeub	0	1
+\b(C|DR?|FL|G?R|H|N|S[CH]R|S[LNT]|T)UBS\b	\1OEUBZZ	1	1
+\b(c|dr?|fl|g?r|h|n|s[ch]r|s[lnt]|t)ubs\b	\1oeubzz	0	1
+
+# u c k: luck, puck, rucking, ducks, pluck, stuck...
+\b([bcdfglmpqrstvy]|c[lr]|dr|fl|pl|str?|tr)uck\b	\1oek	0	1
+\b([bcdflmpqrstv]|c[lr]|dr|fl|pl|str?|tr)ucks\b	\1oekss	0	1
+\b([bcdflmpqrst]|c[lr]|dr|fl|pl|str?|tr)ucking\b	\1oeking	0	1
+
 # u s: antivirus, Bacchus, focus, Optimus, Maximus, Dragibus
-\b(antivir|bacch|calcul|chalybei|climac|dragib|flex|flixb|foc|gradiv|hor|invict|maxim|mercuri|medic)us\b	\1uss	1	1
-\b(neptun|optim|orc|podat|porrect|quirin|resupin)us\b	\1uss	1	1
-\b(scandictemp|saturn|silvan|somn|strat|tell|temp|torcul|ven)us\b	\1uss	1	1
+\b(ANTIVIR|BACCH|CALCUL|CHALYBEI|CLIMAC|COPERNIC|DRAGIB|FLEX|FLIXB|FOC|GRADIV|HOR|INVICT|MAXIM|MERCURI|MEDIC)US\b	\1USS	1	1
+\b(antivir|bacch|calcul|chalybei|climac|copernic|dragib|flex|flixb|foc|gradiv|hor|invict|maxim|mercuri|medic)us\b	\1uss	0	1
+\b(NEPTUN|OPTIM|ORC|PODAT|PORRECT|QUIRIN|RESUPIN)US\b	\1USS	1	1
+\b(neptun|optim|orc|podat|porrect|quirin|resupin)us\b	\1uss	0	1
+\b(SCANDICTEMP|SATURN|SILVAN|SOMN|STRAT|TELL|TEMP|TORCUL|US\b	\1USS	1	1
+\b(scandictemp|saturn|silvan|somn|strat|tell|temp|torcul|us\b	\1uss	0	1
+Venus	Vénuss	1	2
 
-# igrec s: dieux égyptiens, Maëlys, sys
-\b(nephth|téth|quantal|matt?h?|s)ys\b	\1yss	0	1
-\bma[eëé]lys\b	Maëlyss	0	2
+# y m: prénom Vadym, mots non français ou abbréviations ou noms de variables
+\b([BCDFGHJ-NP-TVWXZ]|VAD)YM\b	\1YMM	1	1
+\b([bcdfghj-np-tvwxz]|vad)ym\b	\1ymm	0	1
 
+# y s: dieux égyptiens, Maëlys, sys, trouble dys
+\b(D|KAPS|NEPHTH|TÉTH|QUANTAL|MATT?H?|S)YS\b	\1YSS	1	1
+\b(d|kaps|nephth|téth|quantal|matt?h?|s)ys\b	\1yss	0	1
+\bma[eëé]lys\b	Maëlyss	0	1
 
-# adverbes en -ment: absolument, brutalement
-\b(absolu|actuelle|aligne|assuré|brillam|calme|claire|couram|douce|énormé|facile)ment\b	\1mant	0	1
-\b(bruyam|brutale|bête|chaotique|chaleureuse|charnelle|chimique|civile|coûteuse|commodé|communé)ment\b	\1mant	0	1
-\b(complète|concrète|confuse|consciencieuse|constam|continuelle|convenable|correcte)ment\b	\1mant	0	1
-\b(courageuse|courtoise|cruelle|curieuse|dangereuse|débile|délicate|délicieuse)ment\b	\1mant	0	1
-\b(drole|durable|éblouissam|efficace|égoïste|élégam|énergique|énormé|entière|enthousiasté|équitable)ment\b	\1mant	0	1
-\b(démocratique|désespéré|difficile|digne|directe|discrète|distincte|divine|douloureuse)ment\b	\1mant	0	1
-\b(essentielle|éternelle|étrange|étroite|éventuelle|exacte|exceptionnelle|excessive)ment\b	\1mant	0	1
-\b(exclusive|expressé|extraordinaire|extrême|fâcheuse|fausse|féroce|fière)ment\b	\1mant	0	1
-\b(finale|franche|générale||heureuse|immédiate|intensé|large|légère|lente|naturelle|normale)ment\b	\1mant	0	1
-\b(fine|firme|folle|formelle|forte|fougueuse|frénétique|froide|furieuse|générale|)ment\b	\1mant	0	1
-\b(généreuse|genti|globale|gracieuse|grande|graveleuse|griève|grossière|habile|harmonieuse|hâtive|honnête)ment\b	\1mant	0	1
-\b(horizontale|horrible|humble|idéale|illégale|illogique|immensé|immodéré|impitoyable|inévitable|infini|initiale)ment\b	\1mant	0	1
-\b(instantané|intensé|intentionnelle|intéressam|intime|intrigam|involontaire|irrémédiable|irrésistible|irrégulière|irrévocable)ment\b	\1mant	0	1
-\b(joyeuse|judicieuse|juste|laborieuse|légale|libre|logique|loyale|lumineuse|magnifique)ment\b	\1mant	0	1
-\b(malencontreuse|malhonnête|maligne|manifeste|matérielle|mathématique|mécham|médiocre|mélancolique|mémorable)ment\b	\1mant	0	1
-\b(méticuleuse|modeste|molle|mo|morale|mortelle|mystérieuse|naïve|nécessaire|négative|nerveuse|noble)ment\b	\1mant	0	1
-\b(notoire|officielle|opportuné|ordinaire|orgueilleuse|originale|outrageuse|paisible|partielle|passionné|parfaite)ment\b	\1mant	0	1
-\b(parfaite|particulière|poli|rapide|réelle|régulière|simple|sincère|soudaine|totale)ment\b	\1mant	0	1
-\b(positive|possible|précisé|présomptueuse|probable|propre|pudique|puissam|pure)ment\b	\1mant	0	1
-\b(pénible|périodique|personnelle|physique|piètre|pittoresque|placide|plaisam|plate)ment\b	\1mant	0	1
-\b(rare|relative|religieuse|résolu|respectueuse|rigoureuse|ronde|royale|rude|sadique|sainte|sale)ment\b	\1mant	0	1
-\b(savam|savoureuse|scrupuleuse|secrète|séduisam|sensible|sérieuse|sévère|singulière|sourde|souveraine|spéciale|spontané)ment\b	\1mant	0	1
-\b(stricte|stupéfiam|subtile|suffisam|sûre|tendre|ténébreuse|terne|timide|tragique|traîtreuse|tranquille)ment\b	\1mant	0	1
-\b(triomphale|triviale|typique|unanime|)ment\b	\1mant	0	1
+# ÿ et ÿ s: L'Haÿ-les-Roses, rue de Cloÿs
+Ÿ	igrectrèma	0	2
+ÿ	igrectrèma	0	2
+Moÿ	mouï	0	2
+\b([a-z]+)ÿs\b	\1ïss	0	1
+ÿ	ï	0	1
+
+# et mots adverbes en -ment: absolument, brutalement
+\balignements?\b	alignoeument	0	1
+doucement	douçoeument	0	2
+\b(ABSOLU|ACTUELLE|ASSURÉ|BRILLAM|CALME|CLAIRE|COURAM|ÉNORMÉ|FACILE|BRUYAM|BRUTALE|BÊTE|CHAOTIQUE|CHALEUREUSE|CHARNELLE|CHIMIQUE|CIVILE|COÛTEUSE|COMMODÉ|COMMUNÉ)MENT\b	\1MANT	1	1
+\b(absolu|actuelle|assuré|brillam|calme|claire|couram|énormé|facile|bruyam|brutale|bête|chaotique|chaleureuse|charnelle|chimique|civile|coûteuse|commodé|communé)ment\b	\1mant	0	1
+\b(COMPLÈTE|CONCRÈTE|CONFUSE|CONSCIENCIEUSE|CONSTAM|CONTINUELLE|CONVENABLE|CORRECTE|COURAGEUSE|COURTOISE|CRUELLE|CURIEUSE|DANGEREUSE|DÉBILE|DÉLICATE|DÉLICIEUSE)MENT\b	\1MANT	1	1
+\b(complète|concrète|confuse|consciencieuse|constam|continuelle|convenable|correcte|courageuse|courtoise|cruelle|curieuse|dangereuse|débile|délicate|délicieuse)ment\b	\1mant	0	1
+\b(DROLE|DURABLE|ÉBLOUISSAM|EFFICACE|ÉGOÏSTE|ÉLÉGAM|ÉNERGIQUE|ÉNORMÉ|ENTIÈRE|ENTHOUSIASTÉ|ÉQUITABLE|DÉMOCRATIQUE|DÉSESPÉRÉ|DIFFICILE|DIGNE|DIRECTE|DISCRÈTE|DISTINCTE|DIVINE|DOULOUREUSE)MENT\b	\1MANT	1	1
+\b(drole|durable|éblouissam|efficace|égoïste|élégam|énergique|énormé|entière|enthousiasté|équitable|démocratique|désespéré|difficile|digne|directe|discrète|distincte|divine|douloureuse)ment\b	\1mant	0	1
+\b(ESSENTIELLE|ÉTERNELLE|ÉTRANGE|ÉTROITE|ÉVENTUELLE|EXACTE|EXCEPTIONNELLE|EXCESSIVE|EXCLUSIVE|EXPRESSÉ|EXTRAORDINAIRE|EXTRÊME|FÂCHEUSE|FAUSSE|FÉROCE|FIÈRE)MENT\b	\1MANT	1	1
+\b(essentielle|éternelle|étrange|étroite|éventuelle|exacte|exceptionnelle|excessive|exclusive|expressé|extraordinaire|extrême|fâcheuse|fausse|féroce|fière)ment\b	\1mant	0	1
+\b(FINALE|FRANCHE|GÉNÉRALE||HEUREUSE|IMMÉDIATE|INTENSÉ|LARGE|LÉGÈRE|LENTE|NATURELLE|NORMALE|FINE|FIRME|FOLLE|FORMELLE|FORTE|FOUGUEUSE|FRÉNÉTIQUE|FROIDE|FURIEUSE|GÉNÉRALE|)MENT\b	\1MANT	1	1
+\b(finale|franche|générale||heureuse|immédiate|intensé|large|légère|lente|naturelle|normale|fine|firme|folle|formelle|forte|fougueuse|frénétique|froide|furieuse|générale|)ment\b	\1mant	0	1
+\b(GÉNÉREUSE|GENTI|GLOBALE|GRACIEUSE|GRANDE|GRAVELEUSE|GRIÈVE|GROSSIÈRE|HABILE|HARMONIEUSE|HÂTIVE|HONNÊTE|HORIZONTALE|HORRIBLE|HUMBLE|IDÉALE|ILLÉGALE|ILLOGIQUE|IMMENSÉ|IMMODÉRÉ|IMPITOYABLE|INÉVITABLE|INFINI|INITIALE)MENT\b	\1MANT	1	1
+\b(généreuse|genti|globale|gracieuse|grande|graveleuse|griève|grossière|habile|harmonieuse|hâtive|honnête|horizontale|horrible|humble|idéale|illégale|illogique|immensé|immodéré|impitoyable|inévitable|infini|initiale)ment\b	\1mant	0	1
+\b(INSTANTANÉ|INTENSÉ|INTENTIONNELLE|INTÉRESSAM|INTIME|INTRIGAM|INVOLONTAIRE|IRRÉMÉDIABLE|IRRÉSISTIBLE|IRRÉGULIÈRE|IRRÉVOCABLE|JOYEUSE|JUDICIEUSE|JUSTE|LABORIEUSE|LÉGALE|LIBRE|LOGIQUE|LOYALE|LUMINEUSE|MAGNIFIQUE)MENT\b	\1MANT	1	1
+\b(instantané|intensé|intentionnelle|intéressam|intime|intrigam|involontaire|irrémédiable|irrésistible|irrégulière|irrévocable|joyeuse|judicieuse|juste|laborieuse|légale|libre|logique|loyale|lumineuse|magnifique)ment\b	\1mant	0	1
+\b(MALENCONTREUSE|MALHONNÊTE|MALIGNE|MANIFESTE|MATÉRIELLE|MATHÉMATIQUE|MÉCHAM|MÉDIOCRE|MÉLANCOLIQUE|MÉMORABLE|MÉTICULEUSE|MODESTE|MOLLE|MO|MORALE|MORTELLE|MYSTÉRIEUSE|NAÏVE|NÉCESSAIRE|NÉGATIVE|NERVEUSE|NOBLE)MENT\b	\1MANT	1	1
+\b(malencontreuse|malhonnête|maligne|manifeste|matérielle|mathématique|mécham|médiocre|mélancolique|mémorable|méticuleuse|modeste|molle|mo|morale|mortelle|mystérieuse|naïve|nécessaire|négative|nerveuse|noble)ment\b	\1mant	0	1
+\b(NOTOIRE|OFFICIELLE|OPPORTUNÉ|ORDINAIRE|ORGUEILLEUSE|ORIGINALE|OUTRAGEUSE|PAISIBLE|PARTIELLE|PASSIONNÉ|PARFAITE|PARFAITE|PARTICULIÈRE|POLI|RAPIDE|RÉELLE|RÉGULIÈRE|SIMPLE|SINCÈRE|SOUDAINE|TOTALE)MENT\b	\1MANT	1	1
+\b(notoire|officielle|opportuné|ordinaire|orgueilleuse|originale|outrageuse|paisible|partielle|passionné|parfaite|parfaite|particulière|poli|rapide|réelle|régulière|simple|sincère|soudaine|totale)ment\b	\1mant	0	1
+\b(POSITIVE|POSSIBLE|PRÉCISÉ|PRÉSOMPTUEUSE|PROBABLE|PROPRE|PUDIQUE|PUISSAM|PURE|PÉNIBLE|PÉRIODIQUE|PERSONNELLE|PHYSIQUE|PIÈTRE|PITTORESQUE|PLACIDE|PLAISAM|PLATE)MENT\b	\1MANT	1	1
+\b(positive|possible|précisé|présomptueuse|probable|propre|pudique|puissam|pure|pénible|périodique|personnelle|physique|piètre|pittoresque|placide|plaisam|plate)ment\b	\1mant	0	1
+\b(RARE|RELATIVE|RELIGIEUSE|RÉSOLU|RESPECTUEUSE|RIGOUREUSE|RONDE|ROYALE|RUDE|SADIQUE|SAINTE|SALE|SAVAM|SAVOUREUSE|SCRUPULEUSE|SECRÈTE|SÉDUISAM|SENSIBLE|SÉRIEUSE|SÉVÈRE|SINGULIÈRE|SOURDE|SOUVERAINE|SPÉCIALE|SPONTANÉ)MENT\b	\1MANT	1	1
+\b(rare|relative|religieuse|résolu|respectueuse|rigoureuse|ronde|royale|rude|sadique|sainte|sale|savam|savoureuse|scrupuleuse|secrète|séduisam|sensible|sérieuse|sévère|singulière|sourde|souveraine|spéciale|spontané)ment\b	\1mant	0	1
+\b(STRICTE|STUPÉFIAM|SUBTILE|SUFFISAM|SÛRE|TENDRE|TÉNÉBREUSE|TERNE|TIMIDE|TRAGIQUE|TRAÎTREUSE|TRANQUILLE|TRIOMPHALE|TRIVIALE|TYPIQUE|UNANIME|)MENT\b	\1MANT	1	1
+\b(stricte|stupéfiam|subtile|suffisam|sûre|tendre|ténébreuse|terne|timide|tragique|traîtreuse|tranquille|triomphale|triviale|typique|unanime|)ment\b	\1mant	0	1
+\b(VRAI|ADROITE|AGRÉABLE|AMPLE|AMÈRE|AMOUREUSE|APPROXIMATIVE|ARTIFICIELLE|AVEUGLÉ|BADINE|BIZARRE|BRIÈVE)MENT\b	\1MANT	1	1
 \b(vrai|adroite|agréable|ample|amère|amoureuse|approximative|artificielle|aveuglé|badine|bizarre|briève)ment\b	\1mant	0	1
 
 # adverbes en -emment: ardemment, évidemment
+\b(ARD|APPAR|DIFFÉR|ÉVID|FRÉQU|IMPATI|IMPRUD|PATI|PRUD|SCI)EMMENT\b	\1AMANT	1	1
 \b(ard|appar|différ|évid|fréqu|impati|imprud|pati|prud|sci)emment\b	\1amant	0	1
+
+# Noms de processus Linux et quelques Windows
+# ctl = control
+\b(alsa|audio|boot|bluetooth|bus|cert|hostname|locale|login|network|pa|resolve|sys|system|timedate|userdb|virt)ctl\b	\1 c t l	1	1
+# d = démon
+\b(acpi|audit|cron|docker|init|journal|kthread|login|network|polkit|rsyslog|system|udev)d\b	\1 d	1	1
 
 
 
@@ -1067,8 +1340,11 @@ abs	a b s	0	2
 absread	a b s riidd	1	2
 abswrite	a b s vraïte	1	2
 Abu	abou	1	2
+account	oecaounntt	0	2
+accounts	oecaounntss	0	2
 ACCRINT	a c c r inntt	1	2
 ACCRINTM	a c c r inntt m	1	2
+acl	a c l	0	2
 acosh	acoss h	0	2
 acosl	acoss l	1	2
 acot	acott	0	2
@@ -1082,6 +1358,9 @@ adequate	adéqwate	0	2
 adjacent	adjassant	0	2
 adr	a d r	1	2
 AEEH	A E E H	0	2
+aem	a e m	1	2
+aero	aéro	0	2
+aerospace	aérospèice	0	2
 AESH	a e s h	1	2
 aeternam	éternam	0	2
 AFP	a f p	0	2
@@ -1091,10 +1370,12 @@ again	oeguèinn	0	2
 against	oeguèinnstt	0	2
 Agefiph	agéfipp	0	2
 agnus	aniouss	0	2
+ahead	oehède	0	2
 Ahmet	armett	0	2
 Aiguilhe	aiguille	1	2
 airbnb	air bi and bi	0	2
 Akai	Akail	0	2
+Alan	alann	0	2
 Albertville	Alberville	0	2
 ALEA	aléa	1	2
 alert	alertt	0	2
@@ -1103,13 +1384,21 @@ alike	oeulaïke	0	2
 all	oll	0	2
 allegretto	allégretto	0	2
 allegro	allégro	0	2
+allow	oeullow	0	2
+allows	oeullowzz	0	2
 alloy	aloï	0	2
+aloe	aloé	0	2
 along	oeulongg	0	2
 aloud	oeulaoudd	0	2
 already	olrédy	0	2
 alright	olraïtt	0	2
+als	a l s	1	2
+also	olso	0	2
 always	olwèizz	0	2
 Alzheimer	Alzail moer	0	2
+american	amoeuricann	0	2
+amf	a m f	0	2
+AMHA	a m h a	0	2
 Amit	Amitt	0	2
 AMORDEGRC	amor degrr c	1	2
 AMORLINC	amor linn c	1	2
@@ -1131,22 +1420,23 @@ any	èny	0	2
 anybody	èny body	0	2
 AnyDesk	ènidesk	0	2
 anyone	ènywane	0	2
-anything	èny thing	0	2
+anything	ènyfing	0	2
 anytime	èny taïme	0	2
 anyway	èny oueil	0	2
 anywhere	èny ouaire	0	2
 anywhereas	èny ouairazz	0	2
 AOC	A O C	1	2
+aol	a o l	0	2
 AOP	A O P	1	2
 APE	a p e	1	2
 APF	a p f	0	2
 api	a p i	0	2
+apk	a p k	0	2
 apl	a p l	0	2
-append	appoendd	0	2
-appends	appoendzz	0	2
 applied	oepplaïdd	0	2
 applies	oepplaïzz	0	2
 apply	oepplail	0	2
+apps	apss	0	2
 APY	apéigrec	1	2
 Arbresle	Arbrèle	1	2
 arccos	arc coss	1	2
@@ -1162,6 +1452,7 @@ arcsinus	arksinuss	0	2
 arctanh	arctan h	1	2
 area	èri a	0	2
 areas	èri azz	0	2
+arena	arèna	0	2
 arg	argg	1	2
 args	argzz	0	2
 Arlanc	Arlan	1	2
@@ -1169,11 +1460,12 @@ Arlempdes	Arlemdes	1	2
 Armenia	arménia	1	2
 ARRAYTOTEXT	array tou textt	1	2
 arrows	arowzz	0	2
+ARS	a r s	0	2
 arsinh	arsinn h	1	2
 ascii	aski	0	2
 ASE	azoe	1	2
 Aser	Aserr	1	2
-aside	assaïdd	0	2
+aside	assailldd	0	2
 asin	assinn	0	2
 asinh	assinn h	0	2
 asinl	assinn l	1	2
@@ -1182,10 +1474,12 @@ assert	assertt	0	2
 assist	assist	0	2
 asttime	a s t taïme	1	2
 asus	azuss	0	2
+ATACMS	atacammss	1	2
 atan2	atan 2	0	2
 atanh	atan h	0	2
 atanl	atan l	1	2
 atexit	att egzitt	0	2
+ATH	a t h	1	2
 attempt	oetèmmpte	0	2
 attempts	oetèmmptse	0	2
 AUDCAD	a u d c a d	1	2
@@ -1193,6 +1487,7 @@ audiodg	audio d g	1	2
 auditpol	audit pol	1	2
 AUDJPY	a u d j p igrec	1	2
 august	aowgoest	0	2
+auto	ôto	0	2
 autochk	auto c h k	1	2
 autofmt	auto f m t	1	2
 available	oevèiléboeul	0	2
@@ -1212,6 +1507,7 @@ awards	oewardzz	0	2
 awards	oewardzz	0	2
 aware	oewerr	0	2
 away	oewayy	0	2
+AWS	a w s	0	2
 awt	a w té	0	2
 Aya	A ya	1	2
 Aylin	Aïlinn	0	2
@@ -1222,27 +1518,32 @@ azoy	azoï	0	2
 baaupdate	b a a update	1	2
 baby	bèïby	0	2
 backbeat	backbitt	0	2
-backend	bakènndd	0	2
 backends	bakènndss	0	2
 backepsilon	backépsilonn	1	2
-backward	backwardd	0	2
-backwards	backwardzz	0	2
+background	backgraoundd	0	2
 bacon	béconn	0	2
-bad	badd	0	2
 badminton	badminntonn	0	2
 baht	bahtt	0	2
 BAHTTEXT	bahtt textt	1	2
 baion	baïônn	0	2
 balalaika	balalaïka	0	2
+balls	bôlss	0	2
 band	bandd	0	2
 Bandcamp	bandcampe	0	2
 bands	bandzz	0	2
 barbecue	barbekiou	0	2
 barline	barlaïne	0	2
+barlines	barlaïnnze	0	2
 based	bèizde	0	2
 baseline	bèzlaïne	0	2
 basketball	basketbaul	0	2
+bath	baf	0	2
+bathroom	bafroumm	0	2
+bathtub	baftoeub	0	2
+bathtubs	baftoeubzz	0	2
 batucada	batoucada	0	2
+batucadeiras	batoucadeirass	0	2
+batucadeiros	batoucadeirôss	0	2
 Bayram	Baïram	0	2
 bağlama	baalama	0	2
 bbox	bi box	0	2
@@ -1293,9 +1594,7 @@ belongings	bilonguinngzz	0	2
 belongs	bilongzz	0	2
 below	bilow	0	2
 bemyeyes	bi maï aïzz	0	2
-bend	bènndd	0	2
 bendir	benndir	0	2
-bends	bènndss	0	2
 Benin	béninn	1	2
 Benz	Bennzz	0	2
 Berlioz	Berliozz	0	2
@@ -1304,6 +1603,7 @@ beta	béta	0	2
 BETADIST	bétadist	1	2
 BETAINV	béta i n v	1	2
 between	bitwine	0	2
+BEV	b e v	1	2
 beware	biwerr	0	2
 Beyza	bèïza	0	2
 Bhutan	Boutann	0	2
@@ -1312,8 +1612,8 @@ Bichkek	Biche kekk	1	2
 bicycle	baïcikoeul	0	2
 Biden	Baïdoen	0	2
 biggest	biguestt	0	2
-bike	baïke	0	2
-bikes	baïkse	0	2
+bike	baillke	0	2
+bikes	baillkse	0	2
 Billom	Biyon	1	2
 BIN2DEC	binn 2 dec	0	2
 BIN2HEX	binn 2 hex	0	2
@@ -1334,7 +1634,6 @@ BITAND	bitt anndd	0	2
 Bitdefender	bitdéfènndoer	0	2
 BITOUEXCLUSIF	bitt ou exclusif	1	2
 bleed	bliidd	0	2
-blend	blènndd	0	2
 blender	blènndoer	0	2
 Blesle	Blèle	0	2
 blew	blouw	0	2
@@ -1345,6 +1644,7 @@ blink	blinnkk	0	2
 blinks	blinnkss	0	2
 blit	blitt	0	2
 blockquote	block quote	1	2
+blocks	blokss	0	2
 bluegrass	blougrass	0	2
 Bluesky	blouskail	0	2
 blul	bloul	0	2
@@ -1367,7 +1667,6 @@ bounds	boundzz	0	2
 Bouygues	Bouïgues	0	2
 brace	brèice	0	2
 braces	brèicizz	0	2
-Brad	Bradd	1	2
 Brahms	Brahmss	0	2
 Brandenburg	Branndènnbourgg	1	2
 brassens	brasseinss	0	2
@@ -1376,7 +1675,7 @@ breadcrumbs	brèdcroemmbzz	0	2
 breakable	brèkèbeul	0	2
 breakdance	brèkdènnse	0	2
 breaking	brèking	0	2
-breed	breedd	0	2
+breed	briidd	0	2
 breeds	breedzz	0	2
 breve	brève	1	2
 bricks	brikss	0	2
@@ -1398,20 +1697,22 @@ brush	broesh	0	2
 brushes	broechizz	0	2
 brushless	broechless	0	2
 bslash	b slash	1	2
-bubble	boeboeul	0	2
 bubbles	boeboeulzz	0	2
 bucket	boeckett	0	2
 buckets	boecketss	0	2
 buffer	boeffoer	0	2
 buffered	boeffoerdd	0	2
 buffers	boeffoerzz	0	2
-buffo	bouffo	0	2	
+buffo	bouffo	0	2
 bug	boeg	0	2
 bugfix	boegfix	0	2
+bugfixes	boegfix	0	2
 bugs	boegzz	0	2
 build	buildd	0	2
 builds	builddzz	0	2
 builds	buildzz	0	2
+builtin	builtinn	0	2
+builtins	builtinnzz	0	2
 bull	boul	0	2
 bullish	bouliche	0	2
 bulls	boulzz	0	2
@@ -1436,6 +1737,11 @@ buys	baïzz	0	2
 buzz	boezz	0	2
 BYD	biwail di	0	2
 bye	bail	0	2
+BYOD	b igrec o d	1	2
+bypass	baillpass	0	2
+bypassed	baillpasde	0	2
+bypasses	baillpassizz	0	2
+bytecode	baillte code	0	2
 bytes	baïtss	0	2
 cabsl	cab s l	1	2
 cacls	c a c l s	1	2
@@ -1445,28 +1751,31 @@ cakewalk	kèikwolkk	0	2
 calculatation	calculèichioenn	0	2
 calculate	calculèite	0	2
 calculated	calculèitidd	0	2
+calendar	calèndar	0	2
+Calendau	calèndao	0	2
 call	caull	0	2
 called	cauldd	0	2
+calling	cauling	0	2
 calls	caulzz	0	2
 Cambridge	Cammbridge	1	2
 cancelled	cancelde	0	2
+cannot	cann nott	0	2
 cantabile	canntabilé	0	2
 canvas	canevas	0	2
 Capharnaüm	cafarnahum	0	2
 caps	capss	0	2
-card	cardd	0	2
-cards	cardzz	0	2
 care	kère	0	2
 Carrez	Carrèze	1	2
-cart	cartt	0	2
-carts	cartss	0	2
 castle	castoeul	0	2
 castles	castoeulzz	0	2
 cavaquinho	cavaquinio	0	2
 cci	cécéi	0	2
+cdiscount	c discountt	0	2
+cedex	cédex	0	2
 ceil	cèile	0	2
 ceill	cèile l	1	2
 CEL	c e l	1	2
+cells	celzz	0	2
 centered	cènntoerde	0	2
 centers	cènntoerzz	0	2
 CEO	c e o	1	2
@@ -1486,26 +1795,36 @@ chart	tchartt	0	2
 charts	tchartss	0	2
 Chaspinhac	Chaspignac	1	2
 check	tcheck	0	2
-checked	tcheckedd	0	2
+checked	tcheckidd	0	2
 checkout	tchèckaoutt	0	2
 checks	tcheckss	0	2
 CHERCHEB	cherche b	1	2
+cherub	tchéroeub	0	2
+cherubs	tchéroeubzz	0	2
 chglogon	c h g logonn	1	2
 chgport	c h g portt	1	2
 chgusr	c h g iouzoer	1	2
-child	tchaïldd	0	2
-childs	tchaïldss	0	2
+chiendent	chien dent	0	2
+child	tchailllde	0	2
+childs	tchaillldss	0	2
 Chilhac	Chillac	1	2
 China	Tchaïna	1	2
 chinese	tchaïnizz	0	2
+chipset	tchipsett	0	2
+chipsets	tchipsetss	0	2
 Chisinau	Kichinau	1	2
 choice	tchoïce	0	2
 choices	tchoïcizz	0	2
 Chomelix	Chomeli	0	2
+choose	tchouze	0	2
+chooses	tchouzizz	0	2
+choosing	tchouzing	0	2
 chord	kordd	0	2
 chords	korddzz	0	2
 chosen	tchouzoen	0	2
 chown	c h ohouwn	1	2
+chub	tchoeub	0	2
+chubs	tchoeubzz	0	2
 Chuck	Tchoeck	0	2
 chunk	tchoennkk	0	2
 chunks	tchoennkss	0	2
@@ -1513,7 +1832,6 @@ church	tchoertch	0	2
 cipher	saïfoer	0	2
 circle	cirkoeul	0	2
 circles	cirkoeulzz	0	2
-clad	cladd	0	2
 clean	clinn	0	2
 cleanmgr	clean m g r	1	2
 cleans	clinnzz	0	2
@@ -1536,13 +1854,14 @@ clusters	cloestoerzz	0	2
 Clyde	claïde	0	2
 cmake	cémèike	0	2
 cmdkey	c m d key	1	2
-cm²	centimètre carré	1	2
-cm³	centimètre cube	1	2
+CNED	knèdd	0	2
+CNES	cnèss	0	2
 CNUM	c num	1	2
 Coast	côstt	0	2
 coaster	côstoer	0	2
 coasters	côstoerzz	0	2
 cocek	tchotchèk	0	2
+cocktails	coktèl
 COD	c o d	1	2
 COI	c o i	1	2
 cold	cauldd	0	2
@@ -1550,9 +1869,12 @@ collect	collectt	0	2
 collects	collectss	0	2
 coloratura	coloratoura	0	2
 colorcpl	color c p l	1	2
+colors	colorzz	0	2
 Columbia	Coloumbia	1	2
 COLUMN	column	1	2
 COMBIN	combinn	1	2
+combination	combineilchionn	0	2
+combinations	combineilchionnzz	0	2
 come	cohme	0	2
 comes	cohmze	0	2
 command	commandd	0	2
@@ -1568,6 +1890,8 @@ computers	compioutoerzz	0	2
 computes	compioutse	0	2
 concatenate	concattenèite	0	2
 CONCATENER	concaténer	1	2
+conflict	conflictt	0	2
+conflicts	conflictss	0	2
 conjugate	conjuguète	0	2
 connecticut	connecticoeute	0	2
 context	contextt	0	2
@@ -1603,10 +1927,12 @@ crossfade	crossfèide	0	2
 crosshair	cross hair	0	2
 crowd	craoudd	0	2
 crowdfunding	craoudfoeunding	0	2
+crowdfundings	craoudfoeundinngzz	0	2
 CRUD	crudd	1	2
 crumble	croemmboeul	0	2
 crumbs	croemmbzz	0	2
 crunch	croeuntch	0	2
+crush	croeuche	0	2
 ctfmon	c t f monn	1	2
 cttune	c t tioune	1	2
 CUBEKPIMEMBER	cube k p i mèmmboer	1	2
@@ -1628,11 +1954,14 @@ curl	coeurl	0	2
 cursors	cursorzz	0	2
 customer	coeustomoer	0	2
 customers	coeustomoerzz	0	2
+customized	coeustomaïzde	0	2
+customs	coeustommzz	0	2
 cut	coeutt	0	2
 cuts	coeutss	0	2
 Cuzco	Couzco	1	2
+cycling	saillcling	0	2
+cymb	cimbb	0	2
 Cyprus	Saïpruss	0	2
-DADGAD	Dadgadd	1	2
 damp	dampp	0	2
 dance	dènnce	0	2
 Darmstadt	Darnchtatt	1	2
@@ -1666,8 +1995,18 @@ DEC2HEX	dec 2 hex	0	2
 DEC2OCT	dec 2 octt	0	2
 decay	dikayy	0	2
 december	dicèmmboer	0	2
+decide	diçaillde	0	2
+decided	diçailldidd	0	2
+decides	diçailldze	0	2
+deciding	diçaillding	0	2
 DECODEURL	décode U R L	0	2
 decrease	dicrease	0	2
+decreased	dicreazde	0	2
+decreases	dicreasizz	0	2
+decreasing	dicreazing	0	2
+dedicate	dedikèïte	0	2
+dedicated	dedikèïtidd	0	2
+dedicates	dedikèïtse	0	2
 Deezer	dizoer	0	2
 default	difaulltt	0	2
 defaults	difaulltss	0	2
@@ -1691,28 +2030,35 @@ Denver	Dennvoer	1	2
 deny	dinail	0	2
 department	diparttmènntt	0	2
 departments	diparttmènntss	0	2
+depend	dipèndd	0	2
 dependencies	dépendencizz	0	2
 dependency	dépendenci	0	2
+depends	dipèndzz	0	2
 deposit	dépositt	0	2
 deprecated	dépékèitidd	0	2
 Derin	dérinn	0	2
 deselect	déssélectt	0	2
+designed	dizaïnnde	0	2
 desk	dèskk	0	2
 desktop	dèssktopp	0	2
 destroy	destroï	0	2
 det	dètt	1	2
+determinate	déterminèite	0	2
+determinated	déterminèitidd	0	2
+determinates	déterminèitse	0	2
+determinating	déterminèiting	0	2
 detuned	ditioundd	0	2
 Deutsch	doïtch	0	2
-device	divaïce	0	2
-devices	divaïcizz	0	2
+device	divaillce	0	2
+devices	divaillcizz	0	2
 DGET	D guett	1	2
 dgfip	 d g f i p	0	2
 diameter	diamétoer	0	2
 diamond	daïmôndd	0	2
 diamonds	daïmôndss	0	2
 die	dail	1	2
-died	daïdd	0	2
-dies	daïzz	0	2
+died	dailldd	0	2
+dies	daillzz	0	2
 diez	dièse	0	2
 diging	diguing	0	2
 digits	digitss	0	2
@@ -1725,6 +2071,7 @@ disabled	dissèiboeuldd	0	2
 disables	dissèiboeulzz	0	2
 disclaimer	disclèimoer	0	2
 Discord	Discordd	0	2
+discount	discountt	0	2
 diskraid	disk raidd	1	2
 dislike	dislaïke	0	2
 display	displeil	0	2
@@ -1734,10 +2081,10 @@ distort	distortt	0	2
 dive	daïve	0	2
 dived	daïvde	0	2
 dives	daïvze	0	2
-divide	divaïde	0	2
-divider	divaïdoer	0	2
-dividers	divaïdoerzz	0	2
-divides	divaïdze	0	2
+divide	divaillde	0	2
+divider	divailldoer	0	2
+dividers	divailldoerzz	0	2
+divides	divailldze	0	2
 diving	daïving	0	2
 DIY	di aï wail	1	2
 djoin	d djoïnn	1	2
@@ -1749,13 +2096,11 @@ dmclient	dm client	1	2
 dmesg	d m e s g	1	2
 DMIN	D minn	1	2
 does	dazz	0	2
-doesn't	dazzoentt	0	2
 doina	doïna	0	2
 doing	dou inng	0	2
 DOLLARDE	dollar de	1	2
 DOLLARFR	dollar fr	1	2
 dom	domm	0	2
-don't	dontt	0	2
 donut	donoett	0	2
 donuts	donoetss	0	2
 Dortmund	Dortmoundd	1	2
@@ -1776,8 +2121,7 @@ downloaded	downlôdidd	0	2
 downloader	downlôdoer	0	2
 downloading	downlôding	0	2
 downloads	downlôdss	0	2
-downward	downwardd	0	2
-downwards	downwardzz	0	2
+downside	daounsaillde	0	2
 dpi	d p i	0	2
 DPRODUCT	D prodoektt	1	2
 draft	draftt	0	2
@@ -1815,9 +2159,7 @@ DSTDEV	D s t dev	1	2
 DSTDEVP	D s t dev p	1	2
 dstokenclean	d s tokoen clinn	1	2
 DSUM	D sum	1	2
-dub	doeb	0	2
-duck	doek	0	2
-ducking	doecking	0	2
+duckduckgo	doeuck doeuck go	0	2
 dug	doegg	0	2
 Duke	Diouke	0	2
 dumbek	doumbek	0	2
@@ -1835,6 +2177,7 @@ Dxpserver	d x p servoer	1	2
 dynamic	daïnamic	0	2
 dynamics	daïnamicss	0	2
 each	itche	0	2
+EAP	e a p	1	2
 earn	oernn	0	2
 earned	oerndd	0	2
 earning	oerning	0	2
@@ -1856,11 +2199,13 @@ EDATE	e date	1	2
 edf	eudéef	0	2
 edit	editt	0	2
 edpnotify	e d p notify	1	2
-Eduard	Edouardd	0	2
+EDTA	e d t a	0	2
 eelv	e e l vé	0	2
 Efe	éfé	0	2
 effect	effectt	0	2
 effects	effectss	0	2
+efferalgan	effèralgan	0	2
+EFS	e f s	0	2
 efsui	 e f s u i	1	2
 Egypt	idjiptt	0	2
 Egypte	égypte	1	2
@@ -1879,10 +2224,11 @@ Eleni	éléni	1	2
 eleven	ilèvoen	0	2
 Ellington	Ellinngtonn	0	2
 elseif	else if	0	2
+elsewhere	else ouaire	0	2
 EMA	e m a	1	2
 emailed	imèïlde	0	2
-embed	èmmbedd	0	2
-embedded	èmmbèdedd	0	2
+embed	èmmbidd	0	2
+embedded	èmmbèdidd	0	2
 embeds	èmmbedss	0	2
 Emirates	émirèïtse	0	2
 eml	e m l	0	1
@@ -1894,6 +2240,10 @@ enable	énèiboeul	0	2
 enabled	énèiboeuldd	0	2
 enables	énèiboeulzz	0	2
 ENCODEURL	encode U R L	0	2
+encounter	ènncountoer	0	2
+encountered	ènncountoerde	0	2
+encounters	ènncountoerzz	0	2
+ended	ènndidd	0	2
 endif	ènnddif	0	2
 ending	ènndding	0	2
 endings	ènnddinngzz	0	2
@@ -1937,14 +2287,19 @@ EPOCHTODATE	epoktoudate	1	2
 eps	e p s	0	2
 Epstein	Epchtaïnn	1	2
 equal	icoual	0	2
-equalizer	ecoualizoer	0	2
+equalization	icoualaillzèïchoenn	0	2
+equalizations	icoualaillzèïchoennzz	0	2
+equalize	icoualaillze	0	2
+equalized	icoualaillzde	0	2
+equalizer	icoualaillzoer	0	2
+equalizes	icoualaillzizz	0	2
+equalizing	icoualaillzing	0	2
 equals	icoualss	0	2
 Equateur	ékouateur	1	2
 equation	équation	0	2
 Equatorial	éqwatorial	0	2
 equivalent	éqwivalenntt	0	2
 ERC	e r c	1	2
-Eren	érènn	0	2
 Erevan	Yérévann	1	2
 ERF	E r f	1	2
 Erythrée	érythrée	1	2
@@ -1960,7 +2315,9 @@ ETH	E T H	0	2
 Ethena	eténa	0	2
 Ether	éthèr	1	2
 ethereum	étérhum	0	2
+etl	E T L	0	2
 etoro	itoro	0	2
+Ets	e t s	0	2
 ETS	e t s	1	2
 EURAUD	e u r a u dé	1	2
 EURCAD	e u r c a d	1	2
@@ -1969,8 +2326,11 @@ EURJPY	e u r j p igrec	1	2
 EURL	e u r l	0	2
 EURNOK	e u r n o k	1	2
 EUROCONVERT	euro convertt	1	2
+European	youropéann	0	2
+Europeans	youropéannzz	0	2
 EURSEK	e u r s e k	1	2
 EURTRY	e u r t r igrec	1	2
+EVA	e v a	1	2
 even	ivoenn	0	2
 eventvwr	event vwr	1	2
 everyone	évriouane	0	2
@@ -1983,14 +2343,13 @@ exit	egzitt	0	2
 exotics	exotikss	0	2
 expand	expandd	0	2
 expl	exp l	1	2
+explained	explèinnde	0	2
 explicit	explicitt	0	2
 EXPON	exponn	1	2
 EXPONDIST	exponn distt	1	2
-extend	extendd	0	2
-extends	extendss	0	2
 extract	extractt	0	2
 eye	ail	0	2
-eyes	aïzz	0	2
+eyes	aillzz	0	2
 fabs	f a b s	1	2
 fabsl	f a b s l	1	2
 facebook	fèicebook	0	2
@@ -2001,6 +2360,7 @@ faders	fèidoerzz	0	2
 fading	fèiding	0	2
 Fahrenheit	Faroe-naïte	0	2
 fail	fèïl	0	2
+failed	fèïlde	0	2
 fails	fèïlzz	0	2
 fake	fèike	0	2
 fall	faull	0	2
@@ -2008,19 +2368,18 @@ fallen	faulloen	0	2
 falling	fauling	0	2
 falls	faulzz	0	2
 FAQ	èfacu	0	2
-farad	faradd	0	2
 fault	faulltt	0	2
-Fay	faï	1	2
 fclip	f clip	1	2
 fclose	èfclose	1	2
 fcloseall	èfclozaul	1	2
 fcolorbox	èfcolorbox	1	2
+fda	f d a	0	2
 FDIST	F distt	1	2
 feat	fitt	0	2
 february	fébrouary	0	2
 fed	fedd	0	2
-feed	fiydd	0	2
-feeds	fiydzz	0	2
+feed	fyhydd	0	2
+feeds	fyhydzz	0	2
 Fender	fènndoerr	0	2
 feof	f e o f	1	2
 few	fiou	0	2
@@ -2041,6 +2400,7 @@ fighting	faïting	0	2
 fights	faïtss	0	2
 Fiji	Fidji	0	2
 filename	faïlenèime	0	2
+filenames	faïlenèimmze	0	2
 fill	filhl	0	2
 fills	filhlze	0	2
 FILTERXML	filtoer x m l	1	2
@@ -2055,29 +2415,37 @@ finds	faïnndzz	0	2
 findstr	faïnndd s t r	0	2
 finger	finngoerr	0	2
 fingered	finngoerdd	0	2
+fingering	finngoering	0	2
+fingerings	finngoerinngze	0	2
 fingers	finngoerzz	0	2
 finish	finiche	0	2
 finished	finichde	0	2
 Finland	Finnlandd	0	2
 fire	faïoer	0	2
+fired	faïoerdd	0	2
 firefox	faïoerfox	0	2
 fires	faïoerzz	0	2
 firewall	faïoer wôll	0	2
+first	foerstt	0	2
+firsts	foerstss	0	2
 Fisher	fichoer	0	2
-five	faïve	0	2
-fiver	faïvoer	0	2
+five	faillve	0	2
+fiver	faillvoer	0	2
 fixed	fixedd	0	2
 FIXME	fix mi	1	2
+flags	flagze	0	2
 flanc	flan	0	2
 flanger	flanndjoer	0	2
 flattened	flattoende	0	2
 fled	fledd	0	2
 flight	flaïtt	0	2
+flightradar	flailltradar	0	2
 flights	flaïtss	0	2
 flirt	floertt	0	2
 flirter	floerter	0	2
 float	flautt	0	2
 floating	flauting	0	2
+floats	flauttss	0	2
 floorl	flour l	1	2
 flung	floeng	0	2
 flush	floesh	0	2
@@ -2088,6 +2456,7 @@ fly	flail	0	2
 flyer	flaïoer	0	2
 flyers	flaïoerss	0	2
 flying	flaïinngg	0	2
+flyout	flail aoutt	0	2
 fmamenca	flamennca	0	2
 fmamenco	flamennco	0	2
 fmodl	f modd l	1	2
@@ -2100,6 +2469,7 @@ fontdrvhost	fontt drv host	1	2
 fonts	fontss	0	2
 forall	foroll	1	2
 foreach	foritche	1	2
+foreground	fore graoundd	0	2
 foresaw	forsaw	0	2
 foresee	forsee	0	2
 foreseen	forsinn	0	2
@@ -2112,8 +2482,7 @@ forgiving	forguiving	0	2
 forgot	forgott	0	2
 forsake	forsèike	0	2
 forsaken	forsèikoen	0	2
-forward	forwardd	0	2
-forwards	forwardzz	0	2
+Fortnite	fortnaillte	0	2
 found	foundd	0	2
 fourteen	fohôrtinn	0	2
 fourth	forth	0	2
@@ -2134,12 +2503,11 @@ frequently	fréqwènntly	0	2
 fretboard	fretbordd	0	2
 fretless	frètless	0	2
 frets	fretss	0	2
-friend	frienndd	0	2
-friends	frienndzz	0	2
 fryer	fraïoer	0	2
 Frèd	Frèdd	1	2
 fsetpos	f settpauss	1	2
 fsquirt	f squirt	1	2
+fstab	f s tabb	0	2
 fstat	f statt	1	2
 fsutil	fs util	1	2
 ftell	f tell	1	2
@@ -2147,6 +2515,8 @@ fujara	fouyara	0	2
 Fuji	Fouji	1	2
 fullscreen	foulscrinn	0	2
 fun	foenn	0	2
+function	foenkchioen	0	2
+functions	foenkchioenzz	0	2
 fund	foeundd	0	2
 funding	foeunding	0	2
 funds	foeundzz	0	2
@@ -2158,11 +2528,11 @@ fveprompt	f v e promptt	1	2
 FVSCHEDULE	F V skédiule	1	2
 fwrite	f vraïtt	1	2
 FYI	F Y I	1	2
-Gad	Gadd	1	2
 game	guèime	0	2
 gamer	guèimoer	0	2
 gamers	guèimoerzz	0	2
 games	guèimmze	0	2
+gamestop	guèime stopp	0	2
 gaming	guèiming	0	2
 GAMMAINV	Gamma i n v	1	2
 GAMMALN	Gamma l n	1	2
@@ -2170,21 +2540,25 @@ gate	guèïte	0	2
 gates	guèïtse	0	2
 GAUCHEB	gauche b	1	2
 Gayard	Gaillard	0	2
+gchord	g kordd	1	2
+gchordbars	g kordd barzz	1	2
 gear	guir	0	1
 gears	guirzz	0	1
 ged	gedd	0	2
 geek	guikk	0	2
 geeks	guikss	0	2
 geev	guive	0	2
+gender	dgenndoer	0	2
+genders	dgenndoerzz	0	2
 generate	générèitt	0	2
 generated	générèitidd	0	2
 generates	générèitss	0	2
+Genest	Genêt	1	2
 geo	géo	0	2
 GEOMEAN	Géo minn	1	2
 Georgia	Djiaurdjia	0	2
 Gers	Gerss	0	2
 Gershwin	Guerchouinn	0	2
-GES	g e s	1	2
 gesture	djesture	0	2
 gestures	djesturze	0	2
 get	guètt	0	2
@@ -2196,6 +2570,7 @@ getfont	guett fontt	1	2
 getftime	guett f taïme	1	2
 getimgdim	guett i m g dimm	1	2
 getlinesettings	guett laïne settinngzz	1	2
+getopts	guett optss	0	2
 getpalettesize	guett palette saïze	1	2
 getpid	guett p i d	1	2
 GETPIVOTDATA	guett pivott data	1	2
@@ -2206,8 +2581,9 @@ getting	guètting	0	2
 Gibson	guibsonn	0	2
 girls	guoerlzz	0	2
 Git	guite	0	2
-github	guiteub	0	2
+github	guitoeub	0	2
 Giulia	Djoulia	1	2
+Giumri	guioumri	0	2
 give	guive	0	2
 given	guivoen	0	2
 gives	guivzz	0	2
@@ -2234,7 +2610,6 @@ gpscript	g p script	1	2
 gpupdate	g p oepdèite	1	2
 grace	grèice	0	2
 graces	grèicizz	0	2
-grad	gradd	0	2
 graile	graïle	0	2
 grant	grantt	0	2
 grants	grantss	0	2
@@ -2245,9 +2620,9 @@ green	grinn	0	2
 Greenbull	Grinnboul	0	2
 Greenwich	Grinnwitch	1	2
 grew	grouw	0	2
-grids	gridzz	0	2
 Grieg	Grigg	0	2
 grind	grinndd	0	2
+ground	graoundd	0	2
 GROUPBY	groupp bail	1	2
 groups	groupss	0	2
 grows	growzz	0	2
@@ -2257,29 +2632,31 @@ grunge	groendge	0	2
 guard	gwardd	0	2
 Guatemala	Gouatémala	1	2
 GUI	g u i	1	2
+GUID	g u i d	1	2
+guided	gaïdidd	0	2
 gunzip	g oenzipp	1	2
-guys	gaïzz	0	2
+guys	gaillzz	0	2
 Gwendal	Gwenndal	1	2
 gypsies	djipsizz	0	2
 gypsy	djipsi	0	2
 gzip	gézipp	0	2
-HAD	h a d	1	2
-had	hadd	0	2
+habanera	habanéra	0	2
 haendel	henndèl	0	2
 haha	ha ha	0	2
 hahaha	ha ha ha	0	2
 Haiti	Haïti	0	2
 halay	halail	0	2
+halloween	halowinn	0	2
 hammered	hamoerde	0	2
 Hammond	hamonndd	0	2
 handle	handoeul	0	2
 handles	handoeulzz	0	2
+hands	handzz	0	2
 hang	hangg	0	2
 hanging	hanguing	0	2
 hangs	hangzz	0	2
 Haon	ha on	0	2
 happened	happoenndd	0	2
-hard	hardd	0	2
 hardware	hardwère	0	2
 HARMEAN	Harminn	1	2
 Harpsichord	Harpsichordd	0	2
@@ -2287,10 +2664,11 @@ Harrisburg	Harrisbeurgg	1	2
 has	hazz	0	2
 hasapiko	hassapiko	0	2
 Hauÿ	Hahuhi	0	2
+haveibeenpwned	havail binn pownde	0	2
 Haydn	Haïdoen	0	2
 Haüy	Hahuhi	0	2
 hbar	h bar	1	2
-hdwwiz	h d w wiz	1	2
+hdwwiz	h d w wizz	1	2
 head	hède	0	2
 header	hèdoer	0	2
 headers	hèdoerss	0	2
@@ -2321,18 +2699,24 @@ HEX2DEC	hex 2 dec	0	2
 HEX2OCT	hex 2 octt	0	2
 hey	hèï	0	2
 hicaz	hidjazz	0	2
-hide	haïdd	0	2
-hides	haïdzz	0	2
-hiding	haïding	0	2
+hide	hailldd	0	2
+hides	hailldzz	0	2
+hiding	haillding	0	2
 high	hail	0	2
 higher	hailloer	0	2
 highest	haillest	0	2
 Highlight	hail laïtt	0	2
 Highlights	hail laïtss	0	2
 hijaz	hidjazz	0	2
+Hilight	hail laïtt	0	2
+Hilights	hail laïtss	0	2
 hindi	hinndi	0	2
 hits	hitss	0	2
 holds	holdzz	0	2
+honnêteté	honnêtoeuté	0	2
+hope	hôpe	0	2
+hoped	hôpde	0	2
+hopes	hôpse	0	2
 hornpipe	hornpaïpe	0	2
 hostname	hostnèime	1	2
 hot	hott	0	2
@@ -2345,12 +2729,14 @@ house	aousse	0	2
 houses	aoussizz	0	2
 how	haow	0	2
 however	ho wé voer	0	2
+hoy	hoïe	0	2
 href	h rèf	0	2
 htaccess	ht access	0	2
 html	ache t m èl	0	2
 htop	h top	1	2
 Huawei	Houawei	0	2
 huer	hu ai	0	2
+huge	youdge	0	2
 human	hyoumann	0	2
 hundred	hoendredd	0	2
 hundreds	hoendredzz	0	2
@@ -2366,22 +2752,23 @@ HYPGEOMDIST	Hypp géomm distt	1	2
 hypot	hypautt	1	2
 hypotl	hypautt l	1	2
 Hyundai	Hyoundail	0	2
-I am	aïam	0	2
-I'd	aïdd	0	2
-I'll	aïle	0	2
-I'm	aïmm	0	2
-I've	aïlve	0	2
 Iapetos	Iapétôss	1	2
+ibm	i b m	1	2
+ibmtts	i b m t t s	0	2
+Ibn	iboen	1	2
 icacls	i c a c l s	1	2
 Iceland	Aïslandd	0	2
+ICO	aillsiho	1	2
 IDE	I D E	1	2
 idea	aïdi	0	2
 ideas	aïdizz	0	2
 idle	idoeul	0	2
 ids	aïdizz	1	2
 idx	i d x	0	2
+IEEE	i 3 e	1	2
 iepsilon	i epsilonn	0	2
 ieta	i éta	0	2
+IFER	ifèr	1	2
 ifft	i fft	1	2
 IFNA	if n a	1	2
 ifndef	if n def	1	2
@@ -2400,16 +2787,18 @@ IMCOSH	imm causs h	1	2
 IMCOT	imm cott	1	2
 IMCOTH	imm cott h	1	2
 IMCSCH	imm c s c h	1	2
+imdb	i m d b	0	2
 imdisk	imm disk	1	2
 IMEXP	imm exp	1	2
 img	ièmgé	0	2
-implied	immplaïdd	0	2
-implies	immplaïzz	0	2
-implies	immplaïzz	0	2
+IMHO	i m h o	0	2
+implied	immplailldd	0	2
+implies	immplaillzz	0	2
+implies	immplaillzz	0	2
 implode	immplode	0	2
 imply	immplail	0	2
 importb	import b	1	2
-IMPORTFEED	import feedd	1	2
+IMPORTFEED	import fyhydd	1	2
 IMPOWER	imm powoer	1	2
 IMPRODUCT	imm prodoektt	1	2
 improve	immproove	0	2
@@ -2434,6 +2823,9 @@ including	innclouding	0	2
 income	inncomme	0	2
 incomes	inncommze	0	2
 increase	inncrease	0	2
+increased	inncreazde	0	2
+increases	inncreasizz	0	2
+increasing	inncreazing	0	2
 indeed	inndidd	0	2
 indent	indantt	0	2
 india	inndia	0	2
@@ -2447,18 +2839,23 @@ init	initt	0	2
 inject	innject	0	2
 injected	innjectidd	0	2
 injects	innjectss	0	2
+ink	innk	0	2
 inline	innlaïne	0	2
 innocemment	innoçamant	0	2
 innodb	innodébé	0	2
 inpi	I N P I	0	2
 input	 Innpoutt	0	2
 inputs	 Innpoutss	0	2
+INRA	innra	1	2
 INRAE	innraé	0	2
+INRAP	innrap	0	2
 ins	inss	0	2
 INSA	innsa	0	2
 inside	innssaïdd	0	2
 insider	innssaïdoer	0	2
 insiders	innssaïdoerzz	0	2
+insight	innsailltt	0	2
+insights	innsailltss	0	2
 insline	innss laïne	1	2
 instake	oenstèke	0	2
 instanceof	innstansof	0	2
@@ -2466,6 +2863,7 @@ instead	innstidd	0	2
 int	inntt	0	2
 integer	inntégoer	0	2
 Intel	Inntel	1	2
+intellij	inntellidji	0	2
 intent	inntènntt	0	2
 intents	inntènntss	0	2
 interpeller	interpeuler	0	2
@@ -2482,6 +2880,9 @@ invoicing	innvoïcing	0	2
 invoke	innvoke	0	2
 invoker	innvokoer	0	2
 invokers	innvokoerzz	0	2
+involve	innvolve	0	2
+involved	innvolvde	0	2
+involves	innvolvze	0	2
 invsqrt	i n v sqrt	1	2
 iomicron	i omicronn	0	2
 iostat	i o statt	1	2
@@ -2490,8 +2891,11 @@ iowa	aïowa	0	2
 IPA	ipéa	1	2
 ipconfig	ipéconfigg	1	2
 IPO	i p o	1	2
+IPS	i p s	1	2
+IRC	i r c	0	2
 Ireland	aïoerlandd	0	2
 irish	aïrish	0	2
+IRL	i r l	0	2
 iron	aïronn	0	2
 ISBETWEEN	izz bitwine	1	2
 ISBLANK	izz blank	1	2
@@ -2500,7 +2904,6 @@ isdigit	izz digitt	1	2
 ISEMAIL	izzimèïl	1	2
 ISERR	izz e r r	1	2
 ISEVEN	izzivoenn	1	2
-Islamabad	Islamabadd	1	2
 island	aïlandd	0	2
 islands	aïlandzz	0	2
 ISNA	izz n a	1	2
@@ -2522,7 +2925,8 @@ Jamaica	Djamaïca	0	2
 january	djanouary	0	2
 Japan	Djapann	0	2
 jaws	djawze	0	2
-jazz djazz	0	2
+jazz	djazz	0	2
+Jeanette	Janette	0	2
 jedi	jédail	0	2
 Jersey	Jerzey	0	2
 jingle	djinnggoeul	0	2
@@ -2544,6 +2948,7 @@ kantele	kantélé	0	2
 karaoke	karaoké	0	2
 Karlsruhe	Karlsrouhoe	1	2
 Kbis	K biss	0	2
+Kdo	cadeau	0	2
 kendji	kènndji	0	2
 Kennedy	Kénédy	0	2
 kentucky	kenntucky	0	2
@@ -2551,11 +2956,9 @@ Kenya	Kénia	1	2
 Kerem	kérèm	0	2
 keyboard	kibordd	0	2
 keyboards	kibordzz	0	2
-keypad	key padd	0	2
 keyword	kiwordd	0	2
 keywords	kiwordzz	0	2
 khosidle	hrossidoeul	0	2
-kids	kidzz	0	2
 kijun	kidjounn	0	2
 kill	kil	0	2
 killall	kil oll	1	2
@@ -2566,9 +2969,8 @@ Kingdom	king domm	0	2
 Kingston	Kinngstonn	1	2
 Kingstown	Kinngstahouwn	1	2
 Kinley	kinnley	0	2
+kiwanis	kiwanise	0	2
 klist	k list	1	2
-km²	kilomètre carré	1	2
-km³	kilomètre cube	1	2
 knew	hnouw	0	2
 knife	naïfe	0	2
 knight	naïtt	0	2
@@ -2583,6 +2985,7 @@ korg	korgg	0	2
 Kosovo	kossovo	1	2
 Koweït	kowèïtt	1	2
 ksetup	k sètoep	1	2
+kthread	k thrèdd	1	2
 ktmutil	ktm util	1	2
 Kuala	Kouala	1	2
 Kumru	Koumrou	0	2
@@ -2595,6 +2998,7 @@ kyrie	kyryé	0	2
 Labm	la bémol m	1	2
 lady	lèidy	0	2
 ladys	lèidizz	0	2
+lags	lagze	0	2
 Laguiole	Laïol	1	2
 lake	lèike	0	2
 Lalouvesc	Lalouvée	1	2
@@ -2605,6 +3009,7 @@ lang	langg	0	2
 language	langwèdge	0	2
 languages	langwèdgizz	0	2
 larger	lardjoer	0	2
+late	lèite	0	2
 later	lèïtoer	0	2
 launch	launtch	0	2
 launcher	launtchoer	0	2
@@ -2631,8 +3036,6 @@ ledger	ledjoer	0	2
 left	leftt	0	2
 leftarrow	lèftarow	1	2
 LEFTB	leftt b	1	2
-leftward	leftwardd	0	2
-leftwards	left wardss	0	2
 leftwards	leftwardzz	0	2
 legend	lédgendd	0	2
 legends	lédgendss	0	2
@@ -2640,31 +3043,35 @@ Leibniz	laïbniz	0	2
 lemonway	lémonnweil	0	2
 Lempdes	Lendes	1	2
 LENB	lenn b	1	2
-lend	lèndd	0	2
 lending	lènding	0	2
 lendosphere	lènndosphère	0	2
-lends	lèndzz	0	2
 length	lenngth	0	2
 lento	lennto	0	2
 LEP	L E P	1	2
 Lerpt	Lair	1	2
+level	lèvoeul	0	2
+levels	lèvoeulzz	0	2
 Leyla	Lèïla	0	2
 León	Léonn	0	2
 LGBTQIA	l g b t q i a	1	2
 licensingdiag	licensing diag	1	2
 lidl	lidoeul	0	2
-life	laïfe	0	2
-lifetime	laïfe taïmm	0	2
+lied	lidd	0	2
+lieder	liddoer	0	2
+life	laillfe	0	2
+lifetime	laillfe taïmm	0	2
 Ligeti	Liguéti	0	2
-light	laïtt	0	2
-lighted	laïtidd	0	2
-lighter	laïttoer	0	2
-lighting	laïting	0	2
-lightning	laïtning	0	2
-lights	laïtss	0	2
+light	lailltt	0	2
+lighted	lailltidd	0	2
+lighter	laillttoer	0	2
+lighting	laillting	0	2
+lightning	lailltning	0	2
+lights	lailltss	0	2
 like	laillke	0	2
 likes	laillkss	0	2
+likewise	lail kwaïzz	0	2
 limit	limitt	0	2
+limited	limitidd	0	2
 Lincoln	Linncoln	1	2
 line	laïne	0	2
 linear	linéar	0	2
@@ -2683,7 +3090,7 @@ listen	lissoen	0	2
 listener	lissoeunnoer	0	2
 listeners	lissoeunnoerzz	0	2
 lite	laïtt	0	2
-litecoin	laïtecoïnn	0	2
+litecoin	laïte coïnn	0	2
 little	littoeul	0	2
 live	laïve	0	2
 lives	laïvzz	0	2
@@ -2697,7 +3104,6 @@ loader	lôddoer	0	2
 loadimg	laudd i m g	1	2
 loading	lôdding	0	2
 loads	lôdzz	0	2
-LocalSend	localsenndd	1	2
 locate	lokèite	0	2
 locked	lockedd	0	2
 locks	lockss	0	2
@@ -2710,6 +3116,8 @@ LOGNORM	log norm	1	2
 LOGNORMDIST	log norm distt	1	2
 logout	logaoutt	0	2
 London	Lonndonn	0	2
+lookahead	loukoehède	0	2
+lookbehind	loukbihaïnndd	0	2
 lookup	lookoep	0	2
 lord	lordd	0	2
 lords	lordzz	0	2
@@ -2717,6 +3125,7 @@ Lorean	Loréann	1	2
 Lot-et-Garonne	lotégarone	1	2
 loud	laoudd	0	2
 louder	laouddoer	0	2
+loudest	laouddestt	0	2
 loudness	laoudness	0	2
 lounge	laoundge	0	2
 lowercase	lowoerrkèize	0	2
@@ -2727,15 +3136,16 @@ lsass	l s a s s	1	2
 ltoa	l tou a	1	2
 Luanda	Louanda	1	2
 Luberon	Lubeuron	0	2
-luck	loeck	0	2
 lucky	loeky	0	2
 Ludwig	Loudvigg	0	2
 LUFS	l u f s	1	2
 Lumpur	Loumpour	1	2
 Luna	Louna	0	2
+Luz	luzz	0	2
 lyrics	lyrixx	0	2
 Länder	Lènndoer	0	2
 Macedonia	macédonia	0	2
+Machhad	Machadd	0	2
 MacOS	Mac o s	0	2
 MacOSX	Mac o s x	0	2
 made	mèïde	0	2
@@ -2761,6 +3171,7 @@ Malrevers	Malreverr	1	2
 Manchester	Manntchesterr	1	2
 Mannheim	Mannhaïmm	1	2
 many	mèny	0	2
+MAO	m a o	1	2
 maple	mapoeul	0	2
 maps	Mapss	0	2
 march	martch	0	2
@@ -2773,12 +3184,13 @@ Marshall	Marchal	0	2
 Maryland	marylande	0	2
 Massachusetts	massachussetss	0	2
 mastercard	mastoercardd	0	2
+mathml	math m l	0	2
 mavinject	mav innject	1	2
 MAXIFS	max if s	1	2
 maxlength	maxlenngth	0	2
-may	mèï	0	2
 maybe	mèïbi	0	2
 Maât	Maâtt	1	2
+mbrola	m brola	0	2
 mcbuilder	m c buildoer	1	2
 mea	méa	0	2
 mean	minn	0	2
@@ -2803,12 +3215,14 @@ memcpy	mèm c p igrec	1	2
 memicmp	memm i cmp	1	2
 Memphis	Mèmfiss	1	2
 memset	mèmsett	1	2
+Menuhin	ménouhine	0	2
 merengue	mérénngué	0	2
 meria	méria	0	2
 Mermoz	Mermause	1	2
 MES	mes	1	2
 Mesnil	Ménil	1	2
 messenger	messenndjoer	0	2
+Messiaen	Messian	0	2
 meta	méta	0	2
 meter	métoer	0	2
 meters	métoerzz	0	2
@@ -2816,14 +3230,16 @@ method	methodd	0	2
 methods	methodss	0	2
 metric	mettrikk	0	2
 metrics	mettrixx	0	2
-Mib	Mi bémol	1	2
+mezzoforte	medzoforté	0	2
 mib	mi bémol	1	2
+Mib	Mi bémol	1	2
 Mibm	Mi bémol m	1	2
 MIDB	midd b	1	2
 middle	midoeul	0	2
 Midlands	Midlandss	1	2
 might	maïtt	0	2
 mind	maïnndd	0	2
+Minecraft	maïnncraftt	0	2
 MINIFS	minn if s	1	2
 mining	maïninngue	0	2
 minlength	minnlenngth	0	2
@@ -2839,8 +3255,6 @@ mktemp	m k tèmmpp	1	2
 Mlle	Mademoiselle	0	2
 Mme	Madame	0	2
 mmgaserver	m m g a servoer	1	2
-mm²	milimètre carré	1	2
-mm³	milimètre cube	1	2
 mod	modd	0	2
 moderato	modérato	0	2
 Mohamed	Mohamedd	1	2
@@ -2852,6 +3266,7 @@ Montenegro	monténégro	0	2
 Monteverdi	Montéverdi	1	2
 Montevideo	Montévidéo	1	2
 MONTH	month	1	2
+Montreal	Monttréal	1	2
 Montregard	Mont regard	1	2
 mood	moudd	0	2
 moods	moudzz	0	2
@@ -2871,7 +3286,7 @@ moz	mozz	0	2
 mpeg	m peg	0	2
 mpnotify	m p notify	1	2
 msconfig	ms configg	1	2
-msfeedssync	m s feedzz sync	1	2
+msfeedssync	m s fyhydzz sync	1	2
 mshta	m s h t a	1	2
 msi	m s i	0	2
 msiexec	m s i egzek	1	2
@@ -2890,12 +3305,9 @@ must	moestt	0	2
 Mustafa	moustafa	0	2
 muy	mouï	0	2
 MyIsam	maïizamm	0	2
-myriad	myriade	0	2
+myself	maïsself	0	2
 MySQL	maïeskuel	0	0
-m²	mètre carré	1	2
-m³	mètre cube	1	2
 Mézenc	Mézein	0	2
-N'Djamena	N djamèna	1	2
 Nagoya	nagoïa	1	2
 name	nèime	0	2
 named	nèimmde	0	2
@@ -2912,10 +3324,10 @@ nbold	n boldd	1	2
 nbtstat	nbt statt	1	2
 NBVAL	NB val	1	2
 ndadmin	nd adminn	1	2
-ndivides	n divaïdes	1	2
-need	needd	0	2
-needed	needidd	0	2
-needs	needzz	0	2
+ndivides	n divailldes	1	2
+need	nyydd	0	2
+needed	nyydidd	0	2
+needs	nyydzz	0	2
 NEGBINOM	negg binomm	1	2
 NEGBINOMDIST	negg binomm distt	1	2
 neither	nèizoer	0	2
@@ -2928,6 +3340,7 @@ netiougc	nett i o u g c	1	2
 Netplwiz	Nett pl wiz	1	2
 netsh	nett s h	1	2
 NETSTAT	nett statt	0	2
+netteté	netteuté	0	2
 nevada	névada	0	2
 never	névoer	0	2
 new	niou	0	2
@@ -2938,17 +3351,20 @@ newcommand	nioucommandd	1	2
 newdev	nioudev	1	2
 newenvironment	niouenvironnment	1	2
 newer	niou-oer	0	2
+newest	niouwestt	0	2
 newline	nioulaïne	1	2
 newly	niouly	0	2
 news	niouzz	0	2
 newsletter	niouzlettoer	0	2
 newsletters	niouzlettoerzz	0	2
 newtab	nioutabb	1	2
+newtag	nioutague	1	2
 ney	nèï	0	2
 nfo	n f o	0	2
 Nicaragua	Nicaragoua	1	2
-night	naïtt	0	2
-nights	naïtss	0	2
+nickname	niknèime	0	2
+night	nailltt	0	2
+nights	nailltss	0	2
 nigun	nigounn	0	2
 nigunim	nigounim	0	2
 nine	naïne	0	2
@@ -2969,8 +3385,8 @@ NORMSINV	norm s i n v	1	2
 Norway	Norweil	0	2
 nosound	no soundd	1	2
 not	nott	0	2
-notepad	notepadd	0	2
 notequal	noticoual	0	2
+Nottingham	notinngamm	0	2
 november	novèmmboer	0	2
 now	nahôw	0	2
 NPER	N per	1	2
@@ -2985,9 +3401,15 @@ nsupseteq	n supsetteq	1	2
 nthroot	èntéache routt	1	2
 ntoskrnl	nt o s krnl	1	2
 ntprint	nt prinntt	1	2
+nugget	noeguett	0	2
+nuggets	noeguetss	0	2
+num	numm	0	2
 number	noeummboer	0	2
+numbered	noeummboerde	0	2
+numbering	noeummboering	0	2
 numbers	noeummboerzz	0	2
 NUMBERVALUE	noemboer valiou	1	2
+numpad	noemmpadd	0	2
 nut	noett	0	2
 nuts	noetss	0	2
 Nuuk	Nouk	1	2
@@ -2995,14 +3417,16 @@ nuxit	nuxitt	0	2
 nvaccess	n v access	0	2
 nvarchar2	ènvarchar 2	0	2
 nvidia	n vidia	0	2
+NYC	n igrec c	1	2
 NYSE	naïse	1	2
 OACI	o a c i	1	2
+oak	ôkk	0	2
 OAT	o a t	1	2
+oaï	wail	0	2
 object	objectt	0	2
 objects	objectss	0	2
 OBS	o b s	1	2
 Obs	Obss	1	2
-occaz	occaze	0	2
 Oceanus	Océanuss	1	2
 OCT2BIN	octt 2 binn	0	2
 OCT2DEC	octt 2 dec	0	2
@@ -3011,7 +3435,9 @@ octopus	octopuss	0	2
 odbcad	o d b cadd	1	2
 odbcconf	o d b cconf	1	2
 ODD	odd	0	2
+OEM	o e m	1	2
 Offenbach	Offoenbak	1	2
+offered	offoerdd	0	2
 officer	offissoer	0	2
 officers	offissoerzz	0	2
 often	offoen	0	2
@@ -3021,14 +3447,18 @@ ohio	oaillo	0	2
 Okeenea	okinéa	0	2
 old	oldd	0	2
 OLE	o l e	1	2
+OLED	olèdd	0	2
 omadmclient	om a dm client	1	2
 omadmprc	om a dm prc	1	2
 omega	oméga	0	2
+OMG	o m g	0	2
 ominus	ominuss	1	2
 ones	oinnze	0	2
 oneshot	wannchott	0	2
 oneshots	wannchotss	0	2
 only	onnly	0	2
+onset	onnsett	0	2
+onsets	onnsetss	0	2
 Onur	onour	0	2
 OpenAI	opoenèail	0	2
 opendir	opoendir	1	2
@@ -3043,15 +3473,16 @@ oplus	opluss	1	2
 Ops	Opss	1	2
 optgroup	o p t groupp	1	2
 oregon	orégon	0	2
-ORIAS	auriass	1	2
 origin	oridjinn	0	2
 origins	oridjinnss	0	2
 ORL	O R L	0	2
 Orleans	Orlinnss	1	2
+Ormuz	ormouzz	0	2
 ornament	ôrnamoentt	0	2
 ornaments	ôrnamoentss	0	2
 osc	o s c	0	2
 osk	o s k	1	2
+OST	o s t	1	2
 other	odoer	0	2
 others	odoerzz	0	2
 otherwise	odoeurwaïzz	0	2
@@ -3066,22 +3497,24 @@ outlined	aoutlaïnnde	0	2
 outlook	aoutlouk	0	2
 output	 aouttpoutt	0	2
 outputs	 aouttpoutss	0	2
-outside	aoutsaïdd	0	2
-outsider	aoutsaïdoer	0	2
-outsiders	aoutsaïdoerzz	0	2
+outside	aoutsailldd	0	2
+outsider	aoutsailldoer	0	2
+outsiders	aoutsailldoerzz	0	2
 overbrace	ovoerbrèice	1	2
 overcame	overkèime	0	2
 overcome	ovoercohme	0	2
 overcomes	ovoercohmmzz	0	2
 overcoming	ovoercoming	0	2
-overdrive	ovoerdraïve	0	2
+overdrive	ovoerdraillve	0	2
 overlay	ovoerlayy	0	2
 overline	ovoerlaïne	0	2
 overload	ovoerlaudd	0	2
-override	ovoe raïde	0	2
-oversize	ovoersaïze	0	2
-overstrike	ovoerstraïke	1	2
-overwrite	ovoervraïtt	0	2
+overloads	ovoerlaudze	0	2
+override	ovoe raillde	0	2
+overrides	ovoe railldze	0	2
+oversize	ovoersaillze	0	2
+overstrike	ovoerstraillke	1	2
+overwrite	ovoervrailltt	0	2
 overwritten	ovoervrittoen	0	2
 ovh	au v h	0	2
 own	ohouwn	0	2
@@ -3096,11 +3529,8 @@ pacjsworker	pac js workoer	1	2
 packed	packedd	0	2
 Pacs	pacss	0	2
 pact	pactt	0	2
-pad	padd	0	2
 paddle	paddoeul	0	2
-padEnd	paddènndd	1	2
 pads	padss	0	2
-padStart	paddstartt	1	2
 pagebreak	pajbrèk	0	2
 paid	pèïdd	0	2
 paint	pèinntt	0	2
@@ -3115,6 +3545,8 @@ parameter	paramètoer	0	2
 parameters	paramètoerzz	0	2
 params	parammzz	0	2
 pardessus	par dessus	0	2
+parentheses	parenthécizz	0	2
+parenthesis	parenthéciss	0	2
 Parkinson	Parkinnsonn	0	2
 partageaudiodescription	partage ADé	0	2
 partake	partèïke	0	2
@@ -3124,6 +3556,8 @@ partaking	partèïking	0	2
 passwd	pass wd	1	2
 password	passwordd	0	2
 paste	pèiste	0	2
+pasted	pèistidd	0	2
+pastes	pèistse	0	2
 pay	pèÏ	0	2
 payout	payaoutt	0	2
 pcalua	p c a lua	1	2
@@ -3137,7 +3571,9 @@ Pedro	Pédro	1	2
 peekb	peek b	1	2
 PEL	P E L	1	2
 pending	pennding	0	2
+pennylane	pénilène	0	2
 people	pipol	0	2
+peps	pepss	0	2
 pepsup	pepsoep	0	1
 PER	P E R	1	2
 percs	percss	0	2
@@ -3147,6 +3583,8 @@ periods	périaudss	0	2
 Perkins	Perkinnss	0	2
 permalink	permalinnkk	0	2
 PERMUT	permutt	1	2
+person	personn	0	2
+persons	personnzz	0	2
 Peru	Pérou	0	2
 Philips	Filipss	0	2
 phishing	fiching	0	2
@@ -3160,6 +3598,7 @@ pilot	pilote	0	2
 PIN	pinn	1	2
 ping	pinngg	0	2
 pink	pinnkk	0	2
+PIP	p i p	1	2
 PIVOTBY	pivott bail	1	2
 pkill	p kil	1	2
 PktMon	Pkt Monn	1	2
@@ -3170,14 +3609,18 @@ plays	playyzz	0	2
 plead	pleadd	0	2
 pled	pledd	0	2
 PLU	p l u	1	2
-pluck	ploeck	0	2
+plug	ploeug	0	2
+plugs	ploeugzz	0	2
 plusminus	plussminuss	1	2
 pnputil	pnp util	1	2
+pod	podd	0	2
 Podgorica	Podgoritsa	1	2
+pods	podzz	0	2
 poetries	poètrizz	0	2
 poetry	poètri	0	2
 pokeb	poke b	1	2
 Poland	Polandd	0	2
+policies	policizz	0	2
 Polkadot	polkadott	0	2
 pop-ups	popoepss	0	2
 popd	popdé	0	2
@@ -3198,41 +3641,55 @@ preccurlyeq	prek curly eq	1	2
 predefined	prédifahinndd	0	2
 preload	prélaudd	0	2
 premium	prémium	0	2
+present	présènntt	0	2
+presents	présènntss	0	2
+preset	préssett	0	2
+presets	préssetss	0	2
 Pretoria	Prétoria	1	2
 pretup	prètoep	0	2
+prevent	prévènntt	0	2
+prevents	prévènntss	0	2
 previous	préviouss	0	2
-price	praïsse	0	2
-PRICEDISC	praïce discc	1	2
-PRICEMAT	praïce matt	1	2
-prices	praïssizz	0	2
-pricing	praïcing	0	2
-pride	praïde	0	2
+price	praillsse	0	2
+PRICEDISC	praillce discc	1	2
+PRICEMAT	praillce matt	1	2
+prices	praillssizz	0	2
+pricing	praillcing	0	2
+pride	praillde	0	2
 PRINCPER	prinss pèr	1	2
 print	prinntt	0	2
 printed	prinntidd	0	2
+printer	prinntoerr	0	2
+printers	prinntoerzz	0	2
 printfilterpipelinesvc	prinntt filtoer païpelaïne svc	1	2
 printing	prinnting	0	2
 prints	prinntss	0	2
 printui	print u i	1	2
+privacy	privèicy	0	2
 private	privèite	0	2
-proceed	procidd	0	2
+proceed	procyhydd	0	2
 processors	processorzz	0	2
 prod	prodd	0	2
+produce	prodiouce	0	2
+produced	prodiousdd	0	2
+produces	prodioucizz	0	2
 product	prodoektt	0	2
+products	prodoektss	0	2
 project	prodjectt	0	2
 prompt	promptt	0	2
 properties	propoertizz	0	2
 property	propoerty	0	2
 protect	protectt	0	2
-protected	protectidd	0	2
 protects	protectss	0	2
 ProTools	protoolzz	0	2
 proud	prahoudd	0	2
-provide	provaïde	0	2
-provided	provaïdidd	0	2
-provider	provaïdoer	0	2
-providers	provaïdoerzz	0	2
-provides	provaïdze	0	2
+prout	proutt	0	2
+provide	provaillde	0	2
+provided	provailldidd	0	2
+provider	provailldoer	0	2
+providers	provailldoerzz	0	2
+provides	provailldze	0	2
+providing	provaillding	0	2
 prproc	pr prok	1	2
 puant	pu an	0	2
 puer	pu ai	0	2
@@ -3276,9 +3733,8 @@ quits	quitss	0	2
 quizz	qwizz	0	2
 quorum	korum	0	2
 quser	q iouzoer	1	2
-qwice	qwaïce	0	2
+qwice	qwaillce	0	2
 R&B	arènbi	0	2
-rad	radd	0	2
 raise	rèïze	0	2
 raised	rèïzde	0	2
 rand	randd	0	2
@@ -3289,7 +3745,9 @@ RAS	r a s	1	2
 rasautou	rass auto u	1	2
 RASED	rasedd	0	2
 raserver	rass servoer	1	2
+rather	ravoer	0	2
 RATP	r a t p	0	2
+rawget	raw guett	1	2
 Rayan	Raïann	1	2
 RAZ	R A Z	1	2
 rdpclip	rdp clip	1	2
@@ -3298,10 +3756,10 @@ rdpinput	rdp innpoutt	1	2
 rdpshell	rdp chell	1	2
 rdpsign	rdp sign	1	2
 rdrleakdiag	rdr likk diag	1	2
-reach	ritch	0	2
-reached	ritchde	0	2
-reaches	ritchizz	0	2
-reaching	ritching	0	2
+reach	ryhytch	0	2
+reached	ryhytchde	0	2
+reaches	ryhytchizz	0	2
+reaching	ryhytching	0	2
 read	riidd	0	2
 readable	riidèboeul	0	2
 readdir	riidd dir	1	2
@@ -3313,6 +3771,7 @@ readonly	riidonnly	0	2
 reads	riidzz	0	2
 ready	rèdy	0	2
 Reagan	rigann	0	2
+really	riily	0	2
 realtime	réaltaïme	0	2
 Reaper	Riipoer	0	2
 rear	riir	0	2
@@ -3325,6 +3784,8 @@ recdisc	rec disk	1	2
 receive	riciive	0	2
 received	riciivde	0	2
 receives	riciivze	0	2
+recent	récentt	0	2
+recents	récentss	0	2
 recorded	ricordidd	0	2
 recorder	ricordoer	0	2
 recording	ricording	0	2
@@ -3336,6 +3797,7 @@ recovery	ricovoery	0	2
 rect	rectt	0	2
 rectto	rectt tou	1	2
 recv	rèkvé	1	2
+recycling	riçaillcling	0	2
 red	raidd	0	2
 redbull	rèdboul	0	2
 reddit	rèditt	0	2
@@ -3359,9 +3821,14 @@ regsvr	règg svr	1	2
 rehearsal	ri èrsol	0	2
 rehearsals	ri èrsolzz	0	2
 rel	rèl	0	2
+related	rilèitidd	0	2
 released	rilizde	0	2
 reload	rilôdd	0	2
+reloaded	rilôdidd	0	2
+reloads	rilôdze	0	2
 remain	rimèïnn	0	2
+remainder	rimèïnndoer	0	2
+remainders	rimèïnndoerzz	0	2
 remains	rimèïnnzz	0	2
 remember	ri mèmmboer	0	2
 remind	rimaïnndd	0	2
@@ -3372,6 +3839,7 @@ removable	rimouvèiboeul	0	2
 removal	ri mouvol	0	2
 remove	ri mouve	0	2
 removed	ri mouvde	0	2
+remover	ri mouvoer	0	2
 removes	ri mouvze	0	2
 removing	ri mouving	0	2
 REMPLACERB	remplacer b	1	2
@@ -3387,34 +3855,45 @@ repair	ripair	0	2
 repeat	ripeett	0	2
 repeats	ripeetss	0	2
 REPLACEB	replace b	1	2
-replies	riplaïzz	0	2
+replied	riplaillde	0	2
+replies	riplaillzz	0	2
 reply	riplaille	0	2
 repo	ripo	1	2
 reporter	reporté	0	2
 Republic	républic	0	2
+request	ricouestt	0	2
+requests	ricouestzz	0	2
 require	rikwaïoer	0	2
 required	rikwaïoerdd	0	2
 requires	rikwaïoerzz	0	2
 research	rissoertch	0	2
 reset	rizett	0	2
-resize	roessaïze	0	2
-resizer	roessaïzoer	0	2
-resizes	roessaïzizz	0	2
-resizing	roessaïzinngg	1	2
+resize	roessaillze	0	2
+resizer	roessaillzoer	0	2
+resizes	roessaillzizz	0	2
+resizing	roessaillzinngg	1	2
 resmon	rèssmonn	1	2
 restake	re stèke	0	2
 restaker	re stèker	0	2
 restaking	re stèking	0	2
+restart	ristartt	0	2
+restarted	ristartidd	0	2
+restarts	ristartse	0	2
 rests	restss	0	2
+result	rizoeultt	0	2
+results	rizoeultss	0	2
 retail	ritèil	0	2
 retailer	ritèiloer	0	2
 retailers	ritèiloerzz	0	2
 retain	ritèïnn	0	2
 retained	ritèïnnde	0	2
 retains	ritèïnnzz	0	2
+retried	ritraillde	0	2
+retries	ritraillze	0	2
 retrieve	ritrive	0	2
 retrieved	ritrivde	0	2
 retrieves	ritrivze	0	2
+retry	ritraille	0	2
 return	ritoern	0	2
 returned	ritoerndd	0	2
 returns	ritoernzz	0	2
@@ -3426,16 +3905,19 @@ rewind	riwaïnndd	0	2
 rewinddir	riwaïnndd dir	1	2
 Rex	rèxe	0	2
 rgnupdt	rgn u pdt	1	2
-rice	raïce	0	2
 rich	ritch	0	2
-riders	raïdoerzz	0	2
-right	raïte	0	2
-rightarrow	raïtarow	1	2
-RIGHTB	raïtt b	1	2
-rights	raïtss	0	2
-rightward	raïtwardd	0	2
-rightwards	raïtt wardss	0	2
-rightwards	raïtwardzz	0	2
+rider	railldoer	0	2
+riders	railldoerzz	0	2
+riders	railldoerzz	0	2
+rideshare	raïe dchère	0	2
+rideshares	raïe dchèrze	0	2
+riding	raillding	0	2
+right	raillte	0	2
+rightarrow	railltarow	1	2
+RIGHTB	railltt b	1	2
+rights	railltss	0	2
+rightward	railltwardd	0	2
+rightwards	railltt wardss	0	2
 rimclick	rimmclick	0	2
 rimshot	rimmchott	0	2
 rimshots	rimmchotss	0	2
@@ -3444,11 +3926,10 @@ ring	rinngg	0	2
 ringing	rinnguing	0	2
 Rio	riho	0	2
 ripple	ripoeul	0	2
-rise	raïse	0	2
-rises	raïzizz	0	2
-rising	raïzing	0	2
+rise	raillse	0	2
+rises	raillzizz	0	2
+rising	raillzing	0	2
 ritenuto	riténouto	0	2
-Riyad	Riyadd	1	2
 rmi	r m i	0	2
 roadmap	raudmap	0	2
 roadmaps	raudmapss	0	2
@@ -3464,16 +3945,22 @@ roots	rootss	0	2
 rotate	rotèite	0	2
 rotated	rotèitidd	0	2
 rotates	rotèitse	0	2
+round	raoundd	0	2
 round	roundd	0	2
 ROUNDDOWN	roundd daoun	1	2
+rounded	raoundidd	0	2
 ROUNDUP	rounddoep	0	2
 rows	rowzz	0	2
 rrinstaller	rr innstalloer	1	2
 rstrui	rstr u i	1	2
+rsyslog	r syss logg	1	2
 rte	r t e	0	2
-rub	roeb	0	2
 rubato	roubato	0	2
+rubber	roebboer	0	2
+RUM	rumm	1	2
 rumba	roumba	0	2
+rumble	roemboeul	0	2
+rumbles	roemboeulzz	0	2
 run	roenn	0	2
 runas	roen azz	1	2
 rundll	roen dll	1	2
@@ -3487,15 +3974,16 @@ running	roenninngg	0	2
 runonce	roen onnce	1	2
 runs	roenzz	0	2
 runtime	roen taïme	0	2
+runtimes	roen taïmmze	0	2
 Russia	Roechia	0	2
 rust	roest	0	2
 Réb	Ré bémol	1	2
 Rébm	Ré bémol m	1	2
 récemment	réssamant	0	2
+rém	ré m	0	2
 Röntgen	Roennttguènn	0	2
 SAAAS	estroiza s	1	2
 Sachs	Sax	0	2
-sad	sadd	0	2
 safe	sèife	0	2
 safety	sèifety	0	2
 said	saidd	0	2
@@ -3509,18 +3997,17 @@ Sapiens	Sapiinss	0	2
 Sarajevo	Sarahyévo	0	2
 SARCHB	soertch b	1	2
 SARL	s a r l	0	2
-SAS	s a s	1	2
 Saudi	saoudi	1	2
 SAV	s a v	1	2
 save	sèive	0	2
 saveback	sèive bak	0	2
 saved	sèivdd	0	2
+saver	sèivoer	0	2
 saves	sèivzz	0	2
 saving	sèiving	0	2
 savings	sèivinngzz	0	2
 say	sayy	0	2
 says	sèïze	0	2
-saz	sazz	0	2
 Saëns	Sens	0	2
 scale	skèile	0	2
 scales	skèilzz	0	2
@@ -3530,6 +4017,7 @@ sched	skédd	0	2
 schedule	skédiule	0	2
 scheduler	skédiuloer	0	2
 Schengen	chènnguène	0	2
+schmit	schmitt	0	2
 school	skoul	0	2
 schools	skoulzz	0	2
 schtasks	sch taskss	1	2
@@ -3541,10 +4029,12 @@ screener	scrinoer	0	2
 screens	scrinnzz	0	2
 screenshot	scrinnchott	0	2
 screenshots	scrinnchotss	0	2
-scrub	scroeb	0	2
+screw	skrou	0	2
+screws	skrouzz	0	2
 sdbinst	sdb instt	1	2
 sdchange	sd change	1	2
 sdiagnhost	s diag nhost	1	2
+seanbudd	soenboedd	0	2
 search	soertch	0	2
 seas	seazz	0	2
 Seattle	sihatoeul	0	2
@@ -3565,17 +4055,19 @@ sees	sizz	0	2
 segno	seg no	0	2
 segread	segg ridd	1	2
 select	sélectt	0	2
-selected	sélectedd	0	2
+selected	sélecttidd	0	2
 selection	sélection	0	2
 selects	sélectss	0	2
 Selen	sélènn	0	2
 Selim	Sélim	0	2
 Selin	Sélinn	0	2
 sells	sellzz	0	2
+semaî	sémaï	0	2
 semicircle	semicirkoeul	0	2
 sender	sènndoer	0	2
 Senegal	sénégal	0	2
 Sennheiser	Sennhèizoer	0	2
+SEO	s e o	1	2
 SEPA	sépa	1	2
 september	septèmmboer	0	2
 Sergei	Serguèye	0	2
@@ -3590,7 +4082,8 @@ setimgdim	sett i m g dimm	1	2
 setlength	settlenngth	1	2
 setminus	setminuss	1	2
 setspn	sett spn	1	2
-settag	sett tagg	1	2
+settag	sett tague	1	2
+settagmethod	sett tague méthodd	1	2
 settime	sett taïme	1	2
 settings	settinngss	0	2
 setupcl	sètoep cl	1	2
@@ -3619,8 +4112,8 @@ sharepoint	shèrepoïnntt	0	2
 shares	chèrzz	0	2
 sharing	chèrinngue	0	2
 she	chi	0	2
-sheared	sheardd	0	2
-shears	shearzz	0	2
+sheared	cheardd	0	2
+shears	chearzz	0	2
 shed	shedd	0	2
 sheding	shedding	0	2
 sheds	shedzz	0	2
@@ -3629,9 +4122,11 @@ sheets	shitss	0	2
 shell	chell	0	2
 sher	cher	0	2
 shift	chiftt	0	2
+shifts	chiftss	0	2
 shine	chaïne	0	2
 shines	chaïnnse	0	2
 shining	shaÏning	0	2
+Shinkansen	chinnkannsenn	0	2
 shinto	shinnto	0	2
 shit	chitt	0	2
 shoe	shou	0	2
@@ -3653,14 +4148,14 @@ shuffle	shoeffoeul	0	2
 shut	choett	0	2
 shutdown	shoetdaouwn	0	2
 shuts	choetss	0	2
-Sib	si bémol	1	2
 sib	si bémol	1	2
+Sib	si bémol	1	2
 Sibelius	Sibélius	0	2
 Sibm	si bémol m	1	2
-side	saïdd	0	2
-sidebar	saïdbar	0	2
-sidecar	saïdcar	0	2
-sides	saïdzz	0	2
+side	sailldd	0	2
+sidebar	sailldbar	0	2
+sidecar	sailldcar	0	2
+sides	sailldzz	0	2
 SIE	S I E	0	2
 Siemens	Sienennss	0	2
 SIERREUR	si erreur	1	2
@@ -3669,7 +4164,9 @@ SIGN	signe	1	2
 signed	signedd	0	2
 sigverif	siggvérif	1	2
 silent	saïlenntt	0	2
-simplified	simplifaïdd	0	2
+simpler	simméploer	0	2
+simplest	simmplestt	0	2
+simplified	simplifailldd	0	2
 since	sinnce	0	2
 sing	sinngg	0	2
 Singapore	Sinngapore	0	2
@@ -3685,25 +4182,26 @@ sinks	sinnkss	0	2
 sit	sitt	0	2
 sixteen	sixtinn	0	2
 sixteenth	sixtinnth	0	2
-size	saïze	0	2
-sizeof	saïzof	1	2
-sizes	saïzizz	0	2
-sizing	saïzinngg	1	2
+size	saillze	0	2
+sizeof	saillzof	1	2
+sizes	saillzizz	0	2
+sizing	saillzinngg	1	2
 skew	skiouw	0	2
-skier	skiier	0	2
 Skopje	Skopié	1	2
 sky	skail	0	2
 Skywalker	Skaïwolkoer	1	2
 Slate	slèite	0	2
-slice	slaïce	0	2
-slices	slaïcizz	0	2
-slide	slaïde	0	2
-slider	slaïdoer	0	2
-sliders	slaïdoerzz	0	2
-slides	slaïdes	0	2
-sliding	slaïding	0	2
-slight	slaïtt	0	2
-slightly	slaïtly	0	2
+slice	slaillce	0	2
+slices	slaillcizz	0	2
+slide	slaillde	0	2
+slider	slailldoer	0	2
+sliders	slailldoerzz	0	2
+slides	slailldes	0	2
+slideshow	slailldchow	0	2
+slideshows	slailldchowzz	0	2
+sliding	slaillding	0	2
+slight	slailltt	0	2
+slightly	slailltly	0	2
 slink	slinnkk	0	2
 slit	slitt	0	2
 Slovenia	Slovénia	0	2
@@ -3713,7 +4211,6 @@ SMA	S m a	1	2
 small	smaull	0	2
 smaller	smaulloer	0	2
 smallest	smaullest	0	2
-smart	smartt	0	2
 smartscreen	smartscrinn	1	2
 smile	smaïle	0	2
 smiled	smaïlde	0	2
@@ -3723,28 +4220,31 @@ snapshot	snapchott	0	2
 snapshots	snapchotss	0	2
 snare	snère	0	2
 snares	snèrze	0	2
+SNES	snèss	0	2
 snmptrap	snmp trap	1	2
 snowboard	snowbordd	0	2
 snowboarder	snowbordoer	0	2
 society	sossaïty	0	2
 Sodome	sohdohme	1	2
 soft	softt	0	2
+softs	softss	0	2
 Soizic	Soazigg	1	2
 Solb	sol bémol	1	2
 Solbm	sol bémol m	1	2
 sold	soldd	0	2
 Soleilhac	Soleillac	0	2
+solm	sol m	0	2
 soloist	soloïste	0	2
+solved	solvde	0	2
 someone	somouane	0	2
+something	somm fing	0	2
 sometimes	sommtaïmmzz	0	2
 somewhere	somouère	0	2
 songs	songzz	0	2
 Soraya	Soraïa	1	2
 SORTBY	sortt bail	1	2
-sorted	sortedd	0	2
 SORTN	sortt n	1	2
 sostenuto	sosténouto	0	2
-Souad	Souadd	0	2
 sound	soundd	0	2
 sounds	soundzz	0	2
 sowefund	sowifoeundd	0	2
@@ -3755,11 +4255,9 @@ spaceman	spèismann	1	2
 SPARKLINE	spark laïne	1	2
 sped	spedd	0	2
 speech	spitche	0	2
-speed	speedd	0	2
-speeds	speedzz	0	2
-spend	spènndd	0	2
+speed	spidd	0	2
+speeds	spihydzz	0	2
 spending	spènnding	0	2
-spends	spènndzz	0	2
 Spider	Spaïdoer	0	2
 spill	spilhl	0	2
 spinto	spinnto	0	2
@@ -3783,6 +4281,7 @@ sprung	sproengg	0	2
 spun	spoen	0	2
 SQRTPI	sqrt pi	1	2
 squirt	sqwoertt	0	2
+SRAM	s ramm	1	2
 srand	s randd	1	2
 srcset	essercéssett	1	2
 srdelayed	sr dilèidd	1	2
@@ -3793,14 +4292,11 @@ staker	stèker	0	2
 staking	stèking	0	2
 standup	stènndoep	0	2
 starlink	starlinnkk	0	2
-start	startt	0	2
-starts	startss	0	2
-stat	statt	0	2
+started	startidd	0	2
 state	stèite	0	2
 statement	stèitmoentt	0	2
 statements	stèitmoentss	0	2
 states	stèitse	0	2
-stats	stattss	0	2
 status	stèituss	0	2
 staves	stèivze	0	2
 stdcall	std caull	1	2
@@ -3825,6 +4321,8 @@ stood	stoodd	0	2
 STOXX	stokss	1	2
 Stoyan	stoïann	0	2
 stpcpy	stp cp igrec	1	2
+strategies	stratedgizz	0	2
+strategy	stratedgy	0	2
 Stravinsky	Stravinnsky	0	2
 strcat	str catt	1	2
 strcmpi	str cmp i	1	2
@@ -3853,12 +4351,13 @@ strncpy	strn cp igrec	1	2
 strnicmp	strn i cmp	1	2
 strnset	strn sett	1	2
 strset	str sett	1	2
-struck	stroeck	0	2
 struct	structt	1	2
 strung	stroengg	0	2
 strupper	s t r oeppoer	1	2
 strupr	str u pr	1	2
-stuck	stoeck	0	2
+student	stioudoenntt	0	2
+students	stioudoenntss	0	2
+stuff	stoeff	0	2
 stung	stoengg	0	2
 stunk	stoenkk	0	2
 Stuttgart	Chtouttgartt	1	2
@@ -3867,6 +4366,8 @@ subito	soubito	0	2
 subject	soebjectt	0	2
 subjects	soebjectss	0	2
 submit	soebmitt	0	2
+subscribe	soebscraillbe	0	2
+subscribed	soebscraillbde	0	2
 subseteq	subsetteq	1	2
 substr	subb str	1	2
 subtitle	soeb titoeul	0	2
@@ -3879,17 +4380,19 @@ suer	su ai	0	2
 SUMIF	sum if	1	2
 SUMIFS	sum if s	1	2
 summer	soemmoer	0	2
+summum	somomm	0	2
 sun	soen	0	2
 sung	soengg	0	2
 sunk	soenkk	0	2
-sunrise	soenraïze	0	2
+sunrise	soenraillze	0	2
 sunset	soensett	0	2
 sunshine	soenchaïnn	0	2
 superpdp	super pdp	0	2
 supply	supplail	0	2
 supseteq	supsetteq	1	2
 sustain	soestèinn	0	2
-svchost	svc host	1	2
+SUV	s u v	1	2
+svchost	svc host	0	2
 swaziland	swazilande	0	2
 swear	swèr	0	2
 swearing	swèrring	0	2
@@ -3909,9 +4412,16 @@ swung	swoengg	0	2
 sxstrace	sxs trace	1	2
 SYD	s igrec d	1	2
 symbols	symbolzz	0	2
+synthesizer	sinntitaillzoer	0	2
+synthesizers	sinntitaillzoerzz	0	2
+sysadmin	syssadminn	0	2
+sysadmins	syssadminnzz	0	2
+sysfs	syss f s	1	2
 systemreset	système rizett	1	2
 systray	systreil	0	2
 Tachkent	Tache kenntt	1	2
+tag	tague	0	2
+tags	tagze	0	2
 tail	tèïl	0	2
 Tailhac	Taillac	1	2
 tails	tèïlzz	0	2
@@ -3940,7 +4450,7 @@ Tartas	Tarta	1	2
 taskhostw	task host w	1	2
 taskkill	task kilhl	1	2
 Taskmgr	Task mgr	1	2
-Taulhac	tauïac	1	2
+Taulhac	tauïac	0	2
 Taylor	Tèïlor	0	2
 TBILLEQ	t bill e q	1	2
 TBILLPRICE	t bill praïce	1	2
@@ -3959,9 +4469,12 @@ team	timm	0	2
 team	timm	0	2
 teams	timmss	0	2
 teams	timmze	0	2
+teamtalk	timmtolke	0	2
 teamviewer	timmviouvoer	0	2
 tears	tearzz	0	2
 teaser	tizoer	0	2
+teen	tinn	0	2
+teens	tinnzz	0	2
 Telegram	télégram	0	2
 tells	tellzz	0	2
 temp	tèmmpp	0	2
@@ -3971,6 +4484,10 @@ temporary	tèmmporary	0	2
 TEMPSVAL	temps val	1	2
 tenkan	tènnkann	0	2
 tenuto	ténouto	0	2
+terminate	terminèite	0	2
+terminated	terminèitidd	0	2
+terminates	terminèitse	0	2
+terminating	terminèiting	0	2
 Tesla	Tèsla	0	2
 tesseract	tessèracte	0	2
 Testavoyre	Testaouère	1	2
@@ -3994,9 +4511,11 @@ that	dhatt	0	2
 thead	t hèdd	1	2
 then	dènn	0	2
 there	dèr	0	2
-there's	dèrzz	0	2
+therefore	dèrfor	0	2
 these	dizz	0	2
 theta	thêta	0	2
+thing	fing	0	2
+things	finngzz	0	2
 think	thinnkk	0	2
 thinking	thinnking	0	2
 thinks	thinnkss	0	2
@@ -4016,15 +4535,20 @@ thumb	toembb	0	2
 thumbs	toembzz	0	2
 Thunderbird	thundoerboerd	0	2
 tie	thail	0	2
-tied	taïdd	0	2
-ties	taïzz	0	2
-tight	taïtt	0	2
+tied	tailldd	0	2
+ties	taillzz	0	2
+tight	tailltt	0	2
+tile	taïle	0	2
+tiles	taïlze	0	2
+timedate	taïmmdate	0	2
 timeframe	taïmmfrèime	0	2
 timeframes	taïmmfrèimmze	0	2
 timeline	taïme laïne	0	2
+timelines	taïme laïnnze	0	2
 timeout	taïmaoutt	0	2
+timeouts	taïmaoutss	0	2
 timer	taïmoer	0	2
-timestamp	taïme stampp	0	2
+timestamp	taïme stampe	0	2
 timestr	taïme s t r	1	2
 TIMEVALUE	taïme valiou	1	2
 tinsert	t innsertt	1	2
@@ -4033,21 +4557,23 @@ title	titoeul	0	2
 titles	titoeulss	0	2
 tmpfile	tmp faïle	1	2
 tmpnam	tmp nèime	1	2
+toad	tôdd	0	2
 toascii	tou askii	1	2
 today	toudayy	0	2
 together	touguézoer	0	2
+toggle	toggoeul	0	2
+toggles	toggoeulzz	0	2
 told	toldd	0	2
 tolower	toulowoer	0	2
 tomcat	tommcatt	0	2
-tonight	tounaïtt	0	2
+tonight	tounailltt	0	2
 tonumber	tou noemboer	1	2
 toolkit	toolkitt	0	2
 tools	toolzz	0	2
 tostring	tou strinngg	1	2
 touch	toetche	0	2
+touchy	toetchy	0	2
 toupper	tou oeppoer	0	2
-toward	towardd	0	2
-towards	towardzz	0	2
 town	tahoun	0	2
 towns	tahounzz	0	2
 toy	toï	0	2
@@ -4055,7 +4581,6 @@ toys	toïzz	0	2
 tparam	t param	1	2
 tracerpt	trace rpt	1	2
 tracert	trace rt	0	2
-trad	tradd	0	2
 trading	trèdinngg	0	2
 trailer	trèiloer	0	2
 trailers	trèiloerzz	0	2
@@ -4067,17 +4592,18 @@ tread	treadd	0	2
 treads	treadzz	0	2
 treble	trébeul	0	2
 tremove	t ri mouve	1	2
-trend	trènndd	0	2
+treshold	trèscholdd	0	2
+tresholds	trèscholdzz	0	2
+tresillo	tréssilio	0	2
 treturn	t ritoern	1	2
 TRI	t r i	1	2
-tried	traïde	0	2
+tricks	tricss	0	2
+tried	traillde	0	2
 triggered	trigoerdd	0	2
-trike	traïke	0	2
+trike	traillke	0	2
 TRIMMEAN	trimm minn	1	2
 TRIMRANGE	trimm rènndge	1	2
 trod	trodd	0	2
-truck	troeck	0	2
-trucks	troeckss	0	2
 true	troo	0	2
 Truman	troumann	0	2
 Trump	troemmpp	0	2
@@ -4089,7 +4615,8 @@ trunk	troenk	0	2
 trusted	troestidd	0	2
 trusts	troestss	0	2
 try	traille	0	2
-trying	traïinngg	0	2
+trying	traillinngg	0	2
+TSA	t s a	1	2
 tscon	ts conn	1	2
 tsdiscon	ts disconn	1	2
 tskill	ts kilh	1	2
@@ -4105,13 +4632,16 @@ tutti	toutti	0	2
 Tuvalu	Touvalou	1	2
 tweet	tweett	0	2
 twenty	twènnty	0	2
+twice	twaillse	0	2
 typeset	taïpsett	0	2
 typesets	taïpsetss	0	2
 typewriter	taïpvraïtoer	0	2
 tzsync	tz sync	1	2
 tzutil	tz util	1	2
+UAC	u a c	1	2
 ubuntu	oubounntou	0	2
 ucsvc	u c svc	1	2
+UFS	u f s	1	2
 Ufuk	Oufouk	0	2
 Uganda	Ouganda	0	2
 ultoa	u l tou a	1	2
@@ -4119,10 +4649,11 @@ UMINUS	u minuss	1	2
 umlaut	oumlaautt	0	2
 unable	oenèiboeul	0	2
 unbeam	oenbimm	0	2
+unblock	oenblock	0	2
 unbound	oenboundd	0	2
 unbreakable	oenbrèkèbeul	0	2
 uncheck	oentcheck	0	2
-unchecked	oentcheckedd	0	2
+unchecked	oentcheckidd	0	2
 uncomment	oencommèntt	0	2
 uncomplete	oencaummplite	0	2
 uncompleted	oencaummplitidd	0	2
@@ -4140,6 +4671,7 @@ understood	oenderstoodd	0	2
 underwent	oeundoerwenntt	0	2
 undo	oenndou	0	2
 undock	oendock	0	2
+unescape	oeneskèipe	0	2
 unfinished	oenfinichde	0	2
 unfold	oenfoldd	0	2
 unit	younitt	0	2
@@ -4147,6 +4679,7 @@ units	younitss	0	2
 unknown	oenhnownn	0	2
 unless	oenless	0	2
 unlike	oenlaillke	0	2
+unlimited	oenlimitidd	0	2
 unlink	oenlinnkk	1	2
 unlock	oenlock	0	2
 unlocked	oenlockedd	0	2
@@ -4160,11 +4693,12 @@ unread	oenridd	0	2
 unregmp	oen règg mp	1	2
 unsaved	oensèivdd	0	2
 unselect	oensélectt	0	2
-unselected	oensélectedd	0	2
+unselected	oensélectidd	0	2
 unsigned	oensignedd	0	2
-unsorted	oensortedd	0	2
+unsorted	oensortidd	0	2
 unstack	oenstack	0	2
 unstaking	oenstèking	0	2
+unsubscribe	oensoebscraillbe	0	2
 until	oentilhl	0	2
 unused	oeniouzdd	0	2
 unwanted	oenwantidd	0	2
@@ -4178,6 +4712,9 @@ updater	oepdèitoer	0	2
 updates	oepdèitss	0	2
 updating	oepdèiting	0	2
 upfc	u pfc	1	2
+upgrade	oepgrèide	0	2
+upgraded	oepgrèididd	0	2
+upgrades	oepgrèidze	0	2
 upload	oeplôdd	0	2
 uploaded	oeplôdidd	0	2
 uploader	oeplôder	0	2
@@ -4187,10 +4724,12 @@ UPLUS	u pluss	1	2
 upnpcont	u pnp contt	1	2
 upper	oeuppoer	0	2
 uppercase	oeuppoerkèize	0	2
-upright	oepraïtt	0	2
+upright	oeprailltt	0	2
 UPS	u p s	0	2
-upside	oepsaïdd	0	2
+upside	oepsailldd	0	2
 uptime	oeptaïme	0	2
+upvalue	oepvaliou	0	2
+upvalues	oepvaliouzz	0	2
 upward	oepwardd	0	2
 upwards	oepwardzz	0	2
 URI	u r i	1	2
@@ -4204,6 +4743,7 @@ USDTRY	u s d t r igrec	1	2
 USDZAR	u s d z a r	1	2
 used	iouzdd	0	2
 useradd	iouzoer add	1	2
+userdb	youzoer d b	1	2
 userdel	iouzoer del	1	2
 userinit	iouzoer initt	1	2
 username	iouzoernèime	0	2
@@ -4213,10 +4753,11 @@ utf	utéèf	0	2
 utils	utilzz	0	2
 UUID	u u i d	1	2
 Uzbekistan	Ouzbékistann	0	2
-VAD	v a d	1	2
 Vaduz	Vaduzz	1	2
 validate	validèite	0	2
 validates	validèitse	0	2
+value	valiou	0	2
+values	valiouzz	0	2
 VALUETOTEXT	valiou tou textt	1	2
 VAN	v a n	1	2
 Vans	Vents	1	2
@@ -4229,19 +4770,22 @@ vartheta	varthêta	1	2
 VAT	v a t	1	2
 vault	vaultte	0	2
 Vaulx	vau	0	2
+vega	véga	0	2
 vegan	végane	0	2
 venezuela	vénézuella	0	2
 verclsid	ver cls i d	1	2
 Vergongheon	Vergonjon	1	2
 Vertolaye	Vertolail	0	2
-vibe	vaïbe	0	2
-vibes	vaïbze	0	2
+vibe	vaillbe	0	2
+vibes	vaillbze	0	2
 viewer	viouvoer	0	2
 viewers	viouvoerzz	0	2
 vihuela	vi houèla	0	2
 Villard	vilard	0	2
 Villars	vilars	0	2
+Vince	Vinnce	0	2
 vintage	vinntèdge	0	2
+Vinted	vinntedd	0	2
 violin	vaïolinn	0	2
 violins	vaïolinnss	0	2
 VIP	vihaïpi	1	2
@@ -4273,16 +4817,15 @@ wallpaper	wôlpèipoer	0	2
 wamp	wampp	0	2
 wand	wandd	0	2
 want	wantt	0	2
-wanted	wantidd	0	2
 Warmshowers	Warmchowoerss	0	2
 was	wazz	0	2
 washboard	washbordd	0	2
-wasn't	wazoentt	0	2
 wave	wèïve	0	2
 waves	wèïvze	0	2
 way	oueil	0	2
 ways	oueilze	0	2
 wbadmin	wb adminn	1	2
+wbemcntl	w bemm c n t l	1	2
 wbengine	wb èndgine	1	2
 wealth	wèlff	0	2
 wear	wèr	0	2
@@ -4290,8 +4833,8 @@ wearing	wèring	0	2
 wears	wèrzz	0	2
 Weber	Wébèrr	0	2
 webkit	webkitt	0	2
-website	websaïtt	0	2
-websites	websaïtss	0	2
+website	websailltt	0	2
+websites	websailltss	0	2
 weight	wèïtt	0	2
 weights	wèïtss	0	2
 Weimar	Vaïmar	1	2
@@ -4333,23 +4876,26 @@ whose	wouse	0	2
 why	ouail	0	2
 whyever	ouaïévoer	0	2
 wiaacmgr	w i a a c mgr	1	2
-wide	waïde	0	2
-widebslash	waïde b slash	1	2
-wideharpoon	waïde harpoon	1	2
-widehat	waïde hatt	1	2
-wider	waïdoer	0	2
-wideslash	waïde slash	1	2
-widetilde	waïde tilde	1	2
-widevec	waïdevec	1	2
+wide	waillde	0	2
+widebslash	waillde b slash	1	2
+wideharpoon	waillde harpoon	1	2
+widehat	waillde hatt	1	2
+wider	wailldoer	0	2
+wideslash	waillde slash	1	2
+widetilde	waillde tilde	1	2
+widevec	wailldevec	1	2
 Wiesbaden	Vièsbadoen	1	2
 wild	waïldd	0	2
 will	wilhl	0	2
 wimserv	winnserv	1	2
+winaero	winaéro	0	2
 winamp	winampe	0	2
 wind	winndd	0	2
 winding	winnding	0	2
 window	ouinndow	0	2
 winds	winndzz	0	2
+wine	waïne	0	2
+winget	winnguett	0	2
 winhlp	winn hlp	1	2
 winload	winnlôdd	1	2
 winlogon	winnlogonn	1	2
@@ -4358,6 +4904,10 @@ winrs	winn rs	1	2
 winrshost	winn rs hostt	1	2
 winter	winntoer	0	2
 winver	winnverr	1	2
+wire	waïoer	0	2
+wired	waïoerde	0	2
+wireless	waïoerless	0	2
+wires	waïoerze	0	2
 Wise	Waïze	0	2
 wishes	wichizz	0	2
 withdrawal	withdrowal	0	2
@@ -4367,7 +4917,6 @@ without	withaoutt	0	2
 withstand	withstandd	0	2
 withstands	withstandss	0	2
 withstood	withstoodd	0	2
-wizard	wizardd	0	2
 wkspbroker	wksp brokoer	1	2
 wlanext	wl a nextt	1	2
 wma	w m a	0	2
@@ -4381,6 +4930,7 @@ woodwinds	woodwinndzz	0	2
 words	woerdzz	0	2
 worked	workde	0	2
 works	workss	0	2
+worldwide	worldwaïde	0	2
 would	wouldd	0	2
 wpnpinst	wpnp inst	1	2
 wrap	vrapp	0	2
@@ -4392,12 +4942,12 @@ wraps	vrapss	0	2
 wring	vrinngg	0	2
 wringing	vrinnguing	0	2
 wrings	vrinngzz	0	2
-writable	vraïtèboeul	0	2
-write	vraïte	0	2
-writer	vraïtoer	0	2
-writers	vraïtoerzz	0	2
-writes	vraïtss	0	2
-writing	vraïting	0	2
+writable	vrailltèboeul	0	2
+write	vraillte	0	2
+writer	vrailltoer	0	2
+writers	vrailltoerzz	0	2
+writes	vrailltss	0	2
+writing	vraillting	0	2
 written	vrittoen	0	2
 wrong	vrongg	0	2
 wrung	vroengg	0	2
@@ -4417,13 +4967,14 @@ XMATCH	x match	1	2
 xml	iksèmèl	0	2
 XOR	x or	0	2
 xwizard	x wizardd	1	2
-y'en	yan	0	2
+Yaml	Yamel	0	2
 yang	yangg	0	2
 Yavuz	Yavouzz	0	2
 yeah	yèèh	0	2
 year	yoer	0	2
 YEARFRAC	yoer frakk	1	2
 years	yoerss	0	2
+Yehudi	yéoudi	0	2
 Yerevan	Yérévann	1	2
 yield	yildd	0	2
 YIELDDISC	yildd disc	1	2
@@ -4432,7 +4983,6 @@ Yorkshire	Yorkshaïoer	1	2
 Yuan	Youann	1	2
 Yuka	youka	1	2
 Yusuf	youssouf	0	2
-Zaz	Zazz	0	2
 zcash	zedcach	0	2
 Zealand	Zealandd	0	2
 zendesk	zenndesk	0	2
@@ -4442,6 +4992,8 @@ zimbabwe	Zimmbabwé	0	2
 zumba	zoumba	0	2
 \b(a|k|q|r)sort\b	\1 sortt	1	1
 \b(bios|c|diff|f|local|mk|strf|u)time\b	\1 taïme	1	1
+\b(b|h)ubble\b	\1oeboeul	0	1
+\b(B|H)UBBLE\b	\1OEBOEUL	1	1
 \b(b|l)search\b	\1 soertch	1	1
 \b(b|p)matrix\b	\1 ématrix	1	1
 \b(b|u)oper\b	\1 opèr	1	1
@@ -4459,11 +5011,19 @@ zumba	zoumba	0	2
 \b(c|w)script\b	\1 script	1	1
 \b(dl|dlr|dr)arrow\b	\1 arrow	1	1
 \b(f)put\b	\1 poutt	1	1
+\b(f?l|t)agg(é?e?s?|er|ez|ent)\b	\1agu\2	0	1
+\b(F?L|T)AGG(É?E?S?|ER|EZ|ENT)\b	\1AGU\2	1	1
+\b(f?l|t)agged\b	\1agde	0	1
+\b(F?L|T)AGGED\b	\1AGDE	1	1
+\b(f?l|t)agg\b	\1agg	0	1
+\b(F?L|T)AGG\b	\1AGG	1	1
 \b(f|fd|s)open\b	\1 opoenn	1	1
 \b(f|l)seek\b	\1 seek	1	1
 \b(f|p)error\b	\1 error	1	1
 \b(f|sh)emales?\b	\1imèile	0	1
+\b(F|SH)EMALES?\b	\1IMÈILE	1	1
 \b(F|T|V|Z)TEST\b	\1 testt	1	1
+\b(God|Wil)fried\b	\1fridd	0	1
 \b(h|v)space\b	\1 spèïce	1	1
 \b(H|V)STACK\b	\1 stack	1	1
 \b(H|V|X)LOOKUP\b	\1 lookoep	1	1
@@ -4480,11 +5040,10 @@ zumba	zoumba	0	2
 \b(l|v)dots\b	\1 dotss	1	1
 \b(q|r)winsta\b	\1 winn sta	1	1
 \b([A-Za-z]+)geek\b	\1 guikk	0	1
-\baero(space|tech?)\b	aéro \1	0	1
+\b([A-Za-z]+)soft\b	\1 softt	0	1
+\baero([a-z]+)\b	aéro \1	0	1
 \baiff?\b	a iff	0	1
 \balign(c|l|r)\b	align \1	1	1
-\bAntt?on\b	Antonn	0	1
-\bapparts?\b	appartt	0	2
 \bato(f|i)\b	atou \1	1	1
 \bautoit([0-9]*)\b	autoïtt \1	0	1
 \bB(e|é)larus\b	bélaruss	0	1
@@ -4512,7 +5071,9 @@ zumba	zoumba	0	2
 \bcaj[óo]ns?\b	caronn	0	1
 \bchatbots?\b	tchatbott	0	1
 \bclavinets?\b	clavinett	0	1
-\bcoatchs?\b	côtche	0	1
+\bcoach(|é?e?s?|er|ings?)\b	côtch\1	0	1
+\bCOACH(|É?E?S?|ER|INGS?)\b	CÔTCH\1	1	1
+\bcoachs?\b	côtche	0	1
 \bcos(h|l|hl)\b	coss \1	1	1
 \bCOUP(N|P)CD\b	coupp \1 cd	1	1
 \bCOUPDAY(BS|S|SNC)\b	coupp dayy \1	1	1
@@ -4525,8 +5086,9 @@ zumba	zoumba	0	2
 \bdatacenters?\b	datacenntoer	0	1
 \bdealers?\b	diiloer	0	1
 \bdecrescendos?\b	décréchènndo	0	1
+\bdesigners?\b	dizaïnoer	0	1
+\bdistill([a-zéè]+)\b	distil\1	0	1
 \bDISTILL([A-ZÉÈ]+)\b	DISTIL\1	1	1
-\bdistill([a-zéè]+)\b	distil\1	1	1
 \bdjemb[eé]s?\b	djoembé	0	1
 \bdll(export2?|import2?)\b	d l l \1	1	1
 \bdoigtés?\b	doité	0	1
@@ -4536,44 +5098,41 @@ zumba	zoumba	0	2
 \bduduks?\b	doudouk	0	1
 \bdump(ée?s?|er)\b	doemper	0	1
 \bd[eé]briefs?\b	débriff	0	1
-\bEd[vw]ard\b	Edwardd	0	1
 \bEST(ERREUR|LOGIQUE|NONTEXTE|NUM|REF|TEXTE|VIDE)\b	est \1	1	1
+\bewes?\b	éwé	0	1
 \bexec(l|le|lp|lpe|v|ve|vp|vpe)\b	egzec \1	1	1
 \be\-?mails?\b	imèil	0	1
 \bfachos?\b	facheau	0	1
 \bfile(length|no)\b	faïle \1	1	1
 \bfintechs?\b	finntek	0	1
-\bfirsts?\b	foerstt	0	1
-\bflycases?\b	flaïcase	0	1
+\bflycases?\b	flaïkèse	0	1
 \bgadulkas?\b	gadoulka	0	1
 \bgage[üu]re\b	gajure	0	2
-\bgajdas?\b	gaïda	0	1
-\bget(aspectratio|color|curdir|cmd|dfree|disk|drivername|dta)\b	guett \1	1	1
+\bga[ij]das?\b	gaïda	0	1
+\bget(aspectratio|attr|attribute|color|curdir|cmd|data|dfree|disk|drivername|dta)\b	guett \1	1	1
 \bget(c|cbrk|ch|char|date|env|gm|n|s|text|w|x|y|time)\b	guett \1	1	1
 \bget(fill[a-z]+||graphmode|image|max[a-z]+|mode[a-z]+|palette|pass|pixel|psp)\b	guett \1	1	1
 \bget(text[a-z]+|vect|verify|viewsettings)\b	guett \1	1	1
 \bGOOGLE(FINANCE|CLOCK)\b	gougoeul \1	1	1
+\bgoogle(source)\b	gougueul \1	0	1
 \bGro[ëe]nland\b	Groënlandd	0	1
 \bgrupp?ettos?\b	groupetto	0	1
 \bguiros?\b	gouïro	0	1
 \bh?all?[ée]lo?u[ijy]ah?\b	allélouia	0	1
 \bhamburgers?\b	hambeurgoer	0	1
 \bhobbits?\b	hobbitt	0	1
-\bhubs?\b	heub	0	1
 \bIM(CSC|DIV|LN|LOG|SQRT)\b	imm \1	1	1
 \bIMPORT(HTML|XML)\b	import \1	1	1
 \binche?s?\b	innch	0	1
-\binsights?\b	innsaïtt	0	1
+\binstill([a-zéè]+)\b	instil\1	0	1
 \bINSTILL([A-ZÉÈ]+)\b	INSTIL\1	1	1
-\binstill([a-zéè]+)\b	instil\1	1	1
 \bint(\d{1,4}x?|dosx?|r)\b	inntt \1	1	1
-\bIn[eèéê]s\b Iness	0	1
+\bIn[eèéê]s\b	Iness	0	1
 \bIS(FORMULA|LOGICAL|NONTEXT|REF)\b	izz \1	1	1
 \bjava(c|x)\b	java \1	0	1
+\bje[uû]n\b	jun	0	1
 \bjunits?\b	ji unitt	0	1
 \bkalimbas?\b	kalimmba	0	1
-\bkanuns?\b	kanoun	0	1
-\bkarts?\b	kartt	0	1
 \bkemençes?\b	kémanntché	0	1
 \bkosovars?\b	kossovar	0	1
 \blayer(\d{1,2})\b	layoer \1	0	1
@@ -4588,24 +5147,23 @@ zumba	zoumba	0	2
 \bmindsets?\b	maïnndsett	0	1
 \bmod(fl?)\b	modd \1	1	1
 \bmuch(a|o)(s?)\b	moutch\1\2\2	0	1
+\bmuffins?\b	moefinn	0	1
 \bm[eé]diapart\b	médiaparte	0	1
 \bNewtons?\b	Nioutonn	0	1
 \bninjas?\n	ninndja	0	1
-\bODD(F|L)PRICE\b	odd \1 praïce	1	1
+\bN['	’']Djamena\b	N djamèna	1	1
+\bODD(F|L)PRICE\b	odd \1 praillce	1	1
 \bODD(F|L)YIELD\b	odd \1 yildd	1	1
 \boffsets?\b	offsett	0	1
+\boscill([a-zéè]+)\b	oscil\1	0	1
 \bOSCILL([A-ZÉÈ]+)\b	OSCIL\1	1	1
-\boscill([a-zéè]+)\b	oscil\1	1	1
+\boursel(f|ves)\b	aoursel\1	0	1
+\bOURSEL(F|VES)\b	AOURSEL\1	1	1
 \bPacha(mama|camac)\b	Patcha\1	1	1
 \bpharaons?\b	farahon	0	1
 \bpickup s?\b	pickoep	0	1
 \bpickups?\b	pickoep	0	1
-\bplugs?\b	ploeug	0	1
-\bpresents?\b	présenntt	0	1
-\bpresets?\b	préssett	0	1
-\bprevents?\b	prévennte	0	1
 \bprint(f|ln)\b	prinntt \1	1	1
-\bprinters?\b	prinntoerr	0	1
 \bpuddings?\b	poudding	0	1
 \bpunks?\b	poenk	0	1
 \bput(c|ch|char|env|image|pixel|s|text|w)\b	poutt \1	1	1
@@ -4613,53 +5171,53 @@ zumba	zoumba	0	2
 \bquizz?\b	qwize	0	2
 \brand(brd|bwr)\b	randd \1	1	1
 \breboots?\b	reboutt	0	1
-\brecents?\b	récente	0	1
 \bRECHERCHE(H|V)\b	recherche \1	1	1
 \bREGEX(EXTRACT|MATCH|REPLACE|TEST)\b	réguex \1	1	1
 \breleases?\b	rilise	0	1
-\brequests?\b	ricouestt	0	1
-\brestarts?\b	roestartt	0	1
-\bresults?\b	rizoeultt	0	1
 \brifts?\b	riftt	0	1
 \brouages?\b	rou age	0	1
 \brushs?\b	roesh	0	1
 \bsamplers?\b	samploer	0	1
-\bsends?\b	sènnde	0	1
 \bset(aspectratio|cbrk|jmp|linestyle|textjustify|textstyle|usercharsize)\b	sett \1	1	1
 \bsetlocale?\b	sett local	0	1
 \bsetups?\b	sètoepp	0	1
 \bshakers?\b	chèkoer	0	1
 \bsin(h|l|hl)\b	sinn \1	1	1
+\bskate(parks?|urs?|uses?|s?)\b	skèïte\1	0	1
+\bSKATE(PARKS?|URS?|USES?|S?)\b	SKÈÏTE\1	1	1
 \bskateboards?\b	skèïtbordd	0	1
-\bskateparks?\b	skèïte park	0	1
-\bskates?\b	skèïte	0	1
-\bskieurs?\b	skiieur	0	1
+\bskie(r|urs?|uses?)\b	skiie\1	0	1
+\bSKIE(R|URS?|USES?)\b	SKIIE\1	1	1
 \bslots?\b	slott	0	1
 \bsmileys?\b	smaïley	0	1
 \bsnipers?\b	snaïpoer	0	1
 \bSoundFonts?\b	SoundFontt	0	1
 \bspawn(lp?e?|vp?e?)\b	spawn \1	1	1
+\bsqueez([a-z]+)\b	sqwiz\1	0	1
+\bSQUEEZ([A-Z]+)\b	SQWIZ\1	1	1
 \bsrc(doc|lang)\b	s r c \1	1	1
 \bstands?\b	standd	0	1
 \bstartups?\b	startoep	0	1
 \bSTDEV(A|P|PA)\b	s t dev \1	1	1
 \bsteaks?\b	stèk	0	1
-\bstr(coll|dup|error|rev)\b	str \1	1	1
+\bstr(coll|dup|error|rep|rev)\b	str \1	1	1
 \bstrto(d|k|l|ul)\b	str tou \1	1	1
 \bSUM(PRODUCT|SQ|X2MY2|X2PY2|XMY2)\b	sum \1	1	1
-\bsurf(eurs?|ant|i?ons|i?ez|ais|ait|aient|a|èrent|é|er|erai?s?|erons|erez|eront)\b	soerf\1	0	1
+\bsurf(eurs?|euses?|ant|i?ons|i?ez|ais|ait|aient|a|èrent|é|er|erai?s?|erons|erez|eront)\b	soerf\1	0	1
+\bSURF(EURS?|EUSES?|ANT|I?ONS|I?EZ|AIS|AIT|AIENT|A|ÈRENT|É|ER|ERAI?S?|ERONS|EREZ|ERONT)\b	SOERF\1	1	1
 \bsurfe?(s|nt)?\b	soerf	0	1
 \bsushis?\b	souchis	0	1
+\bs[ck]uds?\b	skudd	0	1
 \btamtams?\b	tammtamm	0	1
 \btan(h|l|hl)\b	tan \1	1	1
 \btext(bf|rm|sc|sf|tt)\b	texte \1	1	1
+\bthemsel(f|ves)\b	dèmsel\1	0	1
+\bTHEMSEL(F|VES)\b	DÈMSEL\1	1	1
 \btimezones?\b	taïmmzone	0	1
 \btimings?\b	taïming	0	1
 \bTO(COL|ROW)\b	tou \1	1	1
 \btodos?\b	toudou	0	1
-\btokens?\b	tokoenn	0	1
 \btournesols?\b	tourne sol	0	1
-\btrackers?\b	trackoer	0	1
 \btrademarks?\b	trèdmark	0	1
 \btraders?\b	trèdeur	0	1
 \btrades?\b	trède	0	1
@@ -4670,6 +5228,7 @@ zumba	zoumba	0	2
 \bubuesques?\b	ubu esque	0	1
 \bukul[eé]l[eé]s?\b	youkoulélé	0	1
 \bvraisemblan(ce|t)s?\b	vraissemblan\1	0	1
+\bVRAISEMBLAN(CE|T)S?\b	VRAISSEMBLAN\1	1	1
 \bwallets?\b	wallett	0	1
 \bwhistles?\b	wissoeul	0	1
 \bwidgets?\b	widgett	0	1
@@ -4679,12 +5238,17 @@ zumba	zoumba	0	2
 \bworkspaces?\b	workspèice	0	1
 \bYa[gğ]mur\b	Yagmour	0	1
 \bZeyne(b|p)\b	zèïne\1	0	1
-\bzi[ck]os\b	zikauss	0	1
+\bZEYNE(B|P)\b	ZÈÏNE\1	1	1
+\bzoom(ée?s?|er|ables?)\b	zoum\1	0	1
+\bZOOM(ÉE?S?|ER|ABLES?)\b	ZOUM\1	1	1
 \bzurnas?\b	zourna	0	1
 \b[cs]hengs?\b	shèngg	0	1
+\b[kq]anuns?\b	kanoun	0	1
 \bécosystèmes?\b	éco système	0	1
 \bépel(er|ons|ez|ée?s?|ant)\b	époeul\1	0	1
+\bÉPEL(ER|ONS|EZ|ÉE?S?|ANT)\b	ÉPOEUL\1	1	1
 \bétiquetée?s?\b	étikoeuté	0	1
+`\brust(c|fmt|up)\b	roest \1	0	1
 Çiçek	Tchitchek	1	2
 çura	djoura	0	2
 équiangulaire	éqwiängulaire	0	2
