@@ -12,9 +12,74 @@ symbols:
 =	-	none
 >=	Supérieur ou égal	none	never
 <=	Inférieur ou égal	none	never
+({	parenthèse accolade gauche	none	never
+([	parenthèse crochet gauche	none	never
+{(	accolade parenthèse gauche	none	never
+{[	accolade crochet gauche	none	never
+[{	crochet accolade gauche	none	never
+[(	crochet parenthèse gauche	none	never
+)]	parenthèse crochet droit	none	never
+)}	parenthèse accolade droite	none	never
+])	crochet parenthèse droite	none	never
+]}	crochet accolade droite	none	never
+})	accolade parenthèse droite	none	never
+}]	accolade crochet droit	none	never
 ()	parenthèses gauche droite	none	never
 {}	accolades gauche droite	none	never
 []	crochets gauche droit	none	never
+`('	parenthèse gauche	none	never
+'('	parenthèse gauche	none	never
+"("	parenthèse gauche	none	never
+`)'	parenthèse droite	none	never
+')'	parenthèse droite	none	never
+")"	parenthèse droite	none	never
+`|'	barre verticale	none	never
+'|'	barre verticale	none	never
+"|"	barre verticale	none	never
+`['	crochet gauche	none	never
+'['	crochet gauche	none	never
+"["	crochet gauche	none	never
+`]'	crochet droit	none	never
+']'	crochet droit	none	never
+"]"	crochet droit	none	never
+`{'	accolade gauche	none	never
+'{'	accolade gauche	none	never
+"{"	accolade gauche	none	never
+`}'	accolade droite	none	never
+'}'	accolade droite	none	never
+"}"	accolade droite	none	never
+`^'	accent circonflexe	none	never
+'^'	accent circonflexe	none	never
+"^"	accent circonflexe	none	never
+`,'	virgule	none	never
+','	virgule	none	never
+","	virgule	none	never
+`.'	point	none	never
+'.'	point	none	never
+"."	point	none	never
+`!'	point d'exclamation	none	never
+'!'	point d'exclamation	none	never
+"!"	point d'exclamation	none	never
+`?'	point d'interrogation	none	never
+'?'	point d'interrogation	none	never
+"?"	point d'interrogation	none	never
+`:'	deux-point	none	never
+':'	deux-point	none	never
+":"	deux-point	none	never
+`;'	point-virgule	none	never
+';'	point-virgule	none	never
+";"	point-virgule	none	never
+`-'	tiret	none	never
+'-'	tiret	none	never
+"-"	tiret	none	never
+" "	espace	none	never
+"'"	apostrophe	none	never
+\\\\	double backslash	none	never
+"\\\\"	double backslash	none	never
+\\'	backslash apostrophe	none	never
+\\"	backslash guillemet	none	never
+'"'	guillemet	none	never
+`"'	guillemet	none	never
 ""	chaîne vide	none	never
 ||	or	none	never
 &&	anndd	none	never
@@ -585,12 +650,11 @@ symbols:
 ヸ	vi	none	never
 ヹ	vé	none	never
 ヺ	vo	none	never
-／	barre oblique	some	never
+／	slash	some	never	# 0xff0f
 ー	allongement du son Katakana-Hiragana	char	never
 ‧	-	all
 ″	-	none
 ‴	-	none
-⁗	quadruple prime	none	never
 --	moinmoins	some	never
 <>	différent de	none	never
 +-	pluzoumoins	none	never
@@ -2467,6 +2531,8 @@ symbols:
 ϵ	epsilonn lunaire	none	never	# 0x3f5
 ϶	epsilonn lunaire réfléchi	none	never	# 0x3f6
 Ϲ	sigma lunaire	none	never	# 0x3f9
+Ϣ	shaï	none	never	# 0x3e2
+ϣ	shaï	none	never	# 0x3e3
 Ϥ	faï	none	never	# 0x3e4
 ϥ	faï	none	never	# 0x3e5
 Ϧ	khaï	none	never	# 0x3e6
@@ -2528,7 +2594,7 @@ symbols:
 ‸	point d'insertion	none	never	# 0x2038 caret
 ‹	guillemet simple vers la gauche	most	never	# 0x2039 ouvrant ou fermant selon la langue
 ›	guillemet simple vers la droite	most	never	# 0x203a fermant ou ouvrant selon la langue
-	marque de référence	none	never	# 0x203b komé japonais, séparateur paragraphe ourdou
+※	marque de référence	none	never	# 0x203b komé japonais, séparateur paragraphe ourdou
 ‾	tirait haut	none	never	# 0x203e trait suscrit à chasse
 ‿	tirant bas	none	never	# 0x203f emotikon grec
 ⁀	tirant haut	none	never	# 0x2040 dos d'âne souscrit
@@ -2547,11 +2613,11 @@ symbols:
 ⁐	correction: diminuer ou supprimer le blanc	none	never	# 0x2050 resserrer
 ⁑	2 astérisques verticalement	most	never	# 0x2051
 ⁒	signe moins commercial	most	never	# 0x2052
-⁓	tiret ondulé	none	most	# 0x2053
+⁓	tiret ondulé	most	never	# 0x2053
 ⁔	tirant bas renversé	most	never	# 0x2054
 ⁕	point-fleur	most	never	# 0x2055 phoul, pouspika
 ⁖	3 points	most	never	# 0x2056
-⁗	quadruple prime	none	most	# 0x2057
+⁗	quadruple prime	none	never	# 0x2057
 ⁘	4 points en losange	most	never	# 0x2058
 ⁙	5 points	most	never	# 0x2059 pentonkion grec
 ⁚	2 points en capital	most	never	# 0x205a
@@ -2574,7 +2640,7 @@ symbols:
 ⁬	inhibiteur format arabe (obsolète)	all	never	# 0x206c
 ⁭	activateur format arabe (obsolète)	all	never	# 0x206d
 ⁮	forme nationale des nombres (obsolète)	all	never	# 0x206e
-⁯	forme nominale des nombres	(obsolète)	all	never	# 0x206f
+⁯	forme nominale des nombres obsolète)	all	never	# 0x206f
 ！	point d'exclamation	all	always	# 0xff01
 ＂	guillemets	all	always	# 0xff02
 ＃	dièse	none	never	# 0xff03
@@ -2583,13 +2649,12 @@ symbols:
 ，	virgule	all	always	# 0xff0c
 －	tiret	all	always	# 0xff0d
 ．	point	all	always	# 0xff0e
-／	slash	some	never	# 0xff0f
 ：	deux-points	most	always	# 0xff1a
 ；	point-virgule	most	always	# 0xff1b
 ＜	inférieur	none	never	# 0xff1c
 ＝	égal	none	never	# 0xff1d
 ＞	supérieur	none	never	# 0xff1e
-？	point d'interrogation	most	allways	# 0xff1f
+？	point d'interrogation	most	always	# 0xff1f
 ＠	arobase	none	never	# 0xff20
 ［	crochet gauche	some	never	# 0xff3b
 ＼	backslash	none	never	# 0xff3c
@@ -2603,3 +2668,87 @@ symbols:
 ～	tilde	none	never	# 0xff5e
 ｟	parenthèse gauche blanche	none	never	# 0xff5f
 ｠	parenthèse droite blanche	none	never	# 0xff60
+｡	point idéographique	all	always	# 0xff61
+｢	anglet gauche	none	never	# 0xff62
+｣	anglet droit	none	never	# 0xff63
+､	virgule idéographique	all	always	# 0xff64
+･	point médian	all	always	# 0xff65
+ｦ	wo	none	never	# 0xff66
+ｧ	a	none	never	# 0xff67
+ｨ	i	none	never	# 0xff68
+ｩ	ou	none	never	# 0xff69
+ｪ	hé	none	never	# 0xff6a
+ｫ	o	none	never	# 0xff6b
+ｬ	ya	none	never	# 0xff6c
+ｭ	you	none	never	# 0xff6d
+ｮ	yo	none	never	# 0xff6e
+ｯ	tou	none	never	# 0xff6f
+ｰ	allongement du son katakana-hiragana	all	always	# 0xff70
+ｱ	a	none	never	# 0xff71
+ｲ	i	none	never	# 0xff72
+ｳ	uo	none	never	# 0xff73
+ｴ	hé	none	never	# 0xff74
+ｵ	o	none	never	# 0xff75
+ｶ	ka	none	never	# 0xff76
+ｷ	ki	none	never	# 0xff77
+ｸ	kou	none	never	# 0xff78
+ｹ	ké	none	never	# 0xff79
+ｺ	ko	none	never	# 0xff7a
+ｻ	sa	none	never	# 0xff7b
+ｼ	si	none	never	# 0xff7c
+ｽ	sou	none	never	# 0xff7d
+ｾ	sé	none	never	# 0xff7e
+ｿ	so	none	never	# 0xff7f
+ﾀ	ta	none	never	# 0xff80
+ﾁ	ti	none	never	# 0xff81
+ﾂ	tou	none	never	# 0xff82
+ﾃ	té	none	never	# 0xff83
+ﾄ	toh	none	never	# 0xff84
+ﾅ	na	none	never	# 0xff85
+ﾆ	ni	none	never	# 0xff86
+ﾇ	noú	none	never	# 0xff87
+ﾈ	né	none	never	# 0xff88
+ﾉ	no	none	never	# 0xff89
+ﾊ	ha	none	never	# 0xff8a
+ﾋ	hi	none	never	# 0xff8b
+ﾌ	hou	none	never	# 0xff8c
+ﾍ	hé	none	never	# 0xff8d
+ﾎ	ho	none	never	# 0xff8e
+ﾏ	ma	none	never	# 0xff8f
+ﾐ	mi	none	never	# 0xff90
+ﾑ	mou	none	never	# 0xff91
+ﾒ	mé	none	never	# 0xff92
+ﾓ	mo	none	never	# 0xff93
+ﾔ	ya	none	never	# 0xff94
+ﾕ	you	none	never	# 0xff95
+ﾖ	yo	none	never	# 0xff96
+ﾗ	ra	none	never	# 0xff97
+ﾘ	ri	none	never	# 0xff98
+ﾙ	rou	none	never	# 0xff99
+ﾚ	ré	none	never	# 0xff9a
+ﾛ	ro	none	never	# 0xff9b
+ﾜ	wa	none	never	# 0xff9c
+ﾝ	n	none	never	# 0xff9d
+ﾞ	son voisé katakana	all	always	# 0xff9e
+ﾟ	son semi-voisé katakana	all	always	# 0xff9f
+￢	non logique	none	never	# 0xffe2
+￣	macron	none	never	# 0xffe3
+￤	barre brisée	none	never	# 0xffe4
+￦	wonn	none	never	# 0xffe6
+￨	barre verticale	most	never	# 0xffe8
+￩	flèche gauche	none	never	# 0xffe9
+￪	flèche haut	none	never	# 0xffea
+￫	flèche droite	none	never	# 0xffeb
+￬	flèche bas	none	never	# 0xffec
+￭	carré noir	none	never	# 0xffed
+￮	cercle blanc	none	never	# 0xffee
+²	-	none	never
+m²	mètre carré	none	never	# m²
+cm²	centimètre carré	none	never
+km²	kilomètre carré	none	never
+mm²	milimètre carré	none	never
+³	-	none	never
+m³	mètre cube	none	never
+cm³	centimètre cube	none	never
+km³	kilomètre cube	none	never
+mm³	milimètre cube	none	never
