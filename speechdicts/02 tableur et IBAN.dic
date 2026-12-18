@@ -1,3 +1,4 @@
+#02
 # cellules tableur A1 à ZZ999999999999. Les nombres supérieurs sont épelés
 # cas spéciaux pour F (éviter le monétaire "franc") et Y (igrec)
 # majuscule uniquement pour éviter conflit avec notes do4, fa3. (musique)
@@ -58,7 +59,3 @@
 \bTN(\d{2})(\d{4})(\d{4})(\d{4})(\d{4})(\d{4})\b	T N \1, \2, \3, \4, \5, \6	1	1
 \bTR(\d{2})(\d{4})(\d{4})(\d{4})(\d{4})(\d{4})(\d{2})\b	T R \1, \2, \3, \4, \5, \6, \7	1	1
 
-
-
-
-#@todo cases déclaration d'impôts : chiffre(s) + lettre(s)
