@@ -1,161 +1,324 @@
+#11
 #Terminaisons
+# a d: bad, Brad, DADGAD, Islamabad, keypad...
+HAD	h a d	1	2
+had	hadd	0	2
+VAD	v a d	1	2
+\b(BR?|CL?|D|DADG|F|FAR|G[LR]?|ISLAMAB|J|K|KEYP|L|M|MYRI|N|NOTEP|P|Q|R|RIY|S|SOU|TR?|W|X|Y|Z)AD\b	\1ADE	1	1
+\b(br?|cl?|d|dadg|f|far|g[lr]?|islamab|j|k|keyp|l|m|myri|n|notep|p|q|r|riy|s|sou|tr?|v|w|x|y|z)ad\b	\1add	0	1
+
 # a i n: Britain, chain, contain, explain, Spain
-\b(brit|br|ch|cont|dom|expl|mount|sp|tw)ain\b	\1èïnn	0	1
+\B(BRIT|BR|CH|CONT|DOM|EXPL|MOUNT|R|SP|TW)AIN\b	\1ÈÏNN	1	1
+\b(brit|br|ch|cont|dom|expl|mount|r|sp|tw)ain\b	\1èïnn	0	1
 # a i n s: et les pluriels ou 3e personne du présent: brains, contains, mountains
-\b(br|ch|cont|dom|expl|mount)ains\b	\1èïnnzz	0	1
+\b(BR|CH|CONT|DOM|EXPL|MOUNT|R)AINS\b	\1ÈÏNNZZ	1	1
+\b(br|ch|cont|dom|expl|mount|r)ains\b	\1èïnnzz	0	1
 
 # a n: Amman, belgian, can, Erwan, IBAN, Kylian, man, Oman, San Antonio, scan
-\b(amm|am|belgi|c|chapm|colsp|erw|ev|Eyth?|germ|goldm|gor|h|handp)an\b	\1ann	0	1
-\b(ib|itali|jord|ka|keysc|kyli|logm|m|morg|musici|niss|nol|om|org|oul)an\b	\1ann	0	1
+# les regexp en  majuscules font bugger à fond: IBAN devient IBANN = incompréhensible
+\b(ABOVI|AMM?|AYTH|BELGI|C|CHAPM|COLSP|D|ERW|EV|EY?TH?|G|GERM|GOLDM|GOR|H|HANDP|HASS?|HRAZD)AN\b	\1ANE	1	1
+\b(abovi|amm?|ayth|belgi|c|chapm|colsp|d|erw|ev|ey?th?|g|germ|goldm|gor|h|handp|hass?|hrazd)an\b	\1ann	0	1
+\b(IB|ITALI|JORD|KAP?|KEYSC|KYLI|LOGM|M|MORG|MUSICI|NISS|NOL|OM|ORG|OUL)AN\b	\1ANE	1	1
+\b(ib|itali|jord|kap?|keysc|kyli|logm|m|morg|musici|niss|nol|om|org|oul)an\b	\1ann	0	1
+\b(PACM|R|ROWSP|RUGBYM|S|SC|SHAM|SOF[IY]|SP|ST|TAP|UTILM)AN\b	\1ANE	1	1
 \b(pacm|r|rowsp|rugbym|s|sc|sham|sof[iy]|sp|st|tap|utilm)an\b	\1ann	0	1
 # a n s: pluriels: Italians, musicians, organs, scans
 \b(belgi|germ|handp|itali|musici|org|sc|sham|sp|tap)ans\b	\1annzz	0	1
 
-# a s: Arkansas, Christmas, Honduras, maracas, Matthias, Polias, Salacias
-\b(afd|alleyr|arkans|carac|christm|hondur|ili|loxi|marac|matt?hi|pall|poli|salaci|therit|valam)as\b	\1ass	0	1
+# a r d: backward, card, forward, hard...
+\b(BACK[WY]|C|DOWNW|FORW|H|LEFT|TOW|WIZ)ARD\b	\1ARDD	1	1
+\b(back[Wy]|c|downw|forw|h|left|tow|wiz)ard\b	\1ardd	0	1
+\bEd[uvw]ard\b	Edwardd	0	1
+# a r d s, pluriels: backwards, cards
+\b(BACK[WY]|C|DOWNW|FORW|LEFT|TOW|WIZ)ARDS\b	\1ARDZZ	1	1
+\b(back[wy]|c|downw|forw|left|tow|wiz)ards\b	\1ardzz	0	1
+
+# a r t: cart, padstart(), smart
+\b(B|C|D|K|PADST|SM|ST)ART\b	\1ARTE	1	1
+\b(b|c|d|k|padst|sm|st)art\b	\1artt	0	1
+# a r t s, les pluriels ou 3e personne présent: carts
+\b(C|D|K|ST)ARTS\b	\1ARTSE	1	1
+\b(c|d|k|st)arts\b	\1artss	0	1
+\bapparts?\b	appartt	0	1
+
+# a s: ARKANSAS, Christmas, Honduras, maracas, Matthias, Polias, Salacias
+SAS	s a s	1	2
+\b(AFD|ALLEYR|ARKANS|CARAC|CHRISTM|HONDUR|HYPOCR|I)AS\b	\1ASS	1	1
+\b(afd|alleyr|arkans|carac|christm|hondur|hypocr|i)as\b	\1ass	0	1
+\b(MARAC|MATT?HI|ORI|PALL|POLI|S|SALACI|THERIT|VALAM)AS\b	\1ASS	1	1
+\b(marac|matt?hi|ori|pall|poli|s|salaci|therit|valam)as\b	\1ass	0	1
 
 # a t: Achgabat, CAT, cat, concat, ESAT, flat...
 CAT	C A T	1	2
 ESAT	ezatt	1	2
-\b(achgab|c|cars|char|conc|d|es|f|fl|h|p|s)at\b	\1att	0	1
+\b(ACHGAB|C|CARS|CHAR|CONC|D|ES|FL?|H|MAGNIFIC|P|ST?)AT\b	\1ATE	1	1
+\b(achgab|c|cars|char|conc|d|es|fl?|h|magnific|p|st?)at\b	\1att	0	1
 # a t s, et les pluriels: cats, hats
-\b(c|fl|h)ats\b	\1atss	0	1
+\b(C|FL?|H|ST)ATS\b	\1ATSE	1	1
+\b(c|fl?|h|st)ats\b	\1atss	0	1
+
+# a y mal prononcés: bay, defay, et prononciations anglaises May
+ebay	ibè	0	2
+Fay	faï	1	2
+may	mèï	0	2
+\b([A-Z]*)(B|F|M)AY\b	\1\2È	0	1
+\b(\w*)(b|f|m)ay\b	\1\2è	0	1
+
+# a z: Alcatraz, occaz, saz, Zaz...
+\b(ABKH|AHV|ALCATR|CHIR|OCC|S|SHIR|Z)AZ\b	\1AZE	1	1
+\b(abkh|ahv|alcatr|chir|occ|s|shir|z)az\b	\1azz	0	1
+
+# e d, terminaison verbes anglais prononcés en i d: expected, protected, wanted
+\b(EXPECT|HAND|PROTECT|SORT|WANT)ED\b	\1idd	1	1
+\b(expect|hand|protect|sort|want)ed\b	\1idd	0	1
 
 # e n: Alien, Ben, gluten, Owen, SIREN, ten
-\b(ali|all|b|coh|g|gl|glut|keyg|koh|l|laur|low|mav|ow|r|rub|sir|t|tolki|warr|yar|y[eé]m)en\b	\1ènn	0	1
-# e n s: pluriels: Aliens
-\b(Ali|keyg|t)ens\b	\1ènnss	0	1
+\b(ALI|ALL|B|COH|ED|ER|G|GL|GLUT|KEYG|KOH)EN\b	\1ÈNE	1	1
+\b(ali|all|b|coh|Ed|er|g|gl|glut|keyg|koh)en\b	\1ènn	0	1
+\b(L|LAUR|LOW|MAV|OW|R|RUB|SIR|T|TOLKI|TUB|WARR|YAR|Y[EÉ]M)EN\b	\1ÈNE	1	1
+\b(l|laur|low|mav|ow|r|rub|sir|t|tolki|tub|warr|yar|y[eé]m)en\b	\1ènn	0	1
+# e n s: pluriels avec s prononcé: Aliens
+\b(ALI|KEYG|SIR|T)ENS\b	\1ÈNSE	1	1
+\b(Ali|keyg|sir|t)ens\b	\1ènnss	0	1
+# e n s, pluriel sans s prononcé: glutens, tubens
+\b(GLUT||TUB)ENS\b	\1ÈNES	1	1
+\b(glut||tub)ens\b	\1ènns	0	1
+# y'en a plein, z'en dites quoi ?
+\by['’']en a\b	y'an na	0	1
+\b(y|z)['’']en\b	\1'an	0	1
 
 # e n: bidden, bitten, forgotten
-\b(bidd|bitt|brok|flat|forbidd|forgott|froz|gott|happ|hidd|kitch|krak|op)en\b	\1oen	0	1
-\b(ridd|spok|stol|strick|swoll|trodd)en\b	\1oen	0	1
-# e n s: pluriels ou 3e personne présent : happens, opens
-\b(flat|happ|kitch|krak|op)ens\b	\1oenzz	0	1
+\b(BIDD|BITT|BROK|DRIV|FLAT|FORBIDD|FORGOTT|FROZ|GOTT|HAPP|HIDD|KITCH|KRAK|OP)EN\b	\1OEN	1	1
+\b(bidd|bitt|brok|driv|flat|forbidd|forgott|froz|gott|happ|hidd|kitch|krak|op)en\b	\1oen	0	1
+\b(RIDD|SHORT|SOFT|SPOK|STOL|STRICK|SWOLL|TRODD|TOK)EN\b	\1OEN	1	1
+\b(ridd|short|soft|spok|stol|strick|swoll|trodd|tok)en\b	\1oen	0	1
+# e n s: pluriels ou 3e personne présent : happens, opens, tokens
+\b(FLAT|HAPP|KITCH|KRAK|OP|SOFT|TOK)ENS\b	\1OENZE	1	1
+\b(flat|happ|kitch|krak|op|soft|tok)ens\b	\1oenzz	0	1
+
+# e n d: backend, blend, friend, padend(), send...
+\b(BACK|BL?|EXT|FRI|L|PAD|SP?|TAL|TR)END\b	\1ÈNDE	1	1
+\b(back|bl?|ext|fri|l|pad|sp?|tal|tr)end\b	\1èndd	0	1
+# e n d s, les pluriels ou 3e personne présent : bends, sends, trends
+\b(BACK|BL?|EXT|FRI|L|SP?|TR)ENDS\b	\1ÈNDZE	1	1
+\b(back|bl?|ext|fri|l|sp?|tr)ends\b	\1èndzz	0	1
+append	appoendd	0	2
+appends	appoendzz	0	2
 
 # e n t, mots anglais: bent, Brent, component, exponent, fluent, Tashkent
-\b(b|br|compon|curr|dec|differ|ev|expon|ext|flu|r|sp|tashk|w)ent\b	\1ènntt	0	1
+\b(B|BR|COMPON|CURR|DEC|DIFFER|EV|EXPON|EXT|FLU|R|SP|T|TASHK|W)ENT\b	\1ÈNTE	1	1
+\b(b|br|compon|curr|dec|differ|ev|expon|ext|flu|r|sp|t|tashk|w)ent\b	\1ènntt	0	1
 # e n t s, et les pluriels et 3e personnes présent: comments, events
-\b(comm|compon|ev|expon|ext|r)ents\b	\1ènntss	0	1
+\b(COMM|COMPON|EV|EXPON|EXT|R|T)ENTS\b	\1ÈNNTSE	1	1
+\b(comm|compon|ev|expon|ext|r|t)ents\b	\1ènntss	0	1
 
 # e r: alter, cyber, dulcimer, Jupiler, Lucifer, pater noster
-\b(ac|alt|ast|cyb|démét|dulcim|equest|fab|hitl|hohn|jok|jupil|khm|klezm|kléb|lib|lucif|luth|mulcib|nost|pat|selm)er\b	\1èrr	0	1
+\b(AC|ALT|AST|BLIST|CYB|DÉMÉT|DULCIM|EQUEST|FAB|HITL|HOHN|JOK|JUPIL|KHM|KLEZM|KLÉB)ER\b	\1ÈRE	1	1
+\b(ac|alt|ast|blist|cyb|démét|dulcim|equest|fab|hitl|hohn|jok|jupil|khm|klezm|kléb)er\b	\1èrr	0	1
+\b(LIB|LUCIF|LUTH|MULCIB|NOST|PAT|SELM|SPHINCT)ER\b	\1ÈRE	1	1
+\b(lib|lucif|luth|mulcib|nost|pat|selm|sphinct)er\b	\1èrr	0	1
 Mater	matèr	1	2
 # e r s, et les pluriels: dulcimers, khmers
-\b(alt|ast|cyb|dulcim|jok|khm|klezm)ers\b	\1èrr	0	1
+\b(ALT|AST|BLIST|CYB|DULCIM|JOK|KHM|KLEZM|SPHINCT)ERS\b	\1ÈRES	1	1
+\b(alt|ast|blist|cyb|dulcim|jok|khm|klezm|sphinct)ers\b	\1ères	0	1
+# singulier et pluriel prononcés pareil
+\brovers?\b	rôvoer	0	1
+Salers	salèrss	0	2
 
-# e r: mots anglais, after, another, better, bigger, Jimmy Carter... speaker
-\b(aft|anoth|bett|bigg|bold|brok|build|cart|chapt|consid|convert|count)er\b	\1oer	0	1
-\b(dial|diff|discov|ev|fast|fiddl|filt|flow|fold|follow|foot|found)er\b	\1oer	0	1
-\b(h|hack|hamm|handl|help|hold|hoov|inn|jasp|lay|lett|lock|logg|loop|low)er\b	\1oer	0	1
-\b(mark|mast|octob|old|oliv|ord|ov|par[ks]|partn|pick|play|pott|pow|prop|regist)er\b	\1oer	0	1
-\b(serv|sett|show|silv|slow|socc|speak|spinn|stick|subfold)er\b	\1oer	0	1
-\b(tick|tow|transf|travel|trigg|twitt|wat|webmast|work)er\b	\1oer	0	1
-# e r s: ... et les pluriels ou 3e personnes du présent des mêmes mots anglais
-\b(brok|build|chapt|consid|convert|count)ers\b	\1oerzz	0	1
-\b(dial|diff|discov|fiddl|filt|flow|fold|follow|foot)ers\b	\1oerzz	0	1
-\b(hack|hamm|handl|help|hold|lay|lett|lock|logg|loop)ers\b	\1oerzz	0	1
-\b(mark|mast|ord|pars|partn|pick|play|pow|regist)ers\b	\1oerzz	0	1
-\b(serv|sett|show|speak|spinn|stick|subfold)ers\b	\1oerzz	0	1
-\b(tick|tow|transf|travel|trigg|webmast|work)ers\b	\1oerzz	0	1
+# e r: Gustave Mahler, mots anglais, after, another, better, bigger, Jimmy Carter... speaker
+\b(AFT|ANOTH|BETT|BIGG|BOLD|BROK|BUILD|CART|CHAPT|CLOS|CONSID|CONVERT|COUNT)ER\b	\1OER	1	1
+\b(aft|anoth|bett|bigg|bold|brok|build|cart|chapt|clos|consid|convert|count)er\b	\1oer	0	1
+\b(DELIV|DIAL|DIFF|DISCOV|EV|FAST|FIDDL|FILT|FLOW|FOLD|FOLLOW|FOOT|FOUND)ER\b	\1OER	1	1
+\b(deliv|dial|diff|discov|ev|fast|fiddl|filt|flow|fold|follow|foot|found)er\b	\1oer	0	1
+\b(H|HACK|HAMM|HANDL|HELP|HOLD|HOO?V|INN|JASP|LAY|LETT|LOCK|LOGG|LOOP|LOW)ER\b	\1OER	1	1
+\b(h|hack|hamm|handl|help|hold|hoo?v|inn|jasp|lay|lett|lock|logg|loop|low)er\b	\1oer	0	1
+\b(MAHL|MARK|M[AI]ST|MATT|OCTOB|OLD|OLIV|ORD|OV|PAR[KS]|PARTN|PICK|PLAY|POTT|POW|PROP|REGIST)ER\b	\1OER	1	1
+\b(mahl|mark|m[ai]st|matt|octob|old|oliv|ord|ov|par[ks]|partn|pick|play|pott|pow|prop|regist)er\b	\1oer	0	1
+\b(SERV|SETT|SHOW|SILV|SLEEP|SLOW|SOCC|SPEAK|SPINN|STICK|SUBFOLD)ER\b	\1OER	1	1
+\b(serv|sett|show|silv|sleep|slow|socc|speak|spinn|stick|subfold)er\b	\1oer	0	1
+\b(TICK|TOW|TRACK|TRANSF|TRAVEL|TRIGG|TWITT|UB|WAT|WEBMAST|WORK)ER\b	\1OER	1	1
+\b(tick|tow|track|transf|travel|trigg|twitt|ub|wat|webmast|work)er\b	\1oer	0	1
+# e r s: ... et les pluriels ou 3e personnes du présent des mêmes mots anglais: brokers, covers
+\b(BROK|COV|BUILD|CHAPT|CONSID|CONVERT|COUNT)ERS\b	\1OERZE	1	1
+\b(brok|cov|build|chapt|consid|convert|count)ers\b	\1oerzz	0	1
+\b(DELIV|DIAL|DIFF|DISCOV|FIDDL|FILT|FLOW|FOLD|FOLLOW|FOOT)ERS\b	\1OERZE	1	1
+\b(deliv|dial|diff|discov|fiddl|filt|flow|fold|follow|foot)ers\b	\1oerzz	0	1
+\b(HACK|HAMM|HANDL|HELP|HOLD|HOV|LAY|LETT|LOCK|LOGG|LOOP)ERS\b	\1OERZE	1	1
+\b(hack|hamm|handl|help|hold|hov|lay|lett|lock|logg|loop)ers\b	\1oerzz	0	1
+\b(MARK|MAST|MATT|ORD|PARS|PARTN|PICK|PLAY|POW|REGIST)ERS\b	\1OERZE	1	1
+\b(mark|mast|matt|ord|pars|partn|pick|play|pow|regist)ers\b	\1oerzz	0	1
+\b(SERV|SETT|SHOW|SLEEP|SPEAK|SPINN|STICK|SUBFOLD)ERS\b	\1OERZE	1	1
+\b(serv|sett|show|sleep|speak|spinn|stick|subfold)ers\b	\1oerzz	0	1
+\b(TICK|TOW|TRACK|TRANSF|TRAVEL|TRIGG|WEBMAST|WORK)ERS\b	\1OERZE	1	1
+\b(tick|tow|track|transf|travel|trigg|webmast|work)ers\b	\1oerzz	0	1
 
 # e s: Thales, tres cubano, yes
-\b(e|f|h|j|k|n|p|r|thal|tr|v|w|x|y)es\b	\1èss	0	1
-Bes	Bess	1	2
+\b(B|F|H|J|K|N|P|R|THAL|TR|V|W|X|Y)ES\b	\1ÈSS	1	1
+\b(b|f|g|h|j|k|n|p|r|thal|tr|v|w|x|y)es\b	\1èss	0	1
 Ceres	Céress	1	2
+GES	g e s	1	2
 
 # e s, pluriel ou 3e personne présent anglais, ajoute le son "ze": goes, grooves, halves, pictures
+\b(GO|GROOV|HALV|HOL|LEAV|PICTUR)ES\b	\1ZZ	1	1
 \b(go|groov|halv|hol|leav|pictur)es\b	\1zz	0	1
 
 # e s prononcé "iss": matches, switches, velocities
+\b(MATCH|SWITCH|VELOCITI)ES\b	\1IZZ	1	1
 \b(match|switch|velociti)es\b	\1izz	0	1
 
 # è s: Alès, Jules Vallès, Hadès...
-\b(Al|Ar|Cér|Had|Philommed|Thal|Vall|Youn)ès\b	\1èss	1	1
+\b(AL|AR|TÉR|DEV|HAD|MEKN|MÉPHISTOPHÉL||PHILOMMED|SYLVAN|THAL|VALL|YOUN)ÈS\b	\1ÈSS	1	1
+\b(al|ar|tér|dev|had|mekn|méphistophél|philommed|sylvan|thal|vall|youn)ès\b	\1èss	0	1
 
-# e t: Bastet, Sekhmet (dieux égyptiens), asset, bullet, market
-\b(ass|b|bast|brack|bull|car|castan|chars|clarin|dotn|dropl|es|extran|intran|l)et\b	\1ètt	0	1
-\b(mall|mark|po|pack|padl|po|pock|quint|r|rénénout)et\b	\1ètt	0	1
+# e t: Bastet, Sekhmet (dieux égyptiens), asset, bullet, market, rocket
+\b(APPL|ASS|B|BAST|BRACK|BULL|CAR|CASTAN|CHARS|CLARIN|DOTN|DROPL|ES|EXTRAN|INTRAN|L)ET\b	\1ÈTE	1	1
+\b(appl|ass|b|bast|brack|bull|car|castan|chars|clarin|dotn|dropl|es|extran|intran|l)et\b	\1ètt	0	1
+\b(MALL|MARK|PO|PACK|PADL|PO|POCK|QUINT|R|RÉNÉNOUT|ROCK)ET\b	\1ÈTE	1	1
+\b(mall|mark|po|pack|padl|po|pock|quint|r|rénénout|rock)et\b	\1ètt	0	1
+\b(S|SAF|SEKHM|SERVL|SIR|SOCK|SUBS|SUPS|SUPERS|TAOUR|W|WEPWAW|WADJ|Y)ET\b	\1ÈTE	1	1
 \b(s|saf|sekhm|servl|sir|sock|subs|sups|supers|taour|w|wepwaw|wadj|y)et\b	\1ètt	0	1
 # e t s: les pluriels: assets, bullets, markets, sets
-\b(ass|brack|bull|castan|chars|clarin|dropl|extran|intran|l|mall|mark)ets\b	\1ètss	0	1
-\b(pack|padl|po|pock|quint|s|servl|sock|subs|sups|supers|w)ets\b	\1ètss	0	1
+\b(APPL|ASS|BRACK|BULL|CASTAN|CHARS|CLARIN|DROPL|EXTRAN|INTRAN|L|MALL|MARK)ETS\b	\1ÈTSE	1	1
+\b(appl|ass|brack|bull|castan|chars|clarin|dropl|extran|intran|l|mall|mark)ets\b	\1ètss	0	1
+\b(PACK|PADL|PO|POCK|QUINT|ROCK|S|SERVL|SOCK|SUBS|SUPS|SUPERS|W)ETS\b	\1ÈTSE	1	1
+\b(pack|padl|po|pock|quint|rock|s|servl|sock|subs|sups|supers|w)ets\b	\1ètss	0	1
 
 # e u s: Amadeus, Coeus, Morpheus, Orpheus, Zeus
 \b(co|m?orph|prot|sminth)eus\b	\1é uss	0	1
 Amadeus	Amadéouss	0	2
-Zeus	Dzeuss	1	2
+Zeus	Dzeuss	0	2
 
 # i d: Android, bid, covid, did, Farid, hid, kid, slid, solid, void
-\b(ac|andro|b|c|cov|d|far|forb|gr|h|inval|k|m|r|sl|sol|val|vo)id\b	\1ïdd	0	1
+\b(AC|ANDRO|B|C|COV|D|FAR|FORB|GR|H|INVAL|K|M|R|SIGMO|SL|SOL|VAL|VO)ID\b	\1ÏDE	1	1
+\b(ac|andro|b|c|cov|d|far|forb|gr|h|inval|k|m|r|sigmo|sl|sol|val|vo)id\b	\1ïdd	0	1
+
+# i d s: bids, grids, kids, solids, void
+\b(AC|B|FORB|GR|INVAL|K|M|SIGMO|SOL|VAL|VO)IDS\b	\1ÏDZE	1	1
+\b(ac|b|forb|gr|inval|k|m|sigmo|sol|val|vo)ids\b	\1ïdze	0	1
 
 # i n: admin, Austinn, bin, bitcoin, ISIN, login, sin(), skin, thin, win, Wisconsin
+\b(ADM|AUST|B|BITCO|CYGW|IS|J|KELV|K[EÉ]V|LOG|M|NOT|Q|S|SK|SP|T|TH|TW|W|WISCONS|WITH|Y)IN\b	\1ÏNE	1	1
 \b(adm|aust|b|bitco|cygw|is|j|kelv|k[eé]v|log|m|not|q|s|sk|sp|t|th|tw|w|wiscons|with|y)in\b	\1ïnn	0	1
 # i n s: pluriels: admins, twins
-\b(adm|sk|sp|tw)ins\b	\1ïnnzz	0	1
+\b(ADM|BITCO|SK|SP|TW)INS\b	\1ÏNNZE	1	1
+\b(adm|bitco|sk|sp|tw)ins\b	\1ïnnzz	0	1
 
 # i s: Artémis, Mathis, Osiris, Anubis, his basis, Joris, Tunis
-\b(analys|artém|artem|anub|bas|boop|cliv|ér|er|glaukop|h|is|jor)is\b	\1iss	0	1
-\b(lachés|matt?h?|nemorens|osir|stas|stellant|subpunct|thém|triumphal|tun|ul|wall)is\b	\1iss	0	1
+\b([A-Z]+AK|ANALYS|ARTÉM|ARTEM|ANUB|BAS|BOOP|CLIV|ÉR|ER|GLAUKOP|H|HUMAN|IS|JOR)IS\b	\1ISS	1	1
+\b([a-z]+ak|analys|artém|artem|anub|bas|boop|cliv|ér|er|glaukop|h|human|is|jor)is\b	\1iss	0	1
+\b(LACHÉS|LOR|MATT?H?|NEMORENS|NATIX|OSIR|STAS|STELLANT|SUBPUNCT|T[EÉ]TR|THÉM|TRIUMPHAL|TUN|UL|VORB|WALL|YANN?)IS\b	\1ISS	1	1
+\b(lachés|lor|Matt?h?|nemorens|natix|osir|stas|stellant|subpunct|t[eé]tr|thém|triumphal|tun|ul|vorb|wall|yann?)is\b	\1iss	0	1
 
-# o n: Amazon, charleston, common, Elon, fashion, icon, logon, polygon, Ron
-\b(amaz|charlest|clippert|comm|dalt|el|epsil|fashi|hexag|ic|ivarepsil)on\b	\1onn	0	1
+# i z: nikriz, Tabriz
+\b(NIKR|TABR)IZ\b	\1IZE	1	1
+\b(nikr|tabr)iz\b	\1izz	0	1
+
+# o n: Amazon, Antton (prénom basque), charleston, common, Elon, fashion, icon, logon, polygon, Ron
+\b(AMAZ|ANTT?|CANY|CHARLEST|CLIPPERT|COMM|DALT|EL|EPSIL|FASHI|HEXAG|IC|IVAREPSIL)ON\b	\1ONE	1	1
+\b(amaz|antt?|cany|charlest|clippert|comm|dalt|el|epsil|fashi|hexag|ic|ivarepsil)on\b	\1onn	0	1
+\b(LEXIC|LOG|NIX|NORT|OCT[AO]G|PENTAG|PERFM|POLYG|R|SILIC|UPSIL|V|VAREPSIL|WATS|W)ON\b	\1ONE	1	1
 \b(lexic|log|nix|nort|oct[ao]g|pentag|perfm|polyg|r|silic|upsil|v|varepsil|wats|w)on\b	\1onn	0	1
 # o n s: pluriels: commons, fashions, hexagons, icons
+\b(COMM|FASHI|HEXAG|IC|LEXIC|LOG|OCTOG|PENTAG|POLYG|SILIC)ONS\b	\1ONNZE	1	1
 \b(comm|fashi|hexag|ic|lexic|log|octog|pentag|polyg|silic)ons\b	\1onnzz	0	1
 
 # o n g: Armstrong, majong, Mékong, song
+\b(ARMSTR|D|G|M|MAJ|K|MÉK|MEK|P|Q|S|STR|T|V|W)ONG\b	\1ONGUE	1	1
 \b(armstr|d|g|m|maj|k|mék|mek|p|q|s|str|t|v|w)ong\b	\1ongg	0	1
 
 # o s: Hélios, matos, Naxos, Mykonos, Galapagos, tacos
-\b(al[oó]niss?|amorg|andr|ant[ií]par|arei|atrop|ascl[eé]pi|bacch|chi|chthoni|ch?ron|cri)[oó]s\b	\1ôss	0	1
+\b(AL[OÓ]NISS?|AMORG|ANDR|ANT[IÍ]PAR|AREI|ATH?|ATROP|ASCL[EÉ]PI|BACCH|CHI|CHTHONI|CH?RON|CRI)[OÓ]S\b	\1ÔSS	1	1
+\b(al[oó]niss?|amorg|andr|ant[ií]par|arei|ath|atrop|ascl[eé]pi|bacch|chi|chthoni|ch?ron|cri)[oó]s\b	\1ôss	0	1
+\b(D[EÉ]L|D[EÉ]IM|DELPHINI|DIONYS|É|E|ENYALI|ÉR|ER|FOLEGANDR|GAL[AÁ]PAG|GAL[EÉ]OCH|GAVD)[OÓ]S\b	\1ÔSS	1	1
 \b(d[eé]l|d[eé]im|delphini|dionys|é|e|enyali|ér|er|folegandr|gal[aá]pag|gal[eé]och|gavd)[oó]s\b	\1ôss	0	1
-\b(h[eé]li|h[eé]pha[iï]st|hypn|i|iacch|k|kalymn|karpath|k[aá]ss?|kerb[eé]r|kimol|kriophor)[oó]s\b	\1ôss	0	1
+\b(H[EÉ]LI|H[EÉ]PHA[IÏ]ST|HYPN|I|IACCH|K|KALYMN|KARPATH|K[AÁ]SS?|KERB[EÉ]R|KIMOL|KRIOPHOR|KYKL)[OÓ]S\b	\1ÔSS	1	1
+\b(h[eé]li|h[eé]pha[iï]st|hypn|i|iacch|k|kalymn|karpath|k[aá]ss?|kerb[eé]r|kimol|kriophor|kykl)[oó]s\b	\1ôss	0	1
+\b(L[EIÍ]MN|L[EÉ]R|L[EÉ]S[BV]|LEUK[OÔ]LEN|LYS|MAT|MELICHI|MIL|MYKON|NAX|NIK|N[IÍ]SS?YR)[OÓ]S\b	\1ÔSS	1	1
 \b(l[eií]mn|l[eé]r|l[eé]s[bv]|leuk[oô]len|lys|mat|melichi|mil|mykon|nax|nik|n[ií]ss?yr)[oó]s\b	\1ôss	0	1
-\b(ouran|pandem|par|parth[eé]n|p[aá]tm|pax|phaïst|phar|phob|phoib|pont|por|protogon|rh?[oó]d)[oó]s\b	\1ôss	0	1
+\b(OURAN|PANDEM|PAR|PARTH[EÉ]N|P[AÁ]TM|PAX|PHAÏST|PHAR|PHILIPP|PHOB|PHOIB|PONT|POR|PROTOGON|RH?[OÓ]D)[OÓ]S\b	\1ÔSS	1	1
+\b(ouran|pandem|par|parth[eé]n|p[aá]tm|pax|phaïst|phar|philipp|phob|phoib|pont|por|protogon|rh?[oó]d)[oó]s\b	\1ôss	0	1
+\b(SAM|S[EÉ]RIF|SIFN|S[IÍ]KIN|SKI[AÁ]TH|SK[OÓ]PEL|SKYR|SYRT?)[OÓ]S\b	\1ÔSS	1	1
 \b(sam|s[eé]rif|sifn|s[ií]kin|ski[aá]th|sk[oó]pel|skyr|syrt?)[oó]s\b	\1ôss	0	1
-\b(tac|thanat|thass?|thesmopho|thymi|t[ií]l|tin|x[eé]ni|z[aá]kynth)[oó]s\b	\1ôss	0	1
+\b(TAC|THANAT|THASS?|THESMOPH|THYMI|T[IÍ]L|TIN|X[EÉ]NI|Z[AÁ]KYNTH|ZI[CK])[OÓ]S\b	\1ÔSS	1	1
+\b(tac|thanat|thass?|thesmoph|thymi|t[ií]l|tin|x[eé]ni|z[aá]kynth|zi[ck])[oó]s\b	\1ôss	0	1
 
 # o s (o ouvert): acos(), bios, cos(), Laos
+\b(AC|BI|LAND|LA)OS\b	\1OSS	1	1
 \b(ac|bi|land|la)os\b	\1oss	0	1
 
+# u b: dub, hub, nub, rub, scrub, stub
+\b(C|DR?|FL|G?R|H|N|S[CH]R|S[LNT]|T)UB\b	\1OEUB	1	1
+\b(c|dr?|fl|g?r|h|n|s[ch]r|s[lnt]|t)ub\b	\1oeub	0	1
+\b(C|DR?|FL|G?R|H|N|S[CH]R|S[LNT]|T)UBS\b	\1OEUBZZ	1	1
+\b(c|dr?|fl|g?r|h|n|s[ch]r|s[lnt]|t)ubs\b	\1oeubzz	0	1
+
+# u c k: luck, puck, rucking, ducks, pluck, stuck...
+\b([bcdfglmpqrstvy]|c[lr]|dr|fl|pl|str?|tr)uck\b	\1oek	0	1
+\b([bcdflmpqrstv]|c[lr]|dr|fl|pl|str?|tr)ucks\b	\1oekss	0	1
+\b([bcdflmpqrst]|c[lr]|dr|fl|pl|str?|tr)ucking\b	\1oeking	0	1
+
 # u s: antivirus, Bacchus, focus, Optimus, Maximus, Dragibus
-\b(antivir|bacch|calcul|chalybei|climac|dragib|flex|flixb|foc|gradiv|hor|invict|maxim|mercuri|medic)us\b	\1uss	1	1
-\b(neptun|optim|orc|podat|porrect|quirin|resupin)us\b	\1uss	1	1
-\b(scandictemp|saturn|silvan|somn|strat|tell|temp|torcul|ven)us\b	\1uss	1	1
+\b(ANTIVIR|BACCH|CALCUL|CHALYBEI|CLIMAC|COPERNIC|DRAGIB|FLEX|FLIXB|FOC|GRADIV|HOR|INVICT|MAXIM|MERCURI|MEDIC)US\b	\1USS	1	1
+\b(antivir|bacch|calcul|chalybei|climac|copernic|dragib|flex|flixb|foc|gradiv|hor|invict|maxim|mercuri|medic)us\b	\1uss	0	1
+\b(NEPTUN|OPTIM|ORC|PODAT|PORRECT|QUIRIN|RESUPIN)US\b	\1USS	1	1
+\b(neptun|optim|orc|podat|porrect|quirin|resupin)us\b	\1uss	0	1
+\b(SCANDICTEMP|SATURN|SILVAN|SOMN|STRAT|TELL|TEMP|TORCUL|US\b	\1USS	1	1
+\b(scandictemp|saturn|silvan|somn|strat|tell|temp|torcul|us\b	\1uss	0	1
+Venus	Vénuss	1	2
 
+# y m: prénom Vadym, mots non français ou abbréviations ou noms de variables
+\b([BCDFGHJ-NP-TVWXZ]|VAD)YM\b	\1YMM	1	1
+\b([bcdfghj-np-tvwxz]|vad)ym\b	\1ymm	0	1
 
+# y s: dieux égyptiens, Maëlys, sys, trouble dys
+\b(D|KAPS|NEPHTH|TÉTH|QUANTAL|MATT?H?|S)YS\b	\1YSS	1	1
+\b(d|kaps|nephth|téth|quantal|matt?h?|s)ys\b	\1yss	0	1
+\bma[eëé]lys\b	Maëlyss	0	1
 
-# igrec s: dieux égyptiens, Maëlys, sys
-\b(nephth|téth|quantal|matt?h?|s)ys\b	\1yss	0	1
-\bma[eëé]lys\b	Maëlyss	0	2
+# ÿ et ÿ s: L'Haÿ-les-Roses, rue de Cloÿs
+Ÿ	igrectrèma	0	2
+ÿ	igrectrèma	0	2
+Moÿ	mouï	0	2
+\b([a-z]+)ÿs\b	\1ïss	0	1
+ÿ	ï	0	1
 
-
-# adverbes en -ment: absolument, brutalement
-\b(absolu|actuelle|aligne|assuré|brillam|calme|claire|couram|douce|énormé|facile)ment\b	\1mant	0	1
-\b(bruyam|brutale|bête|chaotique|chaleureuse|charnelle|chimique|civile|coûteuse|commodé|communé)ment\b	\1mant	0	1
-\b(complète|concrète|confuse|consciencieuse|constam|continuelle|convenable|correcte)ment\b	\1mant	0	1
-\b(courageuse|courtoise|cruelle|curieuse|dangereuse|débile|délicate|délicieuse)ment\b	\1mant	0	1
-\b(drole|durable|éblouissam|efficace|égoïste|élégam|énergique|énormé|entière|enthousiasté|équitable)ment\b	\1mant	0	1
-\b(démocratique|désespéré|difficile|digne|directe|discrète|distincte|divine|douloureuse)ment\b	\1mant	0	1
-\b(essentielle|éternelle|étrange|étroite|éventuelle|exacte|exceptionnelle|excessive)ment\b	\1mant	0	1
-\b(exclusive|expressé|extraordinaire|extrême|fâcheuse|fausse|féroce|fière)ment\b	\1mant	0	1
-\b(finale|franche|générale||heureuse|immédiate|intensé|large|légère|lente|naturelle|normale)ment\b	\1mant	0	1
-\b(fine|firme|folle|formelle|forte|fougueuse|frénétique|froide|furieuse|générale|)ment\b	\1mant	0	1
-\b(généreuse|genti|globale|gracieuse|grande|graveleuse|griève|grossière|habile|harmonieuse|hâtive|honnête)ment\b	\1mant	0	1
-\b(horizontale|horrible|humble|idéale|illégale|illogique|immensé|immodéré|impitoyable|inévitable|infini|initiale)ment\b	\1mant	0	1
-\b(instantané|intensé|intentionnelle|intéressam|intime|intrigam|involontaire|irrémédiable|irrésistible|irrégulière|irrévocable)ment\b	\1mant	0	1
-\b(joyeuse|judicieuse|juste|laborieuse|légale|libre|logique|loyale|lumineuse|magnifique)ment\b	\1mant	0	1
-\b(malencontreuse|malhonnête|maligne|manifeste|matérielle|mathématique|mécham|médiocre|mélancolique|mémorable)ment\b	\1mant	0	1
-\b(méticuleuse|modeste|molle|mo|morale|mortelle|mystérieuse|naïve|nécessaire|négative|nerveuse|noble)ment\b	\1mant	0	1
-\b(notoire|officielle|opportuné|ordinaire|orgueilleuse|originale|outrageuse|paisible|partielle|passionné|parfaite)ment\b	\1mant	0	1
-\b(parfaite|particulière|poli|rapide|réelle|régulière|simple|sincère|soudaine|totale)ment\b	\1mant	0	1
-\b(positive|possible|précisé|présomptueuse|probable|propre|pudique|puissam|pure)ment\b	\1mant	0	1
-\b(pénible|périodique|personnelle|physique|piètre|pittoresque|placide|plaisam|plate)ment\b	\1mant	0	1
-\b(rare|relative|religieuse|résolu|respectueuse|rigoureuse|ronde|royale|rude|sadique|sainte|sale)ment\b	\1mant	0	1
-\b(savam|savoureuse|scrupuleuse|secrète|séduisam|sensible|sérieuse|sévère|singulière|sourde|souveraine|spéciale|spontané)ment\b	\1mant	0	1
-\b(stricte|stupéfiam|subtile|suffisam|sûre|tendre|ténébreuse|terne|timide|tragique|traîtreuse|tranquille)ment\b	\1mant	0	1
-\b(triomphale|triviale|typique|unanime|)ment\b	\1mant	0	1
+# et mots adverbes en -ment: absolument, brutalement
+\balignements?\b	alignoeument	0	1
+doucement	douçoeument	0	2
+\b(ABSOLU|ACTUELLE|ASSURÉ|BRILLAM|CALME|CLAIRE|COURAM|ÉNORMÉ|FACILE|BRUYAM|BRUTALE|BÊTE|CHAOTIQUE|CHALEUREUSE|CHARNELLE|CHIMIQUE|CIVILE|COÛTEUSE|COMMODÉ|COMMUNÉ)MENT\b	\1MANT	1	1
+\b(absolu|actuelle|assuré|brillam|calme|claire|couram|énormé|facile|bruyam|brutale|bête|chaotique|chaleureuse|charnelle|chimique|civile|coûteuse|commodé|communé)ment\b	\1mant	0	1
+\b(COMPLÈTE|CONCRÈTE|CONFUSE|CONSCIENCIEUSE|CONSTAM|CONTINUELLE|CONVENABLE|CORRECTE|COURAGEUSE|COURTOISE|CRUELLE|CURIEUSE|DANGEREUSE|DÉBILE|DÉLICATE|DÉLICIEUSE)MENT\b	\1MANT	1	1
+\b(complète|concrète|confuse|consciencieuse|constam|continuelle|convenable|correcte|courageuse|courtoise|cruelle|curieuse|dangereuse|débile|délicate|délicieuse)ment\b	\1mant	0	1
+\b(DROLE|DURABLE|ÉBLOUISSAM|EFFICACE|ÉGOÏSTE|ÉLÉGAM|ÉNERGIQUE|ÉNORMÉ|ENTIÈRE|ENTHOUSIASTÉ|ÉQUITABLE|DÉMOCRATIQUE|DÉSESPÉRÉ|DIFFICILE|DIGNE|DIRECTE|DISCRÈTE|DISTINCTE|DIVINE|DOULOUREUSE)MENT\b	\1MANT	1	1
+\b(drole|durable|éblouissam|efficace|égoïste|élégam|énergique|énormé|entière|enthousiasté|équitable|démocratique|désespéré|difficile|digne|directe|discrète|distincte|divine|douloureuse)ment\b	\1mant	0	1
+\b(ESSENTIELLE|ÉTERNELLE|ÉTRANGE|ÉTROITE|ÉVENTUELLE|EXACTE|EXCEPTIONNELLE|EXCESSIVE|EXCLUSIVE|EXPRESSÉ|EXTRAORDINAIRE|EXTRÊME|FÂCHEUSE|FAUSSE|FÉROCE|FIÈRE)MENT\b	\1MANT	1	1
+\b(essentielle|éternelle|étrange|étroite|éventuelle|exacte|exceptionnelle|excessive|exclusive|expressé|extraordinaire|extrême|fâcheuse|fausse|féroce|fière)ment\b	\1mant	0	1
+\b(FINALE|FRANCHE|GÉNÉRALE||HEUREUSE|IMMÉDIATE|INTENSÉ|LARGE|LÉGÈRE|LENTE|NATURELLE|NORMALE|FINE|FIRME|FOLLE|FORMELLE|FORTE|FOUGUEUSE|FRÉNÉTIQUE|FROIDE|FURIEUSE|GÉNÉRALE|)MENT\b	\1MANT	1	1
+\b(finale|franche|générale||heureuse|immédiate|intensé|large|légère|lente|naturelle|normale|fine|firme|folle|formelle|forte|fougueuse|frénétique|froide|furieuse|générale|)ment\b	\1mant	0	1
+\b(GÉNÉREUSE|GENTI|GLOBALE|GRACIEUSE|GRANDE|GRAVELEUSE|GRIÈVE|GROSSIÈRE|HABILE|HARMONIEUSE|HÂTIVE|HONNÊTE|HORIZONTALE|HORRIBLE|HUMBLE|IDÉALE|ILLÉGALE|ILLOGIQUE|IMMENSÉ|IMMODÉRÉ|IMPITOYABLE|INÉVITABLE|INFINI|INITIALE)MENT\b	\1MANT	1	1
+\b(généreuse|genti|globale|gracieuse|grande|graveleuse|griève|grossière|habile|harmonieuse|hâtive|honnête|horizontale|horrible|humble|idéale|illégale|illogique|immensé|immodéré|impitoyable|inévitable|infini|initiale)ment\b	\1mant	0	1
+\b(INSTANTANÉ|INTENSÉ|INTENTIONNELLE|INTÉRESSAM|INTIME|INTRIGAM|INVOLONTAIRE|IRRÉMÉDIABLE|IRRÉSISTIBLE|IRRÉGULIÈRE|IRRÉVOCABLE|JOYEUSE|JUDICIEUSE|JUSTE|LABORIEUSE|LÉGALE|LIBRE|LOGIQUE|LOYALE|LUMINEUSE|MAGNIFIQUE)MENT\b	\1MANT	1	1
+\b(instantané|intensé|intentionnelle|intéressam|intime|intrigam|involontaire|irrémédiable|irrésistible|irrégulière|irrévocable|joyeuse|judicieuse|juste|laborieuse|légale|libre|logique|loyale|lumineuse|magnifique)ment\b	\1mant	0	1
+\b(MALENCONTREUSE|MALHONNÊTE|MALIGNE|MANIFESTE|MATÉRIELLE|MATHÉMATIQUE|MÉCHAM|MÉDIOCRE|MÉLANCOLIQUE|MÉMORABLE|MÉTICULEUSE|MODESTE|MOLLE|MO|MORALE|MORTELLE|MYSTÉRIEUSE|NAÏVE|NÉCESSAIRE|NÉGATIVE|NERVEUSE|NOBLE)MENT\b	\1MANT	1	1
+\b(malencontreuse|malhonnête|maligne|manifeste|matérielle|mathématique|mécham|médiocre|mélancolique|mémorable|méticuleuse|modeste|molle|mo|morale|mortelle|mystérieuse|naïve|nécessaire|négative|nerveuse|noble)ment\b	\1mant	0	1
+\b(NOTOIRE|OFFICIELLE|OPPORTUNÉ|ORDINAIRE|ORGUEILLEUSE|ORIGINALE|OUTRAGEUSE|PAISIBLE|PARTIELLE|PASSIONNÉ|PARFAITE|PARFAITE|PARTICULIÈRE|POLI|RAPIDE|RÉELLE|RÉGULIÈRE|SIMPLE|SINCÈRE|SOUDAINE|TOTALE)MENT\b	\1MANT	1	1
+\b(notoire|officielle|opportuné|ordinaire|orgueilleuse|originale|outrageuse|paisible|partielle|passionné|parfaite|parfaite|particulière|poli|rapide|réelle|régulière|simple|sincère|soudaine|totale)ment\b	\1mant	0	1
+\b(POSITIVE|POSSIBLE|PRÉCISÉ|PRÉSOMPTUEUSE|PROBABLE|PROPRE|PUDIQUE|PUISSAM|PURE|PÉNIBLE|PÉRIODIQUE|PERSONNELLE|PHYSIQUE|PIÈTRE|PITTORESQUE|PLACIDE|PLAISAM|PLATE)MENT\b	\1MANT	1	1
+\b(positive|possible|précisé|présomptueuse|probable|propre|pudique|puissam|pure|pénible|périodique|personnelle|physique|piètre|pittoresque|placide|plaisam|plate)ment\b	\1mant	0	1
+\b(RARE|RELATIVE|RELIGIEUSE|RÉSOLU|RESPECTUEUSE|RIGOUREUSE|RONDE|ROYALE|RUDE|SADIQUE|SAINTE|SALE|SAVAM|SAVOUREUSE|SCRUPULEUSE|SECRÈTE|SÉDUISAM|SENSIBLE|SÉRIEUSE|SÉVÈRE|SINGULIÈRE|SOURDE|SOUVERAINE|SPÉCIALE|SPONTANÉ)MENT\b	\1MANT	1	1
+\b(rare|relative|religieuse|résolu|respectueuse|rigoureuse|ronde|royale|rude|sadique|sainte|sale|savam|savoureuse|scrupuleuse|secrète|séduisam|sensible|sérieuse|sévère|singulière|sourde|souveraine|spéciale|spontané)ment\b	\1mant	0	1
+\b(STRICTE|STUPÉFIAM|SUBTILE|SUFFISAM|SÛRE|TENDRE|TÉNÉBREUSE|TERNE|TIMIDE|TRAGIQUE|TRAÎTREUSE|TRANQUILLE|TRIOMPHALE|TRIVIALE|TYPIQUE|UNANIME|)MENT\b	\1MANT	1	1
+\b(stricte|stupéfiam|subtile|suffisam|sûre|tendre|ténébreuse|terne|timide|tragique|traîtreuse|tranquille|triomphale|triviale|typique|unanime|)ment\b	\1mant	0	1
+\b(VRAI|ADROITE|AGRÉABLE|AMPLE|AMÈRE|AMOUREUSE|APPROXIMATIVE|ARTIFICIELLE|AVEUGLÉ|BADINE|BIZARRE|BRIÈVE)MENT\b	\1MANT	1	1
 \b(vrai|adroite|agréable|ample|amère|amoureuse|approximative|artificielle|aveuglé|badine|bizarre|briève)ment\b	\1mant	0	1
 
 # adverbes en -emment: ardemment, évidemment
+\b(ARD|APPAR|DIFFÉR|ÉVID|FRÉQU|IMPATI|IMPRUD|PATI|PRUD|SCI)EMMENT\b	\1AMANT	1	1
 \b(ard|appar|différ|évid|fréqu|impati|imprud|pati|prud|sci)emment\b	\1amant	0	1
+
+# Noms de processus Linux et quelques Windows
+# ctl = control
+\b(alsa|audio|boot|bluetooth|bus|cert|hostname|locale|login|network|pa|resolve|sys|system|timedate|userdb|virt)ctl\b	\1 c t l	1	1
+# d = démon
+\b(acpi|audit|cron|docker|init|journal|kthread|login|network|polkit|rsyslog|system|udev)d\b	\1 d	1	1
+
