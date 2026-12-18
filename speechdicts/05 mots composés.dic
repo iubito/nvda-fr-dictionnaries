@@ -1,5 +1,28 @@
+#05
 #mots composés : add-on, can't, plug-ins, hi-hat, pre-amp, won't
 #Sans un traitement ici, ils seront découpés et mal prononcés : add on, can t, plug ins...
+# contractions anglaises
+\bI can['’']t\b	ail cantt	0	1
+\bcan['’']t\b	cantt	0	1
+\bdoesn['’']t\b	dazzoentt	0	1
+\bI don['’']t\b	ail dontt	0	1
+\bdon['’']t\b	dontt	0	1
+\bI haven['’']t\b	ail havoentt	0	1
+\bhaven['’']t\b	havoentt	0	1
+\bhasn['’']t\b	hazoentt	0	1
+\bI['’']d\b	aïdd	0	1
+\bI['’']ll\b	aïle	0	1
+\bI['’']m\b	aïmm	0	1
+\bI['’']ve\b	aïlve	0	1
+\bisn['’']t\b	izoentt	0	1
+\bthere['’']s\b	dèrzz	0	1
+\bwasn['’']t\b	wazoentt	0	1
+\bweren['’']t\b	wèroentt	0	1
+\bI won['’']t\b	ail wontt	0	1
+\bwon['’']t\b	wontt	0	1
+\bI wouldn['’']t\b	ail wouldoentt	0	1
+\bwouldn['’']t\b	wouldoentt	0	1
+
 7-zip	7 zipp	0	2
 \b(8|16|32|64)\-?bits?\b	\1 bitt	0	1
 \badd\-?on\b	addonn	0	1
@@ -7,21 +30,56 @@
 Blu-Ray	blourè	0	2
 #Bourg-Argental, Bourg-en-Bresse
 \bBourg-([A-Za-z\-]+)\b	Bourk\1	1	1
-can't	cantt	0	2
+#au-dessus prononcé de base comme au-d'ssus -> au dessus
+dessus	doessu	0	2
+dessous	doessou	0	2
+e-commerce	icommerce	0	2
 e-invoicing	i-innvoïcing	0	2
 e-reporting	i-riporting	0	2
+En fait	en faitt	1	2
+est ce	est se	0	2
+# Giga-octet
+\b(\d+) Go\b	\1 G o	1	1
 hi-hat	hail-hatt	0	2
 hi-hats	hail-hatts	0	2
+I am	aïam	1	2
+I can	ail cann	1	2
+I do	ail dou	1	2
+I have	ail have	1	2
+I had	ail had	1	2
+I was	ail wazz	1	2
+I would	ail wouldd	1	2
+I will	ail wilhl	1	2
+if I	if ail	1	2
+is a	izoe	0	2
+is an	izz oenn	0	2
+is on	izz onn	0	2
 Jean-Lachalm	Jean Lachan	0	2
+is longer	izlongoer	0	2
+a longer	oe longoer	0	2
+no longer	nolongoer	0	2
+longer and	longoer anndd	0	2
+# Département du Lot, a lot of things, Lot-et-Garonne, Lot n° 5, le gros lot...
+a lot	oe lott	0	2
+lot of	lott of	0	2
+le Lot	le lott	1	2
+du Lot	du lott	1	2
+# n°X sans espace => N° X
+\bn°([A-Za-z]+)\b	numéro \1	0	1
+#un os
+\b(des|les|ses) os\b	\1 zau	0	1
 \bplug\-?ins?\b	ploeuguine	0	1
 \bpre\-?amps?\b	pré-ampp	0	1
 Romain-Lachalm	Romain-Lachalme	0	2
+\bride (cymbals?|bells?)\b	raïdd \1	0	1
+\b(cymbales?|cloches?) ride\b	\1 raïdd	0	1
 Saint-Cloud	sinclou	0	2
 St-Cloud	sinclou	0	2
 #Saint-Just-Saint-Rambert, St Just Malmont
 \b(st|saint)( |\-)just( |\-)(st|saint|malmont)\b	\1 ju \4	0	1
 \bt\-?shirt\b	tichoertt	0	1
-won't	wontt	0	2
-#au-dessus prononcé de base comme au-d'ssus -> au dessus
-dessus	de su	0	2
-dessous	de sou	0	2
+to me	toumi	0	2
+# téra-octet
+\b(\d+) To\b	\1 T o	1	1
+\bplus[ \-]values?\b	pluvalu	0	1
+\bmoins[ \-]values?\b	moinvalu	0	1
