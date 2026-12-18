@@ -1,12 +1,16 @@
+#03
 #Programmation : généralement verbe+mot, ou mot+verbe en écriture CamelBumps
 #méthodes getAbc(), SendMessage(), messageReceive(), LoadLoop(), BiduleSave(), FileWriteLines(), 
 # ça marche aussi pour des noms de logiciel comme LiveLoop, LocalSend, MakeMusic
 # inconvénient, ça peut casser des définitions faites plus loin comme WhatsApp.
 # Dans ce cas, il faut donner la prononciation de chaque mot "Whats" et "App", ou les définir ici avant les CamelBumps
+AccesSuite	accèssuite	0	2
 BeIN	bi inn	1	2
+BOFiP	bofip	0	2
 CapTVTy	captivity	0	2
 CCi	c c i	0	2
 ChatGPT	tchatt g p t	0	2
+\bcubesats?\b	cubsatt	0	1
 ffmpeg	èfèfèmpègue	0	2
 IIe	deuxième	1	2
 IIIe	troisième	1	2
@@ -37,15 +41,15 @@ oninput	onninnpoutt	0	2
 oninvalid	onninvalidd	0	2
 onkeyup	onn key oeup	0	2
 onkeydown	onn key daoun	0	2
-online	onnlaïnn	0	2
-offline	oflaïnn	0	2
+online	onnlaillnn	0	2
+offline	oflaillnn	0	2
 onload	onn laudd	0	2
 onmousedown	onn maouse daouwn	0	2
 onmouseenter	onn maouse ènntoer	0	2
 onmouseout	onn maouse aoutt	0	2
 onmouseover	on maouse ovoer	0	2
 onmousewheel	onn maouse vouhïll	0	2
-onpagehide	onn page haïdd	0	2
+onpagehide	onn page hailldd	0	2
 onpageshow	onn page show	0	2
 onreadystatechange	onn ridy stèite change	0	2
 onredo	onn redou	0	2
@@ -78,10 +82,31 @@ XIe	onzième	1	2
 XIIe	douzième	1	2
 XIIIe	treizième	1	2
 XIVe	quatorzième	1	2
-XIXe	dizneuvième	1	2
+XVe	quinzième	1	2
 XVIe	seizième	1	2
 XVIIe	dissètième	1	2
 XVIIIe	dizuitième	1	2
+XIXe	dizneuvième	1	2
+XXe	vintième	1	2
+XXIe	vintéunième	1	2
+XXIIe	vintdeuzième	1	2
+XXIIIe	vint troisième	1	2
+XXIVe	vintquatrième	1	2
+XXVe	vintcinquième	1	2
+XXVIe	vintsizième	1	2
+XXVIIe	vintsètième	1	2
+XXVIIIe	vinthuitième	1	2
+XXIXe	vintneuvième	1	2
+XXXe	trentième	1	2
+XXXIe	trentéunième	1	2
+XXXIIe	trentdeuzième	1	2
+XXXIIIe	trente troisième	1	2
+XXXIVe	trentkatrième	1	2
+XXXVe	trentcinquième	1	2
+XXXVIe	trentsizième	1	2
+XXXVIIe	trentsètième	1	2
+XXXVIIIe	trenthuitième	1	2
+XXXIXe	trentneuvième	1	2
 
 # repeat of 4 to 32 letter
 \b([A-Za-z])\1{31}(\w*)\b	32 \1 \2	1	1
